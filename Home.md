@@ -3,4 +3,4 @@
 ## Team Members
 
 * [Efe Feyzi Mantaroğlu](https://github.com/bounswe/bounswe2026group1/wiki/Personal-Page-:-Efe-Feyzi-Mantaro%C4%9Flu)
-* (Add Yourself Here)
+* [Osman Talha Çolakerol](https://github.com/bounswe/bounswe2026group1/wiki/Personal-Page:-Osman-Talha-%C3%87olakerol)
