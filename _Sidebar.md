@@ -16,4 +16,8 @@
 * [Lab 1 Report (12/02/2026)](https://github.com/bounswe/bounswe2026group1/wiki/Lab-1)
 
 # Weekly Meetings
-* Weekly Meeting 1 (17/02/2026)
+* [Weekly Meeting 1 (13.02.2026)](https://github.com/bounswe/bounswe2026group1/wiki/Meeting-1)
+
+# Project Documentation
+* [Requirements](https://github.com/bounswe/bounswe2026group1/wiki/Requirements)
+* [Elicitation Questions YourProjectName](https://github.com/bounswe/bounswe2026group1/wiki/Elicitation-Questions)
