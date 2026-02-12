@@ -2,7 +2,7 @@
 
 **Team Communicator:** Osman Talha Colakerol
 
----
+
 
 ## 👥 Individual Wiki Pages
 
@@ -15,20 +15,20 @@
 * [Mustafa Aytekin](https://github.com/bounswe/bounswe2026group1/wiki/Personal-page-:-Mustafa-Aytekin)
 * [Mücahit Şimşek](https://github.com/bounswe/bounswe2026group1/wiki/Personal-Page:-M%C3%BCcahit-%C5%9Eim%C5%9Fek)
 
----
+
 
 ## 📅 Weekly Meeting
 
 - **Day:** Tuesday 
 - **Hour:** 9pm
 
----
+
 
 ## 📌 Requirements Wiki Page
 
 [Insert Link]
 
----
+
 
 ## 🛠️ Individual Contributions
 
