@@ -8,3 +8,4 @@ Defined requirements should be listed below.
 
 ## Non-Functional Requirements
 - The system must be scalable to incorporate multiple users.
+- The system must be fault-tolerant to not fail until the route is completed.
