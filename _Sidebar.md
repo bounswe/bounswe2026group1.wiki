@@ -8,4 +8,4 @@
 * [Mustafa Aytekin](https://github.com/bounswe/bounswe2026group1/wiki/Personal-page-:-Mustafa-Aytekin)
 * [Mücahit Şimşek](https://github.com/bounswe/bounswe2026group1/wiki/Personal-Page:-M%C3%BCcahit-%C5%9Eim%C5%9Fek)
 # Lab Reports
-* Will be added
+* [Lab 1](https://github.com/bounswe/bounswe2026group1/wiki/Lab-1)
