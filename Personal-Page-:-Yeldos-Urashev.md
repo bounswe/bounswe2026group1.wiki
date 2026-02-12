@@ -1,9 +1,9 @@
 # Yeldos Urashev
 Hi, I am a 3rd year student @ Boğaziçi University
 
-## Hobbies
+### Hobbies
 * Sports
 * Board games
-## Interests
+### Interests
 * Machine Learning
 * Backend development
