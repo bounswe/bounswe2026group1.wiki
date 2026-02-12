@@ -33,7 +33,7 @@
 
 - **Burak Altunay**
   - Created a personal wiki page [#2](https://github.com/bounswe/bounswe2026group1/issues/2)
-  - Updated sidebar.[#4](https://github.com/bounswe/bounswe2026group1/issues/4)
+  - Updated sidebar[#4](https://github.com/bounswe/bounswe2026group1/issues/4)
 
 - **Mustafa Aytekin**
   - Created a personal wiki page [#2](https://github.com/bounswe/bounswe2026group1/issues/2)
