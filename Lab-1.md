@@ -40,7 +40,7 @@
   - Contribution 2
 
 - **Osman Talha Çolakerol**
-  - Selected as the team communicator [#3](https://github.com/bounswe/bounswe2026group1/issues/3)
+  - Created a generic issue template [#1]
   - Created a personal wiki page [#2](https://github.com/bounswe/bounswe2026group1/issues/2)
 
 - **Efe Feyzi Mantaroğlu**
