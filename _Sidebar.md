@@ -6,6 +6,6 @@
 * [Yeldos Urashev](https://github.com/bounswe/bounswe2026group1/wiki/Personal-Page-:-Yeldos-Urashev)
 * [Mert Özüstün](https://github.com/bounswe/bounswe2026group1/wiki/Personal-Page:-Mert-Özüstün)
 * [Mustafa Aytekin](https://github.com/bounswe/bounswe2026group1/wiki/Personal-page-:-Mustafa-Aytekin)
-* (Add yours here)
+* [Mücahit Şimşek](https://github.com/bounswe/bounswe2026group1/wiki/Personal-Page:-M%C3%BCcahit-%C5%9Eim%C5%9Fek)
 # Lab Reports
 * Will be added
