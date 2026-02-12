@@ -9,3 +9,5 @@
 * [Mücahit Şimşek](https://github.com/bounswe/bounswe2026group1/wiki/Personal-Page:-M%C3%BCcahit-%C5%9Eim%C5%9Fek)
 # Lab Reports
 * [Lab 1 Report (12/02/2026)](https://github.com/bounswe/bounswe2026group1/wiki/Lab-1)
+# Weekly Meetings
+* Weekly Meeting 1 (17/02/2026)
