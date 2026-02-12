@@ -40,7 +40,7 @@
   - Contribution 2
 
 - **Osman Talha Çolakerol**
-  - Created a generic issue template [#1]
+  - Created a generic issue template [#1](https://github.com/bounswe/bounswe2026group1/issues/1)
   - Created a personal wiki page [#2](https://github.com/bounswe/bounswe2026group1/issues/2)
 
 - **Efe Feyzi Mantaroğlu**
