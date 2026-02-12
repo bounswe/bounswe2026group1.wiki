@@ -1,0 +1,67 @@
+# Lab 1 Report
+
+**Team Communicator:** Osman Talha Colakerol
+
+---
+
+## 👥 Individual Wiki Pages
+
+* [Efe Feyzi Mantaroğlu](https://github.com/bounswe/bounswe2026group1/wiki/Personal-Page-:-Efe-Feyzi-Mantaro%C4%9Flu)
+* [Osman Talha Çolakerol](https://github.com/bounswe/bounswe2026group1/wiki/Personal-Page:-Osman-Talha-%C3%87olakerol)
+* [Burak Altunay](https://github.com/bounswe/bounswe2026group1/wiki/Personal-Page:-Burak-Altunay)
+* [Alaaddin Eren Namlı](https://github.com/bounswe/bounswe2026group1/wiki/Personal-Page-:-Alaaddin-Eren-Naml%C4%B1)
+* [Yeldos Urashev](https://github.com/bounswe/bounswe2026group1/wiki/Personal-Page-:-Yeldos-Urashev)
+* [Mert Özüstün](https://github.com/bounswe/bounswe2026group1/wiki/Personal-Page:-Mert-Özüstün)
+* [Mustafa Aytekin](https://github.com/bounswe/bounswe2026group1/wiki/Personal-page-:-Mustafa-Aytekin)
+* [Mücahit Şimşek](https://github.com/bounswe/bounswe2026group1/wiki/Personal-Page:-M%C3%BCcahit-%C5%9Eim%C5%9Fek)
+
+---
+
+## 📅 Weekly Meeting
+
+- **Day:** Tuesday 
+- **Hour:** 9pm
+
+---
+
+## 📌 Requirements Wiki Page
+
+[Insert Link]
+
+---
+
+## 🛠️ Individual Contributions
+
+- **Burak Altunay**
+  - Contribution 1
+  - Contribution 2
+
+- **Mustafa Aytekin**
+  - Contribution 1
+  - Contribution 2
+
+- **Osman Talha Çolakerol**
+  - Selected as the team communicator [#3](https://github.com/bounswe/bounswe2026group1/issues/3)
+  - Contribution 2
+
+- **Efe Feyzi Mantaroğlu**
+  - Contribution 1
+  - Contribution 2
+
+- **Alaaddin Eren Namlı**
+  - Contribution 1
+  - Contribution 2
+
+- **Mert Özüstün**
+  - Contribution 1
+  - Contribution 2
+
+- **Mücahit Şimşek**
+  - Contribution 1
+  - Contribution 2
+
+- **Yeldos Urashev**
+  - Contribution 1
+  - Contribution 2
+
+
