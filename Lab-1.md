@@ -50,7 +50,7 @@
 - **Alaaddin Eren Namlı**
   - Created a personal wiki page [#2](https://github.com/bounswe/bounswe2026group1/issues/2)
   - Created issues for weekly meetings time, elicitation questions and requirement pages. [#6](https://github.com/bounswe/bounswe2026group1/issues/6), [#7](https://github.com/bounswe/bounswe2026group1/issues/7),[#8](https://github.com/bounswe/bounswe2026group1/issues/8)
-  - Added elicitation questions 1 and 2
+  - Added elicitation questions [1 and 2](https://github.com/bounswe/bounswe2026group1/wiki/Elicitation-Questions)
 - **Mert Özüstün**
   - Created a personal wiki page [#2](https://github.com/bounswe/bounswe2026group1/issues/2)
   - Created Lab 1 Report
