@@ -25,5 +25,9 @@ The questions to be asked during specifying the project requirements should be l
 
 - If a user reports a broken elevator at a subway stop or a steep ramp, how do we verify it? Is there a lower limit of the number of reporters?
 - Why would a non-disabled person take the time to map a curb cut? Should we use gamification (badges, leaderboards etc.)?
-- How do we train the crowd to measure correctly? (e.g., How does a user differentiate between a "steep" ramp and a "standard" ramp without a level tool?)
+- How do we train the crowd to measure correctly? (e.g., How does a user differentiate between a steep ramp and a standard ramp without a level tool?)
 
+### 5. Integration with Businesses
+
+- How do businesses claim their location to update their accessibility status (e.g., "We just installed a ramp")? How do we prevent false advertising?
+- If a business is flagged as inaccessible, is there a supportive way to notify them or provide resources on how to improve?
