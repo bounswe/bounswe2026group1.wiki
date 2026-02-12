@@ -53,7 +53,7 @@
 
 - **Mert Özüstün**
   - Created a personal wiki page [#2](https://github.com/bounswe/bounswe2026group1/issues/2)
-  - Contribution 2
+  - Created Lab 1 Report
 
 - **Mücahit Şimşek**
   - Created a personal wiki page [#2](https://github.com/bounswe/bounswe2026group1/issues/2)
