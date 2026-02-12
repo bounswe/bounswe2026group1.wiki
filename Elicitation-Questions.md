@@ -16,6 +16,14 @@ The questions to be asked during specifying the project requirements should be l
 - Will the scope differ between the MVP and the long-term vision?
 
 ### 3. Core tasks
+
 - What are the top 3 tasks users must be able to do with this application? (find accessible route, rate accessibility, report inaccessible places).
 - Should application support "avoid stairs", "avoid steep places" as preferences options?
 - Do users need step-by-step navigation or general route overview?
+
+### 4. Data Validation
+
+- If a user reports a broken elevator at a subway stop or a steep ramp, how do we verify it? Is there a lower limit of the number of reporters?
+- Why would a non-disabled person take the time to map a curb cut? Should we use gamification (badges, leaderboards etc.)?
+- How do we train the crowd to measure correctly? (e.g., How does a user differentiate between a "steep" ramp and a "standard" ramp without a level tool?)
+
