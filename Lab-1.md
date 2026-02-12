@@ -1,6 +1,6 @@
 # Lab 1 Report
 
-**Team Communicator:** Osman Talha Colakerol
+**Team Communicator:** Osman Talha Çolakerol
 
 
 
