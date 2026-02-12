@@ -1,3 +1,16 @@
+<details>
+  <summary><strong>Team Members</strong></summary>
+
+  <ul>
+    <li><strong>[Efe Feyzi Mantaroğlu](https://github.com/bounswe/bounswe2026group1/wiki/Personal-Page-:-Efe-Feyzi-Mantaro%C4%9Flu)
+</li>
+    <li><strong>Bob Smith</strong> — Backend</li>
+    <li><strong>Carol Lee</strong> — Mobile</li>
+    <li><strong>Dan Kim</strong> — DevOps</li>
+  </ul>
+</details>
+
+
 # Team Members
 * [Efe Feyzi Mantaroğlu](https://github.com/bounswe/bounswe2026group1/wiki/Personal-Page-:-Efe-Feyzi-Mantaro%C4%9Flu)
 * [Osman Talha Çolakerol](https://github.com/bounswe/bounswe2026group1/wiki/Personal-Page:-Osman-Talha-%C3%87olakerol)
