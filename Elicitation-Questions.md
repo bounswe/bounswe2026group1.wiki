@@ -31,3 +31,6 @@ The questions to be asked during specifying the project requirements should be l
 
 - How do businesses claim their location to update their accessibility status (e.g., "We just installed a ramp")? How do we prevent false advertising?
 - If a business is flagged as inaccessible, is there a supportive way to notify them or provide resources on how to improve?
+
+### 6. Platform
+- Do we need our program to be an app form or a website? Will websites be practical enough to notify suitable or non-suitable spots? Will our product be used on computers or cellular devices?
