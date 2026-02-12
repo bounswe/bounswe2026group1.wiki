@@ -6,4 +6,5 @@
 * [Osman Talha Çolakerol](https://github.com/bounswe/bounswe2026group1/wiki/Personal-Page:-Osman-Talha-%C3%87olakerol)
 * [Burak Altunay](https://github.com/bounswe/bounswe2026group1/wiki/Personal-Page:-Burak-Altunay)
 * [Alaaddin Eren Namlı](https://github.com/bounswe/bounswe2026group1/wiki/Personal-Page-:-Alaaddin-Eren-Naml%C4%B1)
+* [Yeldos Urashev](https://github.com/bounswe/bounswe2026group1/wiki/Personal-Page-:-Yeldos-Urashev)
 * (Add yours here)
