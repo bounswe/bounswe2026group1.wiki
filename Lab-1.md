@@ -46,6 +46,7 @@
 - **Efe Feyzi Mantaroğlu**
   - Created a personal wiki page [#2](https://github.com/bounswe/bounswe2026group1/issues/2)
   - Created issues for communicator selection, issue template creation. [#1](https://github.com/bounswe/bounswe2026group1/issues/1),[#3](https://github.com/bounswe/bounswe2026group1/issues/3)
+  - Contributed to elicitation questions [#7](https://github.com/bounswe/bounswe2026group1/issues/7)
 
 - **Alaaddin Eren Namlı**
   - Created a personal wiki page [#2](https://github.com/bounswe/bounswe2026group1/issues/2)
