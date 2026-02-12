@@ -33,35 +33,35 @@
 ## 🛠️ Individual Contributions
 
 - **Burak Altunay**
-  - Contribution 1
+  - Created a personal wiki page [#2](https://github.com/bounswe/bounswe2026group1/issues/2)
   - Contribution 2
 
 - **Mustafa Aytekin**
-  - Contribution 1
+  - Created a personal wiki page [#2](https://github.com/bounswe/bounswe2026group1/issues/2)
   - Contribution 2
 
 - **Osman Talha Çolakerol**
   - Selected as the team communicator [#3](https://github.com/bounswe/bounswe2026group1/issues/3)
-  - Contribution 2
+  - Created a personal wiki page [#2](https://github.com/bounswe/bounswe2026group1/issues/2)
 
 - **Efe Feyzi Mantaroğlu**
-  - Contribution 1
+  - Created a personal wiki page [#2](https://github.com/bounswe/bounswe2026group1/issues/2)
   - Contribution 2
 
 - **Alaaddin Eren Namlı**
-  - Contribution 1
+  - Created a personal wiki page [#2](https://github.com/bounswe/bounswe2026group1/issues/2)
   - Contribution 2
 
 - **Mert Özüstün**
-  - Contribution 1
+  - Created a personal wiki page [#2](https://github.com/bounswe/bounswe2026group1/issues/2)
   - Contribution 2
 
 - **Mücahit Şimşek**
-  - Contribution 1
+  - Created a personal wiki page [#2](https://github.com/bounswe/bounswe2026group1/issues/2)
   - Contribution 2
 
 - **Yeldos Urashev**
-  - Contribution 1
+  - Created a personal wiki page [#2](https://github.com/bounswe/bounswe2026group1/issues/2)
   - Contribution 2
 
 
