@@ -26,7 +26,7 @@
 
 ## 📌 Requirements Wiki Page
 
-[Requirements](https://github.com/bounswe/bounswe2026group1/wiki/Requirements)
+- [Requirements](https://github.com/bounswe/bounswe2026group1/wiki/Requirements)
 
 
 ## 🛠️ Individual Contributions
