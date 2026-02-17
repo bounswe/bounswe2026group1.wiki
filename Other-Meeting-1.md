@@ -107,7 +107,9 @@ Categories are nice to have for fithering and searching.
   - For example: If 10 people reported that South Campus is too steep, recommend funicular for people. Even though for a blind person steepness would not be an issue.
 
 ## Action Items
---
+| Action Item | Owner | Due Date | Link |
+|------------|-------|----------|------|
+|  Arrange a meeting with Özlem Hanım | Everyone  |    This weekend      | --     |
 
 ## Notes
 --
