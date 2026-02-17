@@ -13,13 +13,11 @@ The questions to be asked during specifying the project requirements should be l
 
 - What will be the geographical scope of the application?
 - Will the platform operate globally, nationally (e.g., Türkiye), or be limited to a specific local area (e.g., Boğaziçi University campus)?
-- If the initial release is limited, are there plans to expand the coverage in future phases?
 - Will the scope differ between the MVP and the long-term vision?
-- Does the scope cover only outdoor navigation (sidewalks/streets) or does it extend to indoor navigation (inside malls, metro stations)?
 
 ### 3. Core tasks
 
-- What are the top 3 tasks users must be able to do with this application? (find accessible route, rate accessibility, report inaccessible places).
+- What are the top tasks users must be able to do with this application? (find accessible route, rate accessibility, report inaccessible places)
 - Should application support "avoid stairs", "avoid steep places" as preferences options?
 - Do users need step-by-step navigation or general route overview?
 - Should the application allow users to filter destinations based on specific facilities?
