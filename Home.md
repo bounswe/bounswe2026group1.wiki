@@ -1,7 +1,7 @@
 # Neighborhood Accessibility Mapper
 
 ## Weekly Meetings
-Every thursday, 9 PM
+Every tuesday, 9 PM
 ## Team Members
 
 * [Osman Talha Çolakerol](https://github.com/bounswe/bounswe2026group1/wiki/Personal-Page:-Osman-Talha-%C3%87olakerol) (**Communicator**)
