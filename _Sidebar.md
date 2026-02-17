@@ -16,8 +16,10 @@
 * [Lab 1 Report (12/02/2026)](https://github.com/bounswe/bounswe2026group1/wiki/Lab-1)
 
 # Weekly Meetings
-* [Meeting with Arda Arslan (17.02.2026)](https://github.com/bounswe/bounswe2026group1/wiki/Other-Meeting-1)
 * [Weekly Meeting 1 (17.02.2026)](https://github.com/bounswe/bounswe2026group1/wiki/Weekly-Meeting-1)
+
+# Other Meetings
+* [Meeting with Arda Arslan (17.02.2026)](https://github.com/bounswe/bounswe2026group1/wiki/Other-Meeting-1)
 
 # Project Documentation
 * [Requirements](https://github.com/bounswe/bounswe2026group1/wiki/Requirements)
