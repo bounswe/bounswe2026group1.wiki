@@ -24,3 +24,6 @@
 # Project Documentation
 * [Requirements](https://github.com/bounswe/bounswe2026group1/wiki/Requirements)
 * [Elicitation Questions](https://github.com/bounswe/bounswe2026group1/wiki/Elicitation-Questions-Neighborhood-Accessibility-Mapper)
+
+# Scenarios and Mock-ups
+* [Verifier Scenario](https://github.com/bounswe/bounswe2026group1/wiki/Verifier)
