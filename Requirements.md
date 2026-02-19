@@ -1,7 +1,7 @@
 # Glossary
 
 * **Report:** A user-submitted record of an accessibility issue or obstacle, containing geographic location, description, and attached media.
-* **Route:** A calculated path from a starting location to a destination, specifically tailored and filtered for wheelchair accessibility.
+* **Route:** A calculated path from a starting location to a destination, specifically tailored and filtered for accessibility.
 * **User:** A registered individual who can navigate routes, report new accessibility issues, and validate existing crowdsourced data.
 * **Pin/Marker:** A visual element on the interactive map indicating an unverified report, a verified obstacle, or a point of interest.
 
@@ -21,11 +21,10 @@ There should be only 1 type of user in the system: **Registered Users**.
 * **1.1.1.1.2** Users shall be able to start turn-by-turn navigation to a selected destination.
 * **1.1.1.1.3** Users shall be able to submit new accessibility reports with photos, location data, and text descriptions.
 * **1.1.1.1.4** Users shall be able to select and apply physical capacity filters for routing.
-* **1.1.1.1.5** Users shall be able to download and utilize offline map caches for their cities.
-* **1.1.1.1.6** Users shall be able to view unverified crowdsourced reports on the map.
-* **1.1.1.1.7** Users shall be able to open detailed issue panels to review pending reports.
-* **1.1.1.1.8** Users shall be able to play or view media (photos/videos) attached to the reports.
-* **1.1.1.1.9** Users shall be able to verify and confirm the validity of a report submitted by other users.
+* **1.1.1.1.5** Users shall be able to view unverified crowdsourced reports on the map.
+* **1.1.1.1.6** Users shall be able to open detailed issue panels to review pending reports.
+* **1.1.1.1.7** Users shall be able to play or view media (photos/videos) attached to the reports.
+* **1.1.1.1.8** Users shall be able to verify and confirm the validity of a report submitted by other users.
 
 #### 1.1.2 User Interactions
 * **1.1.2.1** Users shall be able to interact with the platform by contributing crowdsourced geographic data.
