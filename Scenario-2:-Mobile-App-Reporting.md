@@ -18,10 +18,10 @@
 3. **User** navigates to the "Reports" section from the menu and selects "New Report".
 4. **System** opens the "New Report" screen, automatically drops a pin on her exact current location, and prompts the user to add a media file.
 5. **User** taps the media upload button, selects the pre-taken photo of the obstacle from her gallery, and uploads it.
-6. **User** writes down a clear description of the issue (e.g., "Deep pothole blocking the curb ramp") in the provided text field.
+6. **User** writes down a clear description of the issue in the provided text field.
 7. **User** taps the "Post Report" button to submit.
-8. **System** processes the upload, logs the report data (photo, description, location) into the crowdsourced database, and displays a Success / Action Confirmation popup.
-9. **User** dismisses the popup and exits the reporting section, returning to her route.
+8. **System** processes the upload, logs the report data (photo, description, location) into the crowdsourced database.
+9. **User** exits the app.
 
 **Criteria**
 * **FR-1.1** The user shall be able to view the map.
