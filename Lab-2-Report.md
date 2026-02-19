@@ -38,6 +38,7 @@
   - Contributed to writing the scenario flow for Verifier Scenario [#14](https://github.com/bounswe/bounswe2026group1/issues/14)
 
 - **Yeldos Urashev**
-  - q
+  - Created the mock images for Mobile Routing Scenario [#16](https://github.com/bounswe/bounswe2026group1/issues/16)
+  - Contributed to writing scenario flow for Mobile Routing Scenario [#16](https://github.com/bounswe/bounswe2026group1/issues/16)
 
 
