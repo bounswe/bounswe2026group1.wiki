@@ -32,9 +32,15 @@
 * **FR-5.2** Users shall be ranked based on contribution or activity (e.g., number of verified reports submitted).
 * **NFR-1.1** The system shall support multiple concurrent users (handling simultaneous report uploads from different users).
 
-**Mock-up**
+<br>
 
-* <img width="420" height="662" alt="mockup 1" src="https://github.com/user-attachments/assets/b3fc24a6-2361-4f96-854d-82bcb8abc36b" />
-* <img width="420" height="662" alt="mockup 2" src="https://github.com/user-attachments/assets/2d1208c7-c7d8-4ffb-9dd8-7d159bed6936" />
-* <img width="420" height="656" alt="mockup 3" src="https://github.com/user-attachments/assets/06dbfebb-c1ff-42c6-baf7-546200ee807b" />
-* <img width="420" height="659" alt="mockup 4" src="https://github.com/user-attachments/assets/6e92ae65-4066-4b62-a9e8-c1f6d7f4fbbd" />
+**Mock-up** <br> <br>
+
+
+
+
+
+<img width="420" height="662" alt="mockup 1" src="https://github.com/user-attachments/assets/b3fc24a6-2361-4f96-854d-82bcb8abc36b" /> <br>
+<img width="420" height="662" alt="mockup 2" src="https://github.com/user-attachments/assets/2d1208c7-c7d8-4ffb-9dd8-7d159bed6936" /> <br>
+<img width="420" height="656" alt="mockup 3" src="https://github.com/user-attachments/assets/06dbfebb-c1ff-42c6-baf7-546200ee807b" /> <br>
+<img width="420" height="659" alt="mockup 4" src="https://github.com/user-attachments/assets/6e92ae65-4066-4b62-a9e8-c1f6d7f4fbbd" /> <br>
