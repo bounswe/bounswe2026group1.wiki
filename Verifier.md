@@ -34,6 +34,3 @@
 * **1.3.2** The system shall immediately flag the verified inaccessible node (e.g., broken elevator) to be avoided by the geospatial routing algorithm for users with mobility constraints.
 
 **Mock-up**
-* 
-* 
-*
