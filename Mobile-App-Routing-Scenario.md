@@ -32,3 +32,8 @@
 * **1.3.1** The system shall provide turn-by-turn accessible pedestrian navigation with both visual and audio cues.
 **Mock-up**
 ![alt](<img width="392" height="672" alt="1" src="https://github.com/user-attachments/assets/a62bb16b-b13c-455b-8be7-359a83af9c2e" />)
+
+![2](https://github.com/user-attachments/assets/9d16f462-47ce-41f1-8a17-9050e6391119)
+<img width="784" height="1344" alt="3" src="https://github.com/user-attachments/assets/3cbfef73-fc71-452f-a0d5-d66d7c6441c9" />
+
+
