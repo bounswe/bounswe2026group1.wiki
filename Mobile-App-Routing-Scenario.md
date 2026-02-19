@@ -31,9 +31,21 @@
 * **1.2.1** The system shall visually display the route's accessibility levels using a color-coded mapping system (e.g., green for accessible, yellow for moderate).
 * **1.3.1** The system shall provide turn-by-turn accessible pedestrian navigation with both visual and audio cues.
 **Mock-up**
-![alt](<img width="392" height="672" alt="1" src="https://github.com/user-attachments/assets/a62bb16b-b13c-455b-8be7-359a83af9c2e" />)
 
-![2](https://github.com/user-attachments/assets/9d16f462-47ce-41f1-8a17-9050e6391119)
-<img width="784" height="1344" alt="3" src="https://github.com/user-attachments/assets/3cbfef73-fc71-452f-a0d5-d66d7c6441c9" />
+
+<img width="1568" height="2688" alt="1" src="https://github.com/user-attachments/assets/f3c30ba0-eb4e-4f4e-bef1-238825b31534" />
+
+![2](https://github.com/user-attachments/assets/c0f9190d-a2c3-407c-85f1-70498b910212)
+
+<img width="784" height="1344" alt="3" src="https://github.com/user-attachments/assets/f0201bf1-af47-40c8-b0db-b4f562b35aa3" />
+
+<img width="784" height="1360" alt="4" src="https://github.com/user-attachments/assets/0e611e50-efce-474a-894f-eb8edc992010" />
+
+<img width="784" height="1360" alt="5" src="https://github.com/user-attachments/assets/8ac6a1db-1cd1-48c4-ace0-f44b5803f5fa" />
+
+<img width="784" height="1360" alt="6" src="https://github.com/user-attachments/assets/cad0df17-1be1-45b8-becc-8eea47b57147" />
+
+
+
 
 
