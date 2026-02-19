@@ -25,7 +25,9 @@
   - Contributed to writing the scenario flow for Verifier Scenario [#14](https://github.com/bounswe/bounswe2026group1/issues/14)
 
 - **Alaaddin Eren Namlı**
-  - q
+  - Contributed to writing the scenario flow for Mobile App Routing Scenario [#16](https://github.com/bounswe/bounswe2026group1/issues/16)
+  - Reviewed and edited other scenerios format [#14](https://github.com/bounswe/bounswe2026group1/issues/14) [#15](https://github.com/bounswe/bounswe2026group1/issues/15)
+  - Edited Requirements wiki page #8 (https://github.com/bounswe/bounswe2026group1/issues/8)
 
 - **Mert Özüstün**
   - Created the scenario flow for Scenario 3 [#15](https://github.com/bounswe/bounswe2026group1/issues/15)
