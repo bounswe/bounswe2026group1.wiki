@@ -31,5 +31,4 @@
 * **1.2.1** The system shall visually display the route's accessibility levels using a color-coded mapping system (e.g., green for accessible, yellow for moderate).
 * **1.3.1** The system shall provide turn-by-turn accessible pedestrian navigation with both visual and audio cues.
 **Mock-up**
-* 
-*
+![alt](url)
