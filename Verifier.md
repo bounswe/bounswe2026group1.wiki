@@ -26,11 +26,24 @@
 12. **System** instantly updates the map interface, changing the Boğaziçi metro icon to a red color, meaning the station is now marked as "inaccessible" for routing.
 
 **Criteria**
-* **1.1.1** The system shall display a web-based interactive map with distinct pins for unverified accessibility reports.
-* **1.1.2** The system shall provide a dynamic side panel UI to display detailed information and playback media (video/images) of crowdsourced reports.
-* **1.2.1** The system shall allow registered community members to review and validate pending crowdsourced reports.
-* **1.3.1** The system shall update the map node status in real-time (e.g., color-coding to red) upon successful verification of an obstacle.
-* **1.3.2** The system shall immediately flag the verified inaccessible node (e.g., broken elevator) to be avoided by the geospatial routing algorithm for users with mobility constraints.
+
+**User Requirements**
+
+* 1.1.1.1.5 Users shall be able to view unverified crowdsourced reports on the map.
+* 1.1.1.1.6 Users shall be able to open detailed issue panels to review pending reports.
+* 1.1.1.1.7 Users shall be able to play or view media (photos/videos) attached to the reports.
+* 1.1.1.1.8 Users shall be able to verify and confirm the validity of a report submitted by other users.
+* 1.1.2.2 Users shall be able to review and validate the reports submitted by others to ensure community map reliability.
+* 1.1.3.1 Users shall be required to register an account and log in to access the application.
+
+System Requirements
+
+* 1.2.1.1 The system shall load an interactive map centered on the user's saved home region or current GPS location upon opening.
+* 1.2.1.2 The system shall display pending, unverified reports using specific indicators.
+* 1.2.1.3 The system shall dynamically and instantly update the map interface when a report is verified by a user.
+* 1.2.3.1 The system shall display a detailed issue panel containing the report description and attached media when an unverified pin is clicked.
+* 1.2.3.2 The system shall provide an integrated media player to view or play attached media files.
+* 1.2.3.3 The system shall update the central database and log the validation event when a user clicks the verify button.
 
 **Mock-up**
 
