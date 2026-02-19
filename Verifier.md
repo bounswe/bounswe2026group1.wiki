@@ -34,3 +34,13 @@
 * **1.3.2** The system shall immediately flag the verified inaccessible node (e.g., broken elevator) to be avoided by the geospatial routing algorithm for users with mobility constraints.
 
 **Mock-up**
+
+
+<img width="1062" height="606" alt="1" src="https://github.com/user-attachments/assets/22717ccc-d8cf-40d1-8b56-e796e543bb9d" />
+<img width="1066" height="601" alt="2" src="https://github.com/user-attachments/assets/524c384a-4a69-449d-81bb-3c27e04d361a" />
+<img width="1066" height="605" alt="3" src="https://github.com/user-attachments/assets/33c713c9-7f5d-48bd-8b2d-9da5d25ef521" />
+<img width="1065" height="608" alt="4" src="https://github.com/user-attachments/assets/911e82c1-514d-4d18-86b6-ddc62643e555" />
+<img width="1067" height="603" alt="5" src="https://github.com/user-attachments/assets/521296e6-22c7-4308-a3f8-a29eb48e5da3" />
+<img width="1068" height="605" alt="6" src="https://github.com/user-attachments/assets/fcc1dcf5-a8ed-4d3f-8469-70311bbcb866" />
+<img width="1067" height="610" alt="7" src="https://github.com/user-attachments/assets/882cd554-67f7-4945-9ee6-bd42e68eca66" />
+<img width="1071" height="611" alt="8" src="https://github.com/user-attachments/assets/62ef6052-e7d1-4e00-88d2-7596383ee9a7" />
