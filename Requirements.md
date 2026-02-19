@@ -58,7 +58,6 @@ There should be only 1 type of user in the system: **Registered Users**.
 * **1.2.3.1** The system shall display a detailed issue panel containing the report description and attached media when an unverified pin is clicked.
 * **1.2.3.2** The system shall provide an integrated media player to view or play attached media files.
 * **1.2.3.3** The system shall update the central database and log the validation event when a user clicks the verify button.
-* **1.2.3.4** The system shall automatically close the detailed issue panel after a successful verification.
 
 #### 1.2.4 Routing & Navigation Engine
 * **1.2.4.1** The system shall geolocate searched destinations and cross-reference geographic data with the user's selected accessibility filters.
