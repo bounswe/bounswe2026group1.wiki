@@ -2,9 +2,7 @@
 
 * **Report:** A user-submitted record of an accessibility issue or obstacle, containing geographic location, description, and attached media.
 * **Route:** A calculated path from a starting location to a destination, specifically tailored and filtered for wheelchair accessibility.
-* **Validator:** A registered user who actively monitors and verifies crowdsourced reports to maintain map accuracy and reliability.
-* **Navigator:** A registered user who utilizes the system's search and routing engine to find safe, accessible paths.
-* **Reporter:** A registered user who submits new obstacles or accessibility data from the field to the system.
+* **User:** A registered individual who can navigate routes, report new accessibility issues, and validate existing crowdsourced data.
 * **Pin/Marker:** A visual element on the interactive map indicating an unverified report, a verified obstacle, or a point of interest.
 
 ---
@@ -16,34 +14,25 @@
 ### 1.1 User Requirements
 
 #### 1.1.1 User Types
-There should be 3 types of users: **guests**, **registered users** (reporters & navigators), and **validators**.
+There should be only 1 type of user in the system: **Registered Users**.
 
-**1.1.1.1 Guests**
-* **1.1.1.1.1** Guests shall be able to view the base interactive map.
-* **1.1.1.1.2** Guests shall be able to sign-up to become registered users.
-
-**1.1.1.2 Registered Users**
-* **1.1.1.2.1** Registered users shall be able to search for specific destinations using the search bar.
-* **1.1.1.2.2** Registered users shall be able to start turn-by-turn navigation to a selected destination.
-* **1.1.1.2.3** Registered users shall be able to submit new accessibility reports with photos, location data, and text descriptions.
-* **1.1.1.2.4** Registered users shall be able to select and apply physical capacity filters for routing.
-* **1.1.1.2.5** Registered users shall be able to download and utilize offline map caches for their cities.
-* **1.1.1.2.6** Registered users shall be able to perform the same actions as guests except sign-up.
-
-**1.1.1.3 Validators**
-* **1.1.1.3.1** Validators shall be able to view unverified crowdsourced reports on the map.
-* **1.1.1.3.2** Validators shall be able to open detailed issue panels to review pending reports.
-* **1.1.1.3.3** Validators shall be able to play or view media (photos/videos) attached to the reports.
-* **1.1.1.3.4** Validators shall be able to verify and confirm the validity of a report.
-* **1.1.1.3.5** Validators shall be able to perform the same actions as registered users.
+**1.1.1.1 Registered Users**
+* **1.1.1.1.1** Users shall be able to search for specific destinations using the search bar.
+* **1.1.1.1.2** Users shall be able to start turn-by-turn navigation to a selected destination.
+* **1.1.1.1.3** Users shall be able to submit new accessibility reports with photos, location data, and text descriptions.
+* **1.1.1.1.4** Users shall be able to select and apply physical capacity filters for routing.
+* **1.1.1.1.5** Users shall be able to download and utilize offline map caches for their cities.
+* **1.1.1.1.6** Users shall be able to view unverified crowdsourced reports on the map.
+* **1.1.1.1.7** Users shall be able to open detailed issue panels to review pending reports.
+* **1.1.1.1.8** Users shall be able to play or view media (photos/videos) attached to the reports.
+* **1.1.1.1.9** Users shall be able to verify and confirm the validity of a report submitted by other users.
 
 #### 1.1.2 User Interactions
 * **1.1.2.1** Users shall be able to interact with the platform by contributing crowdsourced geographic data.
-* **1.1.2.2** Validators shall be able to review and validate the reports submitted by other users to ensure community reliability.
+* **1.1.2.2** Users shall be able to review and validate the reports submitted by others to ensure community map reliability.
 
 #### 1.1.3 Sign up & Login
-* **1.1.3.1** Users shall be required to register an account and log in to submit reports or use advanced routing features.
-* **1.1.3.2** Users must be logged into the web application to perform validation tasks.
+* **1.1.3.1** Users shall be required to register an account and log in to access the application and perform any actions (routing, reporting, validating).
 
 #### 1.1.4 Profile Preferences
 * **1.1.4.1** Users shall be able to save specific geographic regions (e.g., home region) to their profiles.
@@ -57,7 +46,7 @@ There should be 3 types of users: **guests**, **registered users** (reporters & 
 #### 1.2.1 Map Interface
 * **1.2.1.1** The system shall load an interactive map centered on the user's saved home region or current GPS location upon opening.
 * **1.2.1.2** The system shall display pending, unverified reports using specific indicators (e.g., an exclamation mark pin).
-* **1.2.1.3** The system shall dynamically and instantly update the map interface when a report is verified (e.g., changing pin color to red for an inaccessible route).
+* **1.2.1.3** The system shall dynamically and instantly update the map interface when a report is verified by a user (e.g., changing pin color to red for an inaccessible route).
 
 #### 1.2.2 Reporting Module
 * **1.2.2.1** The system shall automatically drop a location pin based on the user's exact current device GPS location when creating a new report.
@@ -69,7 +58,7 @@ There should be 3 types of users: **guests**, **registered users** (reporters & 
 #### 1.2.3 Validation Module
 * **1.2.3.1** The system shall display a detailed issue panel containing the report description and attached media when an unverified pin is clicked.
 * **1.2.3.2** The system shall provide an integrated media player to view or play attached media files.
-* **1.2.3.3** The system shall update the central database and log the validation event when a validator clicks the verify button.
+* **1.2.3.3** The system shall update the central database and log the validation event when a user clicks the verify button.
 * **1.2.3.4** The system shall automatically close the detailed issue panel after a successful verification.
 
 #### 1.2.4 Routing & Navigation Engine
