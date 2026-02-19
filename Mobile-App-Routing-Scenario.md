@@ -30,6 +30,8 @@
 * **1.1.1** The system shall calculate pedestrian routes using a geospatial algorithm that incorporates user-specific mobility filters.
 * **1.2.1** The system shall visually display the route's accessibility levels using a color-coded mapping system (e.g., green for accessible, yellow for moderate).
 * **1.3.1** The system shall provide turn-by-turn accessible pedestrian navigation with both visual and audio cues.
+
+
 **Mock-up**
 
 
