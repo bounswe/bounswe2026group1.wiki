@@ -1,4 +1,3 @@
-# User Scenario
 
 ## 👤 User Profile
 **Name:** Eftelya Seçkin  
