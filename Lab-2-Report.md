@@ -12,7 +12,9 @@
 ## 🛠️ Individual Contributions
 
 - **Burak Altunay**
-  - q
+  - Created the scenario flow for Scenario 2 [#15](https://github.com/bounswe/bounswe2026group1/issues/15)
+  - Contributed to mock images for Scenario 2 [#15](https://github.com/bounswe/bounswe2026group1/issues/15)
+
 
 - **Osman Talha Çolakerol**
   - Created the mock images for Scenario 3 [#15](https://github.com/bounswe/bounswe2026group1/issues/15)
