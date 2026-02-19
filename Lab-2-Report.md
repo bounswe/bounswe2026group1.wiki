@@ -1,0 +1,37 @@
+# Lab 2 Report
+
+## 👥 Wiki Pages for Scenarios & Mock-ups
+
+* Scenario 1: [Verifier Scenario](https://github.com/bounswe/bounswe2026group1/wiki/Verifier)
+* Scenario 2: [Mobile App Routing Scenario](https://github.com/bounswe/bounswe2026group1/wiki/Mobile-App-Routing-Scenario)
+* Scenario 3: [Mobile App Reporting Scenario](https://github.com/bounswe/bounswe2026group1/wiki/Mobile-App-Reporting-Scenario)
+
+**Link to Requirements Wiki Page:** [Requirements](https://github.com/bounswe/bounswe2026group1/wiki/Requirements)
+
+
+## 🛠️ Individual Contributions
+
+- **Burak Altunay**
+  - q
+
+- **Osman Talha Çolakerol**
+  - Created the mock images for Scenario 3 [#15](https://github.com/bounswe/bounswe2026group1/issues/15)
+  - Contributed to writing the scenario flow for Scenario 3 [#15](https://github.com/bounswe/bounswe2026group1/issues/15)
+
+- **Efe Feyzi Mantaroğlu**
+  - q
+
+- **Alaaddin Eren Namlı**
+  - q
+
+- **Mert Özüstün**
+  - Created the scenario flow for Scenario 3 [#15](https://github.com/bounswe/bounswe2026group1/issues/15)
+  - Contributed to mock images for Scenario 3 [#15](https://github.com/bounswe/bounswe2026group1/issues/15)
+
+- **Mücahit Şimşek**
+  - q
+
+- **Yeldos Urashev**
+  - q
+
+
