@@ -1,4 +1,5 @@
 **User Profile**
+* https://www.canva.com/design/DAHBwiXq15Y/3bMYhf0llhtyTA4u6FoXiA/edit?utm_content=DAHBwiXq15Y&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
 * **Name:** Tyrion Lannister (35)
 * **Characteristics:** A resident from a wealthy family living in the Etiler neighborhood. He is a community-minded individual who is passionate about improving the quality of life and urban accessibility for everyone in his area.
 * **Pain Points:** He knows that unverified or outdated map data can leave people with mobility challenges stranded. He wants a reliable way to contribute without needing to be on the streets 24/7.
