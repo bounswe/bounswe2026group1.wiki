@@ -23,6 +23,7 @@
 - **Efe Feyzi Mantaroğlu**
   - Created the mock images for Verifier Scenario [#14](https://github.com/bounswe/bounswe2026group1/issues/14)
   - Contributed to writing the scenario flow for Verifier Scenario [#14](https://github.com/bounswe/bounswe2026group1/issues/14)
+  - Reviewed Mobile Routing Scenario [#16](https://github.com/bounswe/bounswe2026group1/issues/16)
 
 - **Alaaddin Eren Namlı**
   - Contributed to writing the scenario flow for Mobile App Routing Scenario [#16](https://github.com/bounswe/bounswe2026group1/issues/16)
@@ -38,6 +39,7 @@
 - **Mücahit Şimşek**
   - Created the mock images for Verifier Scenario [#14](https://github.com/bounswe/bounswe2026group1/issues/14)
   - Contributed to writing the scenario flow for Verifier Scenario [#14](https://github.com/bounswe/bounswe2026group1/issues/14)
+  - Reviewed Mobile Routing Scenario [#16](https://github.com/bounswe/bounswe2026group1/issues/16)
 
 - **Yeldos Urashev**
   - Created the mock images for Mobile Routing Scenario [#16](https://github.com/bounswe/bounswe2026group1/issues/16)
