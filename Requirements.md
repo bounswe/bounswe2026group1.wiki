@@ -78,7 +78,6 @@ There should be only 1 type of user in the system: **Registered Users**.
 ### 2.1 Availability
 * **2.1.1** The system shall be available and functional as a web application.
 * **2.1.2** The system shall be available and functional as a mobile application.
-* **2.1.3** The mobile system shall support offline map caches for continuous operation without an active internet connection.
 
 ### 2.2 Performance
 * **2.2.1** The system shall update map statuses instantly upon data validation across all connected clients.
