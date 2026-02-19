@@ -1,76 +1,38 @@
+**User Profile**
+* **Name:** Eftelya Seçkin (24)
+* **Characteristics:** A graduate student and an active, independent wheelchair user. She frequently navigates urban environments for daily activities such as commuting to university, meeting friends, and running errands. She is highly comfortable using mobile applications and relies on technology to improve her daily accessibility.
+* **Pain Points:** Encounters hazardous routes and physical obstacles that hinder her independence. She wants a quick and efficient way to warn the community about these sudden barriers.
 
-## 👤 User Profile
-**Name:** Eftelya Seçkin  
-**Age:** 24  
-**Occupation:** Graduate Student  
-**Mobility:** Wheelchair User  
+**Goals**
+* **Motivation:** She just encountered a hazardous obstacle on her route and took a picture of it. She wants to ensure other users are aware of this danger so they can avoid it.
+* **Goal:** To upload the pre-taken photo to the system, pinpoint its exact location, write a description of the issue, and successfully submit the report to the community platform.
 
-Eftelya is an active and independent individual who frequently navigates urban environments for daily activities such as commuting to university, meeting friends, and running errands. She is comfortable using mobile applications and relies on technology to improve accessibility in her daily life.
+**Pre-Conditions**
+* User is already registered and logged into the mobile application.
+* User has granted the app permissions for location sharing and media/gallery access.
+* The photo of the obstacle has already been taken and is saved on the user's device.
 
----
+**Main Flow**
+1. **User** opens the mobile application.
+2. **System** loads and displays the main dashboard and map view.
+3. **User** navigates to the "Reports" section from the menu and selects "New Report".
+4. **System** opens the "New Report" screen, automatically drops a pin on her exact current location, and prompts the user to add a media file.
+5. **User** taps the media upload button, selects the pre-taken photo of the obstacle from her gallery, and uploads it.
+6. **User** writes down a clear description of the issue (e.g., "Deep pothole blocking the curb ramp") in the provided text field.
+7. **User** taps the "Post Report" button to submit.
+8. **System** processes the upload, logs the report data (photo, description, location) into the crowdsourced database, and displays a Success / Action Confirmation popup.
+9. **User** dismisses the popup and exits the reporting section, returning to her route.
 
-## 🎯 Goals
-- She encountered the hazardous route. She wants to report it and let people know.
-- She took the picture of the obstacle.
-- After taking the picture of it, she wants to upload it to the system by selecting the exact location.
-- While uploading the picture, she also wants to write down the issue.
----
+**Criteria**
+* **FR-1.1** The user shall be able to view the map.
+* **FR-4.1** The user shall be able to create an account. *(Addressed in pre-conditions)*
+* **FR-4.2** The user shall be able to log into the system. *(Addressed in pre-conditions)*
+* **FR-4.3** Authorized users shall be able to create and edit map data (e.g., submitting new hazard reports).
+* **FR-5.1** The system shall include a leaderboard. *(Reports contribute to this)*
+* **FR-5.2** Users shall be ranked based on contribution or activity (e.g., number of verified reports submitted).
+* **NFR-1.1** The system shall support multiple concurrent users (handling simultaneous report uploads from different users).
 
-## ⚙️ Pre-Conditions
-- User is already registered and logged in.
-- User already allows location sharing and media sharing.
-- The photo is already taken.
-
----
-
-## 🔄 Main Flow
-
-Step-by-step interaction between **User** and **System**:
-
-1. Opens the application.
-2. Navigates to the "Reports" section.
-3. Selects "New Report".
-4. System opens the "New Report" section and asks to add a media file.
-5. Selects the photo and upload it.
-6. Writes down the issue.
-7. Posts the report and exits.
-
----
-
-## ✅ Criteria
-
-This scenario satisfies the following system requirements:
-
-- **FR-1.1** User shall be able to view the map.
-
-- **FR-2.1** System shall provide an optimized route from point A to point B.
-
-- **FR-3.1** System shall generate routes based on the user's disability preferences.
-
-- **FR-3.2** System shall prioritize accessible paths (e.g., ramps for physically disabled users).
-
-- **FR-4.1** User shall be able to create an account.
-
-- **FR-4.2** User shall be able to log into the system.
-
-- **FR-4.3** Authorized users shall be able to create and edit map data.
-
-- **FR-5.1** System shall include a leaderboard.
-
-- **FR-5.2** Users shall be ranked based on contribution or activity.
-
-- **NFR-1.1** System shall support multiple concurrent users.
-
-- **NFR-2.1** System shall be fault-tolerant during route navigation.
-
-- **NFR-2.2** System shall maintain functionality until route completion.
-
-
----
-
-## 🖼️ Mock-up
-Include visuals demonstrating key interactions.
-
-- Dashboard View
-- Action Confirmation Popup
-- Result / Success Screen
+**Mock-up**
+* 
+* 
+*
