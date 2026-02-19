@@ -24,13 +24,29 @@
 9. **User** exits the app.
 
 **Criteria**
-* **FR-1.1** The user shall be able to view the map.
-* **FR-4.1** The user shall be able to create an account. *(Addressed in pre-conditions)*
-* **FR-4.2** The user shall be able to log into the system. *(Addressed in pre-conditions)*
-* **FR-4.3** Authorized users shall be able to create and edit map data (e.g., submitting new hazard reports).
-* **FR-5.1** The system shall include a leaderboard. *(Reports contribute to this)*
-* **FR-5.2** Users shall be ranked based on contribution or activity (e.g., number of verified reports submitted).
-* **NFR-1.1** The system shall support multiple concurrent users (handling simultaneous report uploads from different users).
+This scenario satisfies the following requirements:
+
+- **1.1.1.1.3** Users shall be able to submit new accessibility reports with photos, location data, and text descriptions.
+
+- **1.1.3.1** Users shall be required to register an account and log in to access the application and perform any actions.
+
+- **1.1.4.3** Users shall be able to grant application permissions for device location sharing and media/gallery access.
+
+- **1.2.1.1** The system shall load an interactive map centered on the user's saved home region or current GPS location upon opening.
+
+- **1.2.2.1** The system shall automatically drop a location pin based on the user's exact current device GPS location when creating a new report.
+
+- **1.2.2.2** The system shall prompt and allow users to upload media files from their local device gallery.
+
+- **1.2.2.3** The system shall provide a text field for users to write a description of the reported issue.
+
+- **1.2.2.4** The system shall process, log, and store report data into the central crowdsourced database.
+
+- **1.2.2.5** The system shall display a confirmation upon successful report submission.
+
+- **2.3.1** The system shall require explicit user permission to access device location services.
+
+- **2.3.2** The system shall require explicit user permission to access the device's local media gallery.
 
 <br>
 
