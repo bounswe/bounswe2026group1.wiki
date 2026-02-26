@@ -1,4 +1,4 @@
 <img width="966" height="1367" alt="alaadin" src="https://github.com/user-attachments/assets/5d77e889-483d-4f3e-a38a-34a1f3fd04fe" />
 
 **Identified Ambiguities**
-*The current system logic assumes a real-time reporting model (Current Location = Incident Location). The system's automatic pinning of the current location creates a conflict for users who are no longer at the site of the obstacle. The requirements must consider pin adjustability: does the system allow the user to manually move the "dropped pin" after it is automatically placed? If the map is non-interactive, the user is forced to submit inaccurate data.*
+ - The current system logic assumes a real-time reporting model (Current Location = Incident Location). The system's automatic pinning of the current location creates a conflict for users who are no longer at the site of the obstacle. The requirements must consider *pin adjustability:* does the system allow the user to manually move the "dropped pin" after it is automatically placed? If the map is non-interactive, the user is forced to submit inaccurate data.
