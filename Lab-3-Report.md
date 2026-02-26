@@ -3,7 +3,6 @@ Diagram 1 : [https://github.com/bounswe/bounswe2026group1/wiki/Use%E2%80%90Case-
 Diagram 2: []
 Diagram 3: []
 
-...
 
 ## 🛠️ Individual Contributions
 - **Burak Altunay**
