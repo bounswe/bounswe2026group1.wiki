@@ -28,9 +28,9 @@
 * [Elicitation Questions](https://github.com/bounswe/bounswe2026group1/wiki/Elicitation-Questions-Neighborhood-Accessibility-Mapper)
 
 # Scenarios and Mock-ups
-* [Verifier Scenario](https://github.com/bounswe/bounswe2026group1/wiki/Verifier)
-* [Mobile App Routing Scenario](https://github.com/bounswe/bounswe2026group1/wiki/Mobile-App-Routing-Scenario)
-* [Mobile App Reporting Scenario](https://github.com/bounswe/bounswe2026group1/wiki/Mobile-App-Reporting-Scenario)
+* [Scenario 1 - Verifier](https://github.com/bounswe/bounswe2026group1/wiki/Verifier)
+* [Scenario 2 - Mobile App Routing](https://github.com/bounswe/bounswe2026group1/wiki/Mobile-App-Routing-Scenario)
+* [Scenerio 3 - Mobile App Reporting](https://github.com/bounswe/bounswe2026group1/wiki/Mobile-App-Reporting-Scenario)
 
 # Use Case Diagrams (Initial)
 * [Verifier Use-Case Diagram](https://github.com/bounswe/bounswe2026group1/wiki/Use%E2%80%90Case-Diagram-for-Verifier-Scenario)
