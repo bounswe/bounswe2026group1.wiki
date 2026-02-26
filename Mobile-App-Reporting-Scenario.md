@@ -1,4 +1,4 @@
-# Scenerio 3 - Mobile App Reporting
+# Scenario 3 - Mobile App Reporting
 
 **User Profile**
 * **Name:** Eftelya Seçkin (24)
