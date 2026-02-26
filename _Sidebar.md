@@ -31,3 +31,5 @@
 * [Verifier Scenario](https://github.com/bounswe/bounswe2026group1/wiki/Verifier)
 * [Mobile App Routing Scenario](https://github.com/bounswe/bounswe2026group1/wiki/Mobile-App-Routing-Scenario)
 * [Mobile App Reporting Scenario](https://github.com/bounswe/bounswe2026group1/wiki/Mobile-App-Reporting-Scenario)
+
+# Use Case Diagrams (Initial)
