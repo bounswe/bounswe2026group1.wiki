@@ -1,5 +1,5 @@
 Wiki Pages for Use Case Diagrams
-Diagram 1 : [https://github.com/bounswe/bounswe2026group1/wiki/Use%E2%80%90Case-Diagram-for-Verifier-Scenario]
+Diagram 1 : [Scenario 1- Verifier](https://github.com/bounswe/bounswe2026group1/wiki/Use%E2%80%90Case-Diagram-for-Verifier-Scenario)
 Diagram 2: []
 Diagram 3: []
 
