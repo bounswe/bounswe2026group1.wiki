@@ -35,3 +35,5 @@
 
 # Use Case Diagrams (Initial)
 * [Scenario 1 - Use-Case Diagram](https://github.com/bounswe/bounswe2026group1/wiki/Use%E2%80%90Case-Diagram-for-Verifier-Scenario)
+* [Scenario 2 - Use-Case Diagram](https://github.com/bounswe/bounswe2026group1/wiki/Scenario-2-%E2%80%90-Use-Case-Diagram)
+* [Scenario 3 - Use-Case Diagram]()
