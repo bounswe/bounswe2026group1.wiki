@@ -33,3 +33,4 @@
 * [Mobile App Reporting Scenario](https://github.com/bounswe/bounswe2026group1/wiki/Mobile-App-Reporting-Scenario)
 
 # Use Case Diagrams (Initial)
+* [Verifier Use-Case Diagram](https://github.com/bounswe/bounswe2026group1/wiki/Use%E2%80%90Case-Diagram-for-Verifier-Scenario)
