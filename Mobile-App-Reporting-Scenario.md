@@ -26,17 +26,16 @@
 9. **User** exits the app.
 
 **Criteria**
+
 This scenario satisfies the following requirements:
 
-- **1.1.1.1.3** Users shall be able to submit new accessibility reports with photos, location data, and text descriptions.
+* **1.1.1.2.1** Registered users shall be able to submit new accessibility reports with photos, location data, and text descriptions.
 
-- **1.1.3.1** Users shall be required to register an account and log in to access the application and perform any actions.
+* **1.1.3.1** Users shall provide their real names, e-mail addresses, and passwords to sign up.
 
-- **1.1.4.3** Users shall be able to grant application permissions for device location sharing and media/gallery access.
+* **1.1.4.2** Users shall be able to grant or revoke application permissions for device location sharing and media/gallery access.
 
-- **1.2.1.1** The system shall load an interactive map centered on the user's saved home region or current GPS location upon opening.
-
-- **1.2.2.1** The system shall automatically drop a location pin based on the user's exact current device GPS location when creating a new report.
+* **1.2.1.1** The system shall load an interactive map centered on the current GPS location upon opening.
 
 - **1.2.2.2** The system shall prompt and allow users to upload media files from their local device gallery.
 
