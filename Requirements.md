@@ -14,36 +14,47 @@
 ### 1.1 User Requirements
 
 #### 1.1.1 User Types
-There should be only 1 type of user in the system: **Registered Users**.
+There are 3 types of users: Guest User, Registered User and Admin User
 
-**1.1.1.1 Registered Users**
-* **1.1.1.1.1** Users shall be able to search for specific destinations using the search bar.
-* **1.1.1.1.2** Users shall be able to start turn-by-turn navigation to a selected destination.
-* **1.1.1.1.3** Users shall be able to submit new accessibility reports with photos, location data, and text descriptions.
-* **1.1.1.1.4** Users shall be able to select and apply physical capacity filters for routing.
-* **1.1.1.1.5** Users shall be able to view unverified crowdsourced reports on the map.
-* **1.1.1.1.6** Users shall be able to open detailed issue panels to review pending reports.
-* **1.1.1.1.7** Users shall be able to play or view media (photos/videos) attached to the reports.
-* **1.1.1.1.8** Users shall be able to verify and confirm the validity of a report submitted by other users.
+
+**1.1.1.1 Guest Users**
+* **1.1.1.1.1** Guest users shall be able to search for specific destinations using the search bar.
+* **1.1.1.1.2** Guest users shall be able to start turn-by-turn navigation to a selected destination.
+* **1.1.1.1.3** Guest users shall be able to select and apply physical capacity filters for routing.
+* **1.1.1.1.4** Guest users shall be able to view crowdsourced reports on the map.
+* **1.1.1.1.5** Guest users shall be able to open detailed issue panels to view reports.
+* **1.1.1.1.6** Guest users shall be able to play or view media (photos/videos) attached to the reports.
+
+**1.1.1.2 Registered Users**
+* **1.1.1.2.1** Registered users shall be able to submit new accessibility reports with photos, location data, and text descriptions.
+* **1.1.1.2.2** Registered users shall be able to verify and confirm the validity of a report submitted by other users.
+* **1.1.1.2.3** Registered users shall be able to perform the same actions as guest users except sign-up.
+
+**1.1.1.3 Admin Users**
+* **1.1.1.3.1** Admin users can change another user's status to banned or unbanned.
+* **1.1.1.3.2** Admin users can delete any report.
+* **1.1.1.3.3** Admin users can edit any report by hiding/removing verifications/unverifications or hiding/removing comments.
 
 #### 1.1.2 User Interactions
-* **1.1.2.1** Users shall be able to interact with the platform by contributing crowdsourced geographic data.
-* **1.1.2.2** Users shall be able to review and validate the reports submitted by others to ensure community map reliability.
+* **1.1.2.1** All users shall be able to interact with the platform by contributing crowdsourced geographic data.
+* **1.1.2.2** Registered users shall be able to review and validate the reports submitted by others to ensure community map reliability.
 
 #### 1.1.3 Sign up & Login
-* **1.1.3.1** Users shall be required to register an account and log in to access the application and perform any actions (routing, reporting, validating).
+* **1.1.3.1** Users shall provide their real names, e-mail addresses, and passwords to sign up.
+* **1.1.3.2** E-mail addresses shall be unique.
+* **1.1.3.3** User passwords shall meet safety criteria
+* **1.1.3.4** E-mail addresses shall be confirmed.
 
 #### 1.1.4 Profile Preferences
-* **1.1.4.1** Users shall be able to save specific geographic regions (e.g., home region) to their profiles.
-* **1.1.4.2** Users shall be able to set and save accessibility routing filters based on their physical capacity.
-* **1.1.4.3** Users shall be able to grant or revoke application permissions for device location sharing and media/gallery access.
+* **1.1.4.1** Users shall be able to set and save accessibility routing filters based on their physical capacity.
+* **1.1.4.2** Users shall be able to grant or revoke application permissions for device location sharing and media/gallery access.
 
 ---
 
 ### 1.2 System Requirements
 
 #### 1.2.1 Map Interface
-* **1.2.1.1** The system shall load an interactive map centered on the user's saved home region or current GPS location upon opening.
+* **1.2.1.1** The system shall load an interactive map centered on the current GPS location upon opening.
 * **1.2.1.2** The system shall display pending, unverified reports using specific indicators (e.g., an exclamation mark pin).
 * **1.2.1.3** The system shall dynamically and instantly update the map interface when a report is verified by a user (e.g., changing pin color to red for an inaccessible route).
 
@@ -55,7 +66,7 @@ There should be only 1 type of user in the system: **Registered Users**.
 * **1.2.2.5** The system shall display a success or action confirmation popup upon successful report submission.
 
 #### 1.2.3 Validation Module
-* **1.2.3.1** The system shall display a detailed issue panel containing the report description and attached media when an unverified pin is clicked.
+* **1.2.3.1** The system shall display a detailed issue panel containing the report description and attached media when a report is clicked.
 * **1.2.3.2** The system shall provide an integrated media player to view or play attached media files.
 * **1.2.3.3** The system shall update the central database and log the validation event when a user clicks the verify button.
 
@@ -77,6 +88,7 @@ There should be only 1 type of user in the system: **Registered Users**.
 ### 2.1 Availability
 * **2.1.1** The system shall be available and functional as a web application.
 * **2.1.2** The system shall be available and functional as a mobile application.
+* **2.1.3** The system shall run, although limited, from offline cache when the internet connection is lost.
 
 ### 2.2 Performance
 * **2.2.1** The system shall update map statuses instantly upon data validation across all connected clients.
