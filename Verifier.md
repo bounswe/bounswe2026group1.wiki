@@ -31,12 +31,11 @@
 
 **User Requirements**
 
-* 1.1.1.1.5 Users shall be able to view unverified crowdsourced reports on the map.
-* 1.1.1.1.6 Users shall be able to open detailed issue panels to review pending reports.
-* 1.1.1.1.7 Users shall be able to play or view media (photos/videos) attached to the reports.
+* 1.1.1.1.4 Guest users shall be able to view crowdsourced reports on the map.
+* 1.1.1.1.5 Guest users shall be able to open detailed issue panels to view reports.
+* 1.1.1.1.6 Guest users shall be able to play or view media (photos/videos) attached to the reports.
 * 1.1.1.1.8 Users shall be able to verify and confirm the validity of a report submitted by other users.
-* 1.1.2.2 Users shall be able to review and validate the reports submitted by others to ensure community map reliability.
-* 1.1.3.1 Users shall be required to register an account and log in to access the application.
+* 1.1.1.2.2 Registered users shall be able to verify and confirm the validity of a report submitted by other users.
 
 System Requirements
 
