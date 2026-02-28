@@ -15,7 +15,7 @@
 * The system's real-time crowdsourced data validation module is active.
 
 **Main Flow**
-1. **User** opens the web application, and the **System** loads the interactive map centered on his saved home region, Etiler.
+1. **User** opens the web application, and the **System** loads the interactive map centered on his current location, Etiler.
 2. **User** scans the map to check for any newly reported accessibility issues.
 3. **System** displays a small "exclamation mark" pin on top of the Boğaziçi metro stop, indicating a pending, unverified user report.
 4. **User** clicks on the metro icon.
@@ -31,20 +31,19 @@
 
 **User Requirements**
 
-* 1.1.1.1.4 Guest users shall be able to view crowdsourced reports on the map.
-* 1.1.1.1.5 Guest users shall be able to open detailed issue panels to view reports.
-* 1.1.1.1.6 Guest users shall be able to play or view media (photos/videos) attached to the reports.
-* 1.1.1.1.8 Users shall be able to verify and confirm the validity of a report submitted by other users.
-* 1.1.1.2.2 Registered users shall be able to verify and confirm the validity of a report submitted by other users.
+* **1.1.1.1.4** Guest users shall be able to view crowdsourced reports on the map.
+* **1.1.1.1.5** Guest users shall be able to open detailed issue panels to view reports.
+* **1.1.1.1.6** Guest users shall be able to play or view media (photos/videos) attached to the reports.
+* **1.1.1.2.2** Registered users shall be able to verify and confirm the validity of a report submitted by other users.
 
 System Requirements
 
-* 1.2.1.1 The system shall load an interactive map centered on the user's saved home region or current GPS location upon opening.
-* 1.2.1.2 The system shall display pending, unverified reports using specific indicators.
-* 1.2.1.3 The system shall dynamically and instantly update the map interface when a report is verified by a user.
-* 1.2.3.1 The system shall display a detailed issue panel containing the report description and attached media when an unverified pin is clicked.
-* 1.2.3.2 The system shall provide an integrated media player to view or play attached media files.
-* 1.2.3.3 The system shall update the central database and log the validation event when a user clicks the verify button.
+* **1.2.1.1** The system shall load an interactive map centered on the user's current GPS location upon opening.
+* **1.2.1.2** The system shall display pending, unverified reports using specific indicators.
+* **1.2.1.3** The system shall dynamically and instantly update the map interface when a report is verified by a user.
+* **1.2.3.1** The system shall display a detailed issue panel containing the report description and attached media when an unverified pin is clicked.
+* **1.2.3.2** The system shall provide an integrated media player to view or play attached media files.
+* **1.2.3.3** The system shall update the central database and log the validation event when a user clicks the verify button.
 
 **Mock-up**
 
