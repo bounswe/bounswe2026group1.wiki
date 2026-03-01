@@ -50,3 +50,5 @@
 * **2.4.1** The system's routing algorithm shall prioritize cross-referencing against verified crowdsourced data over unverified data to ensure user safety.
 
 **Mock-up**
+
+![unnamed](https://github.com/user-attachments/assets/6da90b28-bcca-479e-b177-19fa703c9e78)
