@@ -1,4 +1,4 @@
-# Scenario 4 - Web Reporter
+# Scenario 4 - Web Reporting
 
 **User Profile**
 * **Name:** Ceren Kaya (22)
@@ -41,9 +41,15 @@
 * **1.2.2.4** The system shall process, log, and store report data (media, description, location) into the central crowdsourced database.
 * **1.2.2.5** The system shall display a success or action confirmation popup upon successful report submission.
 
+
 **Non-functional Requirements**
 * **2.1.1** The system shall be available and functional as a web application.
 * **2.3.1** The system shall require explicit user permission to access device location services.
-* **2.3.2** The system shall require explicit user permission to access the device's local media gallery.
+* **2.3.2** The system shall require explicit user permission to access the device's l
+
 
 **Mock-up**
+![unnamed](https://github.com/user-attachments/assets/9c82c1ad-727e-4984-950c-a30af01e0416)
+![unnamed](https://github.com/user-attachments/assets/9a64cf47-f0bf-48a6-8171-41e4d2784945)
+![unnamed](https://github.com/user-attachments/assets/de3fcfe7-27d9-4e3f-b05a-cb5fc1c7f941)
+ocal media gallery.
