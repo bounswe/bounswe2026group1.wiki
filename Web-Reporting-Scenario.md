@@ -45,11 +45,10 @@
 **Non-functional Requirements**
 * **2.1.1** The system shall be available and functional as a web application.
 * **2.3.1** The system shall require explicit user permission to access device location services.
-* **2.3.2** The system shall require explicit user permission to access the device's l
+* **2.3.2** The system shall require explicit user permission to access the device's local media gallery.
 
 
 **Mock-up**
 ![unnamed](https://github.com/user-attachments/assets/9c82c1ad-727e-4984-950c-a30af01e0416)
 ![unnamed](https://github.com/user-attachments/assets/9a64cf47-f0bf-48a6-8171-41e4d2784945)
 ![unnamed](https://github.com/user-attachments/assets/de3fcfe7-27d9-4e3f-b05a-cb5fc1c7f941)
-ocal media gallery.
