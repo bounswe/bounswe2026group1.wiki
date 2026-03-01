@@ -1,0 +1,46 @@
+# Scenario 5 - Guest User
+
+**User Profile**
+* **Name:** Kemal Yılmaz (60)
+* **Characteristics:** A retired citizen visiting relatives in Istanbul for a short time. He recently had knee surgery, so he struggles with stairs and steep inclines.
+* **Pain Points:** He doesn't want to deal with the hassle of signing up for a new app, filling out forms, or remembering passwords just to find his way around a city he's only visiting for a few days.
+
+**Goals**
+* **Motivation:** He wants to find a safe, flat path down to the Kadıköy coast without straining his knee.
+* **Goal:** To search for a destination, apply physical capacity filters (e.g., no stairs), and use voice navigation without creating an account or logging in.
+
+**Pre-Conditions**
+* User has opened the application but is not logged in (Guest state).
+* User has granted the application permission to access device location services.
+
+**Main Flow**
+1. **User** opens the application, and the **System** loads the interactive map centered on his current GPS location.
+2. **User** uses the search bar to search for a specific destination ("Moda Coast").
+3. **System** geolocates the searched destination.
+4. **User** selects and applies physical capacity filters to exclude stairs and steep inclines from the route.
+5. **System** cross-references the geographic data with the selected filters and utilizes its geospatial routing algorithm and existing crowdsourced data to calculate accessible paths.
+6. **System** calculates and offers multiple route options, displaying color-coded paths (e.g., Green = accessible) along with the estimated time of arrival (ETA) and total distance.
+7. **User** selects the most suitable "Green" route and taps to start navigation.
+8. **System** tracks the user's live location via device GPS during active navigation.
+9. **System** provides turn-by-turn navigation with audio cues and high-contrast visual cues highlighting the safe path.
+10. **User** reaches the destination, and the **System** displays a "Trip Complete" summary showing the distance traveled and elevation avoided.
+
+**Criteria**
+
+**User Requirements**
+* **1.1.1.1.1** Guest users shall be able to search for specific destinations using the search bar.
+* **1.1.1.1.2** Guest users shall be able to start turn-by-turn navigation to a selected destination.
+* **1.1.1.1.3** Guest users shall be able to select and apply physical capacity filters for routing.
+
+**System Requirements**
+* **1.2.4.1** The system shall geolocate searched destinations and cross-reference geographic data with the user's selected accessibility filters.
+* **1.2.4.2** The system shall utilize a geospatial routing algorithm and existing crowdsourced data to calculate accessible paths.
+* **1.2.4.3** The system shall calculate and display the total distance and estimated time of arrival (ETA) for generated routes.
+* **1.2.4.4** The system shall display a color-coded path on the map preview to indicate accessibility levels.
+* **1.2.4.5** The system shall offer and display multiple route options for the user to review.
+* **1.2.4.6** The system shall provide turn-by-turn navigation with audio cues.
+* **1.2.4.7** The system shall provide high-contrast visual cues during navigation, highlighting safe paths with distinct visual lines.
+* **1.2.4.8** The system shall track the user's live location via device GPS during active navigation.
+* **1.2.4.9** The system shall display a "Trip Complete" summary showing the distance traveled and elevation avoided upon reaching the destination.
+
+**Mock-up**
