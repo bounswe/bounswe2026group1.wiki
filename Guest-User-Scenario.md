@@ -51,4 +51,4 @@
 
 **Mock-up**
 
-![unnamed](https://github.com/user-attachments/assets/6da90b28-bcca-479e-b177-19fa703c9e78)
+<img width="617" height="1024" alt="image" src="https://github.com/user-attachments/assets/0426cbd1-2667-4d49-89fa-f7e47140ef62" />
