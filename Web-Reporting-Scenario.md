@@ -30,6 +30,7 @@
 
 **User Requirements**
 * **1.1.1.2.1** Registered users shall be able to submit new accessibility reports with photos, location data, and text descriptions.
+* **1.1.2.1** All users shall be able to interact with the platform by contributing crowdsourced geographic data.
 
 **System Requirements**
 * **1.2.1.1** The system shall load an interactive map centered on the current GPS location upon opening.
@@ -39,5 +40,10 @@
 * **1.2.2.3** The system shall provide a text field for users to write a description of the reported issue.
 * **1.2.2.4** The system shall process, log, and store report data (media, description, location) into the central crowdsourced database.
 * **1.2.2.5** The system shall display a success or action confirmation popup upon successful report submission.
+
+**Non-functional Requirements**
+* **2.1.1** The system shall be available and functional as a web application.
+* **2.3.1** The system shall require explicit user permission to access device location services.
+* **2.3.2** The system shall require explicit user permission to access the device's local media gallery.
 
 **Mock-up**
