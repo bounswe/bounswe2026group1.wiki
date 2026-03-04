@@ -44,4 +44,7 @@
 # Use Case Diagram (Final)
 * [Use Case Diagram (Final)](https://github.com/bounswe/bounswe2026group1/wiki/Use-Case-Diagram-(Final))
 
+# Class Diagram
+* [Class Diagram](https://github.com/bounswe/bounswe2026group1/wiki/Class-Diagram)
+
 
