@@ -2,7 +2,8 @@
 
 ## 🛠️ Individual Contributions
 - **Burak Altunay**
-  - Discussed sequence diagrams & distributed individual workload
+  - Discussed sequence diagrams & distributed individual workload:
+    - Self-assigned delete/modify report sequence diagram
   - Discussed UML class diagrams, referring to use-case scenarios and requirements
 
 - **Mustafa Aytekin**
