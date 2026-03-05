@@ -18,7 +18,7 @@
 1. **User** opens the mobile application.
 2. **System** loads and displays the main dashboard and map view.
 3. **User** navigates to the "Reports" section from the menu and selects "New Report".
-4. **System** opens the "New Report" screen, automatically drops a pin on her exact current location, and prompts the user to add a media file.
+4. **System** opens the "New Report" screen, automatically drops a moveable pin on her exact current location that can be relocated, and prompts the user to add a media file.
 5. **User** taps the media upload button, selects the pre-taken photo of the obstacle from her gallery, and uploads it.
 6. **User** writes down a clear description of the issue in the provided text field.
 7. **User** taps the "Post Report" button to submit.
