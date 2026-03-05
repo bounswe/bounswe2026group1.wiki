@@ -24,6 +24,3 @@
 
 - **Yeldos Urashev**
   - 
-
-- **Mustafa Aytekin**
-  - 
