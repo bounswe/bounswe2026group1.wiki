@@ -1,4 +1,10 @@
-# Neighborhood Accessibility Mapper
+
+<p align="center">
+  <img width="512" height="512" alt="mapcess" src="https://github.com/user-attachments/assets/31462bfa-c6bc-441d-9bf3-9cc2c8ae928f" />
+</p>
+
+
+# 🗺️ Neighborhood Accessibility Mapper
 
 ## Weekly Meetings
 Every tuesday, 9 PM
