@@ -24,11 +24,19 @@ There are 3 types of users: Guest User, Registered User and Admin User
 * **1.1.1.1.4** Guest users shall be able to view crowdsourced reports on the map.
 * **1.1.1.1.5** Guest users shall be able to open detailed issue panels to view reports.
 * **1.1.1.1.6** Guest users shall be able to play or view media (photos/videos) attached to the reports.
+* **1.1.1.1.7** Guest users shall be able to filter reports by criteria such as status (verified/unverified) or date.
+* **1.1.1.1.8** Guest users shall be able to view profile pages of registered users by interacting with submitted reports.
 
 **1.1.1.2 Registered Users**
 * **1.1.1.2.1** Registered users shall be able to submit new accessibility reports with photos, location data, and text descriptions.
 * **1.1.1.2.2** Registered users shall be able to verify and confirm the validity of a report submitted by other users.
 * **1.1.1.2.3** Registered users shall be able to perform the same actions as guest users except sign-up.
+* **1.1.1.2.4** Registered users shall be able to view a list of their previously created reports.
+* **1.1.1.2.5** Registered users shall be able to edit the description of their own previously submitted reports.
+* **1.1.1.2.6** Registered users shall be able to remove their own previously submitted reports.
+* **1.1.1.2.7** Registered users shall be able to replace or update the media attached to their own previously submitted reports.
+* **1.1.1.2.8** Registered users shall be able to view their own profile, displaying their account information.
+
 
 **1.1.1.3 Admin Users**
 * **1.1.1.3.1** Admin users can change another user's status to banned or unbanned.
