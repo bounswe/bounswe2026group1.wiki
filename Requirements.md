@@ -54,7 +54,7 @@ There are 3 types of users: Guest User, Registered User and Admin User
   * **1.1.3.3.1** A safe password must be at least 8 characters long.
   * **1.1.3.3.2** A safe password must contain at least 1 uppercase letter and 1 lowercase letter.
   * **1.1.3.3.3** A safe password must contain at least 1 special character (e.g., !,@,_,-).
-* **1.1.3.4** E-mail addresses shall be confirmed.
+* **1.1.3.4** E-mail addresses shall be confirmed via clicking a time-limited verification link sent to the corresponding adress.
 
 #### 1.1.4 Profile Preferences
 * **1.1.4.1** Users shall be able to set and save accessibility routing filters based on their physical capacity.
