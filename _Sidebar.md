@@ -1,3 +1,7 @@
+
+<img width="256" height="256" alt="logo" src="https://github.com/user-attachments/assets/7066c7c6-b30d-496d-9f0f-87b59c10f0f9" />
+
+
 <details>
 <summary><strong>Team Members</strong></summary>
 
@@ -47,5 +51,3 @@
 
 # Class Diagram
 * [Class Diagram](https://github.com/bounswe/bounswe2026group1/wiki/Class-Diagram)
-
-
