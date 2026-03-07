@@ -43,6 +43,9 @@ There are 3 types of users: Guest User, Registered User and Admin User
 * **1.1.3.1** Users shall provide their real names, e-mail addresses, and passwords to sign up.
 * **1.1.3.2** E-mail addresses shall be unique.
 * **1.1.3.3** User passwords shall meet safety criteria
+  * **1.1.3.3.1** A safe password must be at least 8 characters long.
+  * **1.1.3.3.2** A safe password must contain at least 1 uppercase letter and 1 lowercase letter.
+  * **1.1.3.3.3** A safe password must contain at least 1 special character (e.g., !,@,_,-).
 * **1.1.3.4** E-mail addresses shall be confirmed.
 
 #### 1.1.4 Profile Preferences
