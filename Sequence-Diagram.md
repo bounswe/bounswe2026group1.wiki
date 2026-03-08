@@ -4,7 +4,7 @@
 
 # **Registered User Navigation with Filters**
 
-<img width="1142" height="1230" alt="sequence2 drawio" src="https://github.com/user-attachments/assets/99860d89-98b5-4b45-b7b1-2dbfa5b85951" />
+<img width="2440" height="3420" alt="sequence - Page 1-3" src="https://github.com/user-attachments/assets/fbd0ebff-736e-4419-8f37-e98ab098f675" />
 
 # **Registered User Creates Report**
 
