@@ -4,4 +4,5 @@
 
 
 **Registered User Creates Report**
-<img width="2554" height="1237" alt="Blank diagram" src="https://github.com/user-attachments/assets/9279bc8c-5d4f-4be5-927b-86182700ddf9" />
+
+<img width="2554" height="1237" alt="Blank diagram (1)" src="https://github.com/user-attachments/assets/6911fc87-9c82-49e5-b0ba-8513850367ed" />
