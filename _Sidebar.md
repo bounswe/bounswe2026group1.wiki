@@ -52,3 +52,5 @@
 
 # Class Diagram
 * [Class Diagram](https://github.com/bounswe/bounswe2026group1/wiki/Class-Diagram)
+# Sequence Diagram 
+* [Sequence Diagram](https://github.com/bounswe/bounswe2026group1/wiki/Sequence-Diagram)
