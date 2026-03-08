@@ -13,6 +13,10 @@
 
 <img width="872" height="811" alt="image" src="https://github.com/user-attachments/assets/4b49ac90-92f1-4a64-a007-1ca604c9b55a" />
 
+# **Admin Bans User**
+
+<img width="651" height="536" alt="image" src="https://github.com/user-attachments/assets/6b0fbeed-2e04-4538-b222-8ac29efff506" />
+
 # **User Registration**
 
 <img width="872"  alt="Register" src="https://github.com/user-attachments/assets/f936db8f-478a-44e7-a67c-377279a9c025" />
