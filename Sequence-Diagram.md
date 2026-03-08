@@ -3,15 +3,15 @@
 
 
 
-**Registered User Creates Report**
+- **Registered User Creates Report**
 
 <img width="2554" height="1237" alt="Blank diagram (1)" src="https://github.com/user-attachments/assets/6911fc87-9c82-49e5-b0ba-8513850367ed" />
 
-**Admin Deletes/Modifies Report**
+- **Admin Deletes/Modifies Report**
 
 <img width="872" height="811" alt="image" src="https://github.com/user-attachments/assets/4b49ac90-92f1-4a64-a007-1ca604c9b55a" />
 
-**User Registration**
+- **User Registration**
 <img width="872"  alt="Register" src="https://github.com/user-attachments/assets/f936db8f-478a-44e7-a67c-377279a9c025" />
 
 
