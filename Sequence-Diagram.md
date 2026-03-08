@@ -18,4 +18,7 @@
 
 <img width="872"  alt="Register" src="https://github.com/user-attachments/assets/f936db8f-478a-44e7-a67c-377279a9c025" />
 
+# **User Searches for a Place in Map**
+
+<img width="1062" height="692" alt="sequence" src="https://github.com/user-attachments/assets/75a7f5e5-53f9-4eac-91e7-5ec121cc6b98" />
 
