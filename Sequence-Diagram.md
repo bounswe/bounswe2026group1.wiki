@@ -22,3 +22,8 @@
 
 <img width="1062" height="692" alt="sequence" src="https://github.com/user-attachments/assets/75a7f5e5-53f9-4eac-91e7-5ec121cc6b98" />
 
+# **User Searches for a Report in Forum**
+
+![ForumSearchBar_SequenceDiagram](https://github.com/user-attachments/assets/5a58d2de-6e4d-4e9d-9b2e-bf90a4157363)
+
+
