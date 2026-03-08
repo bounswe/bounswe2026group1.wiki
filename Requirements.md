@@ -75,6 +75,7 @@ There are 3 types of users: Guest User, Registered User and Admin User
 * **1.2.2.3** The system shall provide a text field for users to write a description of the reported issue.
 * **1.2.2.4** The system shall process, log, and store report data (media, description, location) into the central crowdsourced database.
 * **1.2.2.5** The system shall display a success or action confirmation popup upon successful report submission.
+* **1.2.2.6 (NEW)** The system shall provide a predefined set of "tags" for users to choose from to classify the situation being reported.
 
 #### 1.2.3 Validation Module
 * **1.2.3.1** The system shall display a detailed issue panel containing the report description and attached media when a report is clicked.
