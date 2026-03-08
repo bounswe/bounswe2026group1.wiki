@@ -12,5 +12,5 @@
 <img width="872" height="811" alt="image" src="https://github.com/user-attachments/assets/4b49ac90-92f1-4a64-a007-1ca604c9b55a" />
 
 **User Registration**
-<img width="872" height="1399" alt="Register" src="https://github.com/user-attachments/assets/1334dc44-8274-45f9-ba0f-abd76ed2bdb2" />
+<img width="872" alt="Register" src="https://github.com/user-attachments/assets/1334dc44-8274-45f9-ba0f-abd76ed2bdb2" />
 
