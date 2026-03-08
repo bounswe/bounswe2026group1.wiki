@@ -37,6 +37,8 @@ This scenario satisfies the following requirements:
 
 * **1.2.1.1** The system shall load an interactive map centered on the current GPS location upon opening.
 
+* **1.2.2.1** The system shall automatically drop a moveable location pin based on the user's exact current device GPS location as default when creating a new report.
+
 - **1.2.2.2** The system shall prompt and allow users to upload media files from their local device gallery.
 
 - **1.2.2.3** The system shall provide a text field for users to write a description of the reported issue.
