@@ -70,7 +70,7 @@ There are 3 types of users: Guest User, Registered User and Admin User
 * **1.2.1.3** The system shall dynamically and instantly update the map interface when a report is verified by a user (e.g., changing pin color to red for an inaccessible route).
 
 #### 1.2.2 Reporting Module
-* **1.2.2.1** The system shall automatically drop a location pin based on the user's exact current device GPS location when creating a new report.
+* **1.2.2.1** The system shall automatically drop a moveable location pin based on the user's exact current device GPS location as default when creating a new report.
 * **1.2.2.2** The system shall prompt and allow users to upload media files (photos) from their local device gallery.
 * **1.2.2.3** The system shall provide a text field for users to write a description of the reported issue.
 * **1.2.2.4** The system shall process, log, and store report data (media, description, location) into the central crowdsourced database.
