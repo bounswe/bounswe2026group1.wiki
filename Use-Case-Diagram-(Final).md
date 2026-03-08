@@ -1,1 +1,1 @@
-<img width="1610" height="2827" alt="merged" src="https://github.com/user-attachments/assets/35604d9a-19bf-4d3e-97fb-20acdfe3bc3e" />
+<img width="1604" height="2829" alt="yeni-use-case" src="https://github.com/user-attachments/assets/ca0c8952-2e24-4f3e-ae59-5a012767a724" />
