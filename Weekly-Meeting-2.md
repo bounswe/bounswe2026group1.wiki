@@ -7,7 +7,7 @@
 - Carried out online
 
 ## Participants
-* Osman Talha Çolakerol
+* Osman Talha Çolakerol (**Notetaker**)
 * Efe Feyzi Mantaroğlu
 * Alaadin Eren Namlı
 * Mücahit Şimşek
