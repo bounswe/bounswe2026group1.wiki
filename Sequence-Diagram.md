@@ -24,6 +24,6 @@
 
 # **User Searches for a Report in Forum**
 
-![ForumSearchBar_SequenceDiagram](https://github.com/user-attachments/assets/5a58d2de-6e4d-4e9d-9b2e-bf90a4157363)
+src="https://github.com/user-attachments/assets/89bf12f9-d88a-46ad-95ca-c083b1fe4932" />
 
 
