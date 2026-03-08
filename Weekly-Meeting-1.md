@@ -13,7 +13,7 @@
 * Burak Altunay
 * Mert Özüstün
 * Yeldos Urashev
-* Efe Feyzi Mantaroğlu
+* Efe Feyzi Mantaroğlu (**Notetaker**)
 
 ## Objectives - Agenda
 - Team members will collectively talk about the requirement elicitation process and the questions to be asked to stakeholders, in light of feedback from course TA and project supervisor Arda Arslan. Then will talk about the answers provided by the TA.
