@@ -4,6 +4,7 @@
 * **Route:** A calculated path from a starting location to a destination, specifically tailored and filtered for accessibility.
 * **User:** A registered individual who can navigate routes, report new accessibility issues, and validate existing crowdsourced data.
 * **Pin/Marker:** A visual element on the interactive map indicating an unverified report, a verified obstacle, or a point of interest.
+* **Tag:** A predefined category label attached to a report to describe the type of accessibility issue (e.g., Missing Ramp, Broken Elevator, Narrow Passage, Wet Floor, Construction, Other).
 
 ---
 
@@ -28,7 +29,7 @@ There are 3 types of users: Guest User, Registered User and Admin User
 * **1.1.1.1.8** Guest users shall be able to view profile pages of registered users by interacting with submitted reports.
 
 **1.1.1.2 Registered Users**
-* **1.1.1.2.1** Registered users shall be able to submit new accessibility reports with photos, location data, and text descriptions.
+* **1.1.1.2.1** Registered users shall be able to submit new accessibility reports with photos, a manually selected or GPS-based location, a tag chosen from predefined categories, and text descriptions.
 * **1.1.1.2.2** Registered users shall be able to verify and confirm the validity of a report submitted by other users.
 * **1.1.1.2.3** Registered users shall be able to perform the same actions as guest users except sign-up.
 * **1.1.1.2.4** Registered users shall be able to view a list of their previously created reports.
@@ -36,6 +37,8 @@ There are 3 types of users: Guest User, Registered User and Admin User
 * **1.1.1.2.6** Registered users shall be able to remove their own previously submitted reports.
 * **1.1.1.2.7** Registered users shall be able to replace or update the media attached to their own previously submitted reports.
 * **1.1.1.2.8** Registered users shall be able to view their own profile, displaying their account information.
+* **1.1.1.2.9** Registered users shall be able to manually select or adjust the report location on the map instead of relying solely on their current GPS position.
+* **1.1.1.2.10** Registered users shall be able to assign a tag to their report by selecting from a predefined set of accessibility issue categories.
 
 
 **1.1.1.3 Admin Users**
@@ -70,12 +73,13 @@ There are 3 types of users: Guest User, Registered User and Admin User
 * **1.2.1.3** The system shall dynamically and instantly update the map interface when a report is verified by a user (e.g., changing pin color to red for an inaccessible route).
 
 #### 1.2.2 Reporting Module
-* **1.2.2.1** The system shall automatically drop a moveable location pin based on the user's exact current device GPS location as default when creating a new report.
+* **1.2.2.1** The system shall automatically suggest the user's current GPS location as the report pin, but shall allow the user to manually reposition the pin on the map before submission.
 * **1.2.2.2** The system shall prompt and allow users to upload media files (photos) from their local device gallery.
 * **1.2.2.3** The system shall provide a text field for users to write a description of the reported issue.
-* **1.2.2.4** The system shall process, log, and store report data (media, description, location) into the central crowdsourced database.
+* **1.2.2.4** The system shall process, log, and store report data (media, description, location, tag) into the central crowdsourced database.
 * **1.2.2.5** The system shall display a success or action confirmation popup upon successful report submission.
-* **1.2.2.6 (NEW)** The system shall provide a predefined set of "tags" for users to choose from to classify the situation being reported.
+* **1.2.2.6** The system shall provide a tag selection interface presenting a predefined, fixed set of accessibility issue categories (e.g., Missing Ramp, Broken Elevator, Narrow Passage, Wet Floor, Construction, Other) for the user to choose from when creating a report.
+* **1.2.2.7** The system shall store the selected tag alongside the report's media, description, and location data in the central database.
 
 #### 1.2.3 Validation Module
 * **1.2.3.1** The system shall display a detailed issue panel containing the report description and attached media when a report is clicked.
