@@ -24,6 +24,6 @@
 
 # **User Searches for a Report in Forum**
 
-src="https://github.com/user-attachments/assets/89bf12f9-d88a-46ad-95ca-c083b1fe4932" />
+<img width="842" height="960" src="https://github.com/user-attachments/assets/89bf12f9-d88a-46ad-95ca-c083b1fe4932" />
 
 
