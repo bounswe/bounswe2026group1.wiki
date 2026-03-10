@@ -1,10 +1,1 @@
-I am third year Computer Engineering student @ Bogazici University
-
-**Hobbies**
-* Visiting the new places
-* Playing sports
-* Reading books
-
-**Interests**
-* Machine Learning
-* Network Flow
+I am third year Computer Engineering student @ Bogazici University, eager to learn and improve myself.
