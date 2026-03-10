@@ -51,3 +51,18 @@
 **Mock-up**
 
 ![unnamed](https://github.com/user-attachments/assets/9c82c1ad-727e-4984-950c-a30af01e0416)
+
+## Alternative & Edge Flows
+
+- **A1: Location Services Denied:** If the user denies browser location permissions, the system prompts the user to manually enter an address or drop a pin on the map to define the report location.
+- **A2: Media Upload Failure:** If the uploaded file exceeds the size limit or is an unsupported format, the system halts submission and displays an error message prompting the user to retry with a valid file.
+- **A3: No Reports in Area:** If the user applies filters and no reports exist in the current map viewport, the system displays a "No accessibility issues reported in this area" message.
+- **A4: Submission Failure:** If the system fails to process the report due to a connection error, the system notifies the user and preserves the filled form so the user does not lose their input.
+- **A5: User Repositions Pin:** If the reported issue is not at the user's current location, the user manually drags the pin to the correct location on the map before submitting.
+
+---
+
+## Postconditions
+- A new report is logged as "unverified" in the central crowdsourced database.
+- The report is instantly visible to all connected clients as a pending exclamation mark pin on the map.
+- The user returns to the default map view.
