@@ -53,3 +53,20 @@
 
 <img width="617" height="1024" alt="image" src="https://github.com/user-attachments/assets/71a79eac-44a3-4489-87a7-f09e9f9611f6" />
 
+
+## Alternative & Edge Flows
+
+- **A1: Location Services Denied:** If the user denies location permissions, the system prompts the user to manually search for or select a starting location on the map. Route calculation proceeds based on the manually selected point.
+- **A2: No Accessible Route Found:** If no accessible route exists matching the selected filters, the system notifies the user that no suitable route could be calculated and suggests relaxing the filters.
+- **A3: Guest Attempts to Submit a Report:** If the guest user clicks "Create Report", the system blocks the action and prompts the user to log in or register.
+- **A4: Guest Attempts to Verify a Report:** If the guest user attempts to verify a report in the issue panel, the system blocks the action and prompts the user to log in or register.
+- **A5: No Reports in Area:** If the user browses an area with no reports, the system displays a "No accessibility issues reported in this area" message.
+- **A6: Offline Mode:** If the internet connection is lost during navigation, the system falls back to cached map data and notifies the user that live data may not be available.
+
+---
+
+## Postconditions
+- No data is written to the database — guest users are read-only and navigation-only.
+- The user's route history and filters are not saved.
+- The user may be prompted to register or log in at any point they attempt a restricted action.
+
