@@ -20,42 +20,41 @@ We chose **Option A**. Specific roles will be assigned to each member during our
 
 ## 🛠️ Individual Contributions
 - **Burak Altunay**
- - Created branch from `feature/stub-app` and implemented Button 8
- - Opened a pull request to merge individual work into `feature/stub-app`
- - Participated in team discussions to decide on project conventions (commit naming, branching strategy) and team structure (Option A)
+  - Created branch from `feature/stub-app` and implemented Button 8
+  - Opened a pull request to merge individual work into `feature/stub-app`
+  - Participated in team discussions to decide on project conventions (commit naming, branching strategy) and team structure (Option A)
 
 - **Mustafa Aytekin**
- - Created branch from `feature/stub-app` and implemented Button 7
- - Opened a pull request to merge individual work into `feature/stub-app`
- - Participated in team discussions to decide on project conventions (commit naming, branching strategy) and team structure (Option A)
+  - Created branch from `feature/stub-app` and implemented Button 7
+  - Opened a pull request to merge individual work into `feature/stub-app`
+  - Participated in team discussions to decide on project conventions (commit naming, branching strategy) and team structure (Option A)
 
 - **Osman Talha Çolakerol**
- - Created branch from `feature/stub-app` and implemented Button 1
- - Opened a pull request to merge individual work into `feature/stub-app`
- - Participated in team discussions to decide on project conventions (commit naming, branching strategy) and team structure (Option A)
+  - Created branch from `feature/stub-app` and implemented Button 1
+  - Opened a pull request to merge individual work into `feature/stub-app`
+  - Participated in team discussions to decide on project conventions (commit naming, branching strategy) and team structure (Option A)
 
 - **Efe Feyzi Mantaroğlu**
- - Created branch from `feature/stub-app` and implemented Button 6
- - Opened a pull request to merge individual work into `feature/stub-app`
- - Participated in team discussions to decide on project conventions (commit naming, branching strategy) and team structure (Option A)
+  - Created branch from `feature/stub-app` and implemented Button 6
+  - Opened a pull request to merge individual work into `feature/stub-app`
+  - Participated in team discussions to decide on project conventions (commit naming, branching strategy) and team structure (Option A)
 
 - **Alaaddin Eren Namlı**
- - Created branch from `feature/stub-app` and implemented Button 4
- - Opened a pull request to merge individual work into `feature/stub-app`
- - Participated in team discussions to decide on project conventions (commit naming, branching strategy) and team structure (Option A)
+  - Created branch from `feature/stub-app` and implemented Button 4
+  - Opened a pull request to merge individual work into `feature/stub-app`
+  - Participated in team discussions to decide on project conventions (commit naming, branching strategy) and team structure (Option A)
 
 - **Mert Özüstün**
- - Created branch from `feature/stub-app` and implemented Button 3
- - Opened a pull request to merge individual work into `feature/stub-app`
- - Participated in team discussions to decide on project conventions (commit naming, branching strategy) and team structure (Option A)
+  - Created branch from `feature/stub-app` and implemented Button 3
+  - Opened a pull request to merge individual work into `feature/stub-app`
+  - Participated in team discussions to decide on project conventions (commit naming, branching strategy) and team structure (Option A)
 
 - **Mücahit Şimşek**
- - Created branch from `feature/stub-app` and implemented Button 2
- - Opened a pull request to merge individual work into `feature/stub-app`
- - Participated in team discussions to decide on project conventions (commit naming, branching strategy) and team structure (Option A)
+  - Created branch from `feature/stub-app` and implemented Button 2
+  - Opened a pull request to merge individual work into `feature/stub-app`
+  - Participated in team discussions to decide on project conventions (commit naming, branching strategy) and team structure (Option A)
 
 - **Yeldos Urashev**
-  - Discussed sequence diagrams & distributed individual workload
- - Created branch from `feature/stub-app` and implemented Button 5
- - Opened a pull request to merge individual work into `feature/stub-app`
- - Participated in team discussions to decide on project conventions (commit naming, branching strategy) and team structure (Option A)
+  - Created branch from `feature/stub-app` and implemented Button 5
+  - Opened a pull request to merge individual work into `feature/stub-app`
+  - Participated in team discussions to decide on project conventions (commit naming, branching strategy) and team structure (Option A)
