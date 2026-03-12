@@ -1,8 +1,7 @@
 # 🗓️ Weekly Meeting Report
 
 ## Time
-- Time: March 8th, 3 PM and 6 PM
-- (Meeting time was changed to suit the Lab deadline.)
+- Time: March 12th, 9 PM
 
 ## Location
 - Carried out online
@@ -16,22 +15,41 @@ First meeting :
 * Mücahit Şimşek
 * Burak Altunay
 * Mert Özüstün
-* Yeldos Urashev
 * Mustafa Aytekin
 
 ## Objectives - Agenda
-- Discuss about the class diagram
-- Discuss about the sequence diagrams and methodology
-- Review each other's sequence diagram (2nd meeting)
+- Merge the branches created at Lab 5
+- Discuss about git conventions
+- Discuss about PR templates
+- Dividing into specialized groups
 
 ## Discussion
-- We changed our definition of Landmark
-- Clarified type attribute of RegisteredUser
-- Seperated search bars for forum and the map
-- Reviewed each other's sequence diagrams.
+- Merged all pull requests together.
+- Discussed about the git commit conventions
+  - We agreed to use clear language on our commits and use these prefixes:
+    - `feat`
+    - `fix`
+    - `style`
+    - `docs`
+    - `test`
+  - If there is a need for another type of prefix and we need further specification, we are going to use the rules from https://www.conventionalcommits.org/en/v1.0.0/
+- Chose our specializations in implementation. Here is our role table:
+
+| Name | Primary Role | Secondary Role (can work if needed) | Additional Info |
+| :--- | :--- | :--- | :--- |
+| Osman Talha Çolakerol | Frontend | | Can focus on mobile |
+| Efe Feyzi Mantaroğlu | Backend | Frontend | |
+| Alaadin Eren Namlı | DevOps | Backend | |
+| Mücahit Şimşek | Backend | Frontend | |
+| Burak Altunay | Backend | Frontend | |
+| Mert Özüstün | Frontend | | Can focus on mobile |
+| Mustafa Aytekin | Frontend | | |
+| Yeldos Urashev | DevOps | Frontend | |
+
+- We are planning to do another meeting on Saturday for the planning
+
 
 ## Action Items
---
 
-## Notes-
+## Notes
 --
