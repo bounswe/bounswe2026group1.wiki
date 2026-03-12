@@ -50,6 +50,10 @@ First meeting :
 
 
 ## Action Items
+| Action Item | Owner | Due Date | Link |
+|------------|-------|----------|------|
+| Review Changes on Lab 3 Feedback | Mücahit Şimşek      |   15/03/2026       |  [#31](https://github.com/bounswe/bounswe2026group1/issues/31)    |
+| Clear issues assigned | Everyone      |    15/03/2026       |  --    |
 
 ## Notes
 --
