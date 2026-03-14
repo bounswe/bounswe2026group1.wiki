@@ -11,7 +11,7 @@
 First meeting : 
 * Osman Talha Çolakerol
 * Efe Feyzi Mantaroğlu (**Notetaker**)
-* Alaadin Eren Namlı
+* Alaaddin Eren Namlı
 * Mücahit Şimşek
 * Burak Altunay
 * Mert Özüstün
@@ -39,7 +39,7 @@ First meeting :
 | :--- | :--- | :--- | :--- |
 | Osman Talha Çolakerol | Frontend | | Can focus on mobile |
 | Efe Feyzi Mantaroğlu | Backend | Frontend | |
-| Alaadin Eren Namlı | Backend | DevOps | |
+| Alaaddin Eren Namlı | Backend | DevOps | |
 | Mücahit Şimşek | Backend | Frontend | |
 | Burak Altunay | Backend | Frontend | |
 | Mert Özüstün | Frontend | | Can focus on mobile |
