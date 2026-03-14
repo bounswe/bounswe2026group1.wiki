@@ -107,7 +107,7 @@ There are 3 types of users: Guest User, Registered User and Admin User
 * **2.1.3** The system shall run, although limited, from offline cache when the internet connection is lost.
 
 ### 2.2 Performance
-* **2.2.1** The system shall update map statuses instantly upon data validation across all connected clients.
+* **2.2.1** The system shall update map statuses in at most 30 seconds upon data validation across all connected clients.
 
 ### 2.3 Privacy
 * **2.3.1** The system shall require explicit user permission to access device location services.
