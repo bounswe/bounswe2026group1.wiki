@@ -39,7 +39,7 @@ First meeting :
 | :--- | :--- | :--- | :--- |
 | Osman Talha Çolakerol | Frontend | | Can focus on mobile |
 | Efe Feyzi Mantaroğlu | Backend | Frontend | |
-| Alaadin Eren Namlı | DevOps | Backend | |
+| Alaadin Eren Namlı | Backend | DevOps | |
 | Mücahit Şimşek | Backend | Frontend | |
 | Burak Altunay | Backend | Frontend | |
 | Mert Özüstün | Frontend | | Can focus on mobile |
