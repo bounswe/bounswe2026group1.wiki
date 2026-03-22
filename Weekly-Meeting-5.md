@@ -1,8 +1,7 @@
 # 🗓️ Weekly Meeting Report
 
 ## Time
-- **Date:** March 22, 2026
-- **Time:** 21.00
+- **Time:** March 22nd, 9 PM
 
 ## Location
 - Carried out online
