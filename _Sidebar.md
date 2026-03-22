@@ -32,8 +32,8 @@
 * [Weekly Meeting 4 'Extra' (14.03.2026)](https://github.com/bounswe/bounswe2026group1/wiki/Weekly-Meeting-4-(Extra)-Report)
 
 # Sub-Group Meetings
-* [Frontend Meeting (22.03.2026)]
-* [Backend Meeting (22.03.2026)]
+* [Frontend Meeting 1 (22.03.2026)](https://github.com/bounswe/bounswe2026group1/wiki/Frontend-Meeting-1)
+* [Backend Meeting 1 (22.03.2026)]
 
 # Other Meetings
 * [Meeting with Arda Arslan (17.02.2026)](https://github.com/bounswe/bounswe2026group1/wiki/Other-Meeting-1)
