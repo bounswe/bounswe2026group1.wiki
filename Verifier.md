@@ -19,7 +19,7 @@
 3. **System** displays a small "exclamation mark" pin on top of the Boğaziçi metro stop, indicating a pending, unverified user report.
 4. **User** clicks on the pin.
 5. **System** opens a detailed issue panel on the left side of the page.
-6. **User** reads the new report stating that the elevator is broken and notices an attached video file.
+6. **User** reads the new report stating that the elevator is broken and notices an attached video file. There is also a comment under the report.
 7. **User** clicks to play the video.
 8. **User** watches the video, is convinced that the elevator is indeed broken, and closes the media player.
 9. **User** clicks the approve button on the left panel to confirm the report's validity.
@@ -28,6 +28,7 @@
 12. **System** authenticates the user, closes the modal, updates the header with the user's profile picture, and automatically executes the pending "Approve" action.
 13. **System** increases the approval count from 4 to 5.
 14. **System** evaluates the new count against the verification threshold (5). Since the threshold is met, the system marks the report as "Verified" and updates the pin icon to red on the interactive map.
+15. **User** Can also make a comment to the report if he wants.
 
 **Criteria**
 
@@ -37,7 +38,9 @@
 * **1.1.1.1.5** Guest users shall be able to open detailed issue panels to view reports.
 * **1.1.1.1.6** Guest users shall be able to play or view media (photos/videos) attached to the reports.
 * **(NEW)1.1.1.1.10** Guest users shall be prompted to authenticate (log in or register) when attempting to perform actions restricted to registered users, such as approving a report.
+* **(NEW)1.1.1.1.11** Guest users shall be able to view comments left by other users on crowdsourced reports.
 * **1.1.1.2.2** Registered users shall be able to verify and confirm the validity of a report submitted by other users.
+* **(NEW)1.1.1.2.11** Registered users shall be able to add comments on reports.
 
 * **(NEW)1.1.5.1** The system shall pause any restricted action initiated by a guest user and present a login interface.
 * **(NEW)1.1.5.2** The system shall automatically execute the paused action immediately upon successful authentication, without requiring the user to repeat the action.
