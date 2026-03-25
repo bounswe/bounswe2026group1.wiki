@@ -30,6 +30,7 @@ There are 3 types of users: Guest User, Registered User and Admin User
 * **1.1.1.1.8** Guest users shall be able to view profile pages of registered users by interacting with submitted reports.
 * **(NEW)1.1.1.1.9** Guest users shall be able to sign-up to create an account.
 * **(NEW)1.1.1.1.10** Guest users shall be prompted to authenticate (log in or register) when attempting to perform actions restricted to registered users, such as verifying a report.
+* **(NEW)1.1.1.1.11** Guest users shall be able to view comments left by other users on crowdsourced reports.
 
 **1.1.1.2 Registered Users**
 * **1.1.1.2.1** Registered users shall be able to submit new accessibility reports with photos, a manually selected or GPS-based location, a tag chosen from predefined categories, and text descriptions.
