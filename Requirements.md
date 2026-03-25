@@ -2,7 +2,8 @@
 
 * **Report:** A user-submitted record of an accessibility issue or obstacle, containing geographic location, description, and attached media.
 * **Route:** A calculated path from a starting location to a destination, specifically tailored and filtered for accessibility.
-* **User:** A registered individual who can navigate routes, report new accessibility issues, and validate existing crowdsourced data.
+* **User:** A registered ~individual who can navigate routes, report new accessibility issues, and validate existing crowdsourced data.~
+* **User:** An individual interacting with the system. Permissions of the user can be found in **1.1 User Requirements**.
 * **Pin/Marker:** A visual element on the interactive map indicating an unverified report, a verified obstacle, or a point of interest.
 * **Tag:** A predefined category label attached to a report to describe the type of accessibility issue (e.g., Missing Ramp, Broken Elevator, Narrow Passage, Wet Floor, Construction, Other).
 
@@ -27,6 +28,8 @@ There are 3 types of users: Guest User, Registered User and Admin User
 * **1.1.1.1.6** Guest users shall be able to play or view media (photos/videos) attached to the reports.
 * **1.1.1.1.7** Guest users shall be able to filter reports by criteria such as status (verified/unverified) or date.
 * **1.1.1.1.8** Guest users shall be able to view profile pages of registered users by interacting with submitted reports.
+* **(NEW)1.1.1.1.9** Guest users shall be able to sign-up to create an account.
+* **(NEW)1.1.1.1.10** Guest users shall be prompted to authenticate (log in or register) when attempting to perform actions restricted to registered users, such as verifying a report.
 
 **1.1.1.2 Registered Users**
 * **1.1.1.2.1** Registered users shall be able to submit new accessibility reports with photos, a manually selected or GPS-based location, a tag chosen from predefined categories, and text descriptions.
@@ -39,6 +42,7 @@ There are 3 types of users: Guest User, Registered User and Admin User
 * **1.1.1.2.8** Registered users shall be able to view their own profile, displaying their account information.
 * **1.1.1.2.9** Registered users shall be able to manually select or adjust the report location on the map instead of relying solely on their current GPS position.
 * **1.1.1.2.10** Registered users shall be able to assign a tag to their report by selecting from a predefined set of accessibility issue categories.
+* **1.1.1.2.11** Registered users shall be able to add comments on reports.
 
 
 **1.1.1.3 Admin Users**
@@ -47,7 +51,8 @@ There are 3 types of users: Guest User, Registered User and Admin User
 * **1.1.1.3.3** Admin users can edit any report by hiding/removing verifications/unverifications or hiding/removing comments.
 
 #### 1.1.2 User Interactions
-* **1.1.2.1** All users shall be able to interact with the platform by contributing crowdsourced geographic data.
+* ~**1.1.2.1** All users shall be able to interact with the platform by contributing crowdsourced geographic data.~
+* **1.1.2.1** Registered users shall be able to interact with the platform by contributing crowdsourced geographic data.
 * **1.1.2.2** Registered users shall be able to review and validate the reports submitted by others to ensure community map reliability.
 
 #### 1.1.3 Sign up & Login
@@ -63,6 +68,10 @@ There are 3 types of users: Guest User, Registered User and Admin User
 * **1.1.4.1** Users shall be able to set and save accessibility routing filters based on their physical capacity.
 * **1.1.4.2** Users shall be able to grant or revoke application permissions for device location sharing and media/gallery access.
 
+#### (NEW) 1.1.5 Session Management
+* **1.1.5.1** The system shall pause any restricted action initiated by a guest user and present a login interface.
+* **1.1.5.2** The system shall automatically execute the paused action immediately upon successful authentication, without requiring the user to repeat the action.
+* **1.1.5.3** The system shall display the authenticated user's profile information (e.g., name and picture) in the application header upon successful login.
 ---
 
 ### 1.2 System Requirements
@@ -70,11 +79,11 @@ There are 3 types of users: Guest User, Registered User and Admin User
 #### 1.2.1 Map Interface
 * **1.2.1.1** The system shall load an interactive map centered on the current GPS location upon opening.
 * **1.2.1.2** The system shall display pending, unverified reports using specific indicators (e.g., an exclamation mark pin).
-* **1.2.1.3** The system shall dynamically and instantly update the map interface when a report is verified by a user (e.g., changing pin color to red for an inaccessible route).
+* **1.2.1.3** The system shall dynamically ~and instantly~ update the map interface when a report is verified by a user (e.g., changing pin color to red for an inaccessible route).
 
 #### 1.2.2 Reporting Module
 * **1.2.2.1** The system shall automatically suggest the user's current GPS location as the report pin, but shall allow the user to manually reposition the pin on the map before submission.
-* **1.2.2.2** The system shall prompt and allow users to upload media files (photos) from their local device gallery.
+* **1.2.2.2** The system shall prompt and allow users to upload media files (photos or videos) ~(photos)~ from their local device gallery.
 * **1.2.2.3** The system shall provide a text field for users to write a description of the reported issue.
 * **1.2.2.4** The system shall process, log, and store report data (media, description, location, tag) into the central crowdsourced database.
 * **1.2.2.5** The system shall display a success or action confirmation popup upon successful report submission.
@@ -85,6 +94,8 @@ There are 3 types of users: Guest User, Registered User and Admin User
 * **1.2.3.1** The system shall display a detailed issue panel containing the report description and attached media when a report is clicked.
 * **1.2.3.2** The system shall provide an integrated media player to view or play attached media files.
 * **1.2.3.3** The system shall update the central database and log the validation event when a user clicks the verify button.
+* **(NEW)1.2.3.4** The system shall track and maintain a count of both approvals and disapprovals for each report.
+* **(NEW)-(We should look onto this) 1.2.3.5** The system shall automatically change a report's status from "Unverified" to "Verified" when its approval count reaches a predefined threshold (e.g., 5 total approvals).
 
 #### 1.2.4 Routing & Navigation Engine
 * **1.2.4.1** The system shall geolocate searched destinations and cross-reference geographic data with the user's selected accessibility filters.
