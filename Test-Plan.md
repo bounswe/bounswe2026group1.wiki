@@ -31,7 +31,7 @@ Our testing strategy employs a multi-layered approach, catching bugs at the lowe
 
 ---
 
-## 2. User Acceptence Criteria
+## 2. User Acceptance Criteria
 
 To consider the Minimum Viable Product (MVP) acceptable for launch, it must meet the following baseline conditions:
 
@@ -42,5 +42,5 @@ To consider the Minimum Viable Product (MVP) acceptable for launch, it must meet
 
 To define a MVP scenario successfull:
 
-- The MVP must succesfully handle scenarios 1 through 5.
+- The MVP is not acceptable if any of the five scenarios cannot be completed end-to-end by a first-time user without guidance.
 - The MVP must suit the requirements given in the requirements page according to MVP's scope.
