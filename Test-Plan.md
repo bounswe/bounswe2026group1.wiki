@@ -40,5 +40,7 @@ To consider the Minimum Viable Product (MVP) acceptable for launch, it must meet
 - **Usability:** The interface is intuitive enough that a new user can navigate the core workflow without requiring external documentation or training.
 - **Feedback & Error Handling:** If a user makes a mistake (e.g., invalid input) or a system error occurs, the UI provides clear, actionable error messages rather than failing silently.
 
+To define a MVP scenario successfull:
+
 - The MVP must succesfully handle scenarios 1 through 5.
 - The MVP must suit the requirements given in the requirements page according to MVP's scope.
