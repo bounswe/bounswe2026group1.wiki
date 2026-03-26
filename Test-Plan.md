@@ -35,7 +35,7 @@ Our testing strategy employs a multi-layered approach, catching bugs at the lowe
 
 To consider the Minimum Viable Product (MVP) acceptable for launch, it must meet the following baseline conditions:
 
-- **Core Value Delivery:** The user can successfully complete the primary workflow from start to finish without workarounds.
+- **Core Value Delivery:** A user can complete a full navigation flow (search → filter → route → Trip Complete) without errors.
 - **Stability:** The application does not crash or lose user data during normal operation.
 - **Usability:** The interface is intuitive enough that a new user can navigate the core workflow without requiring external documentation or training.
 - **Feedback & Error Handling:** If a user makes a mistake (e.g., invalid input) or a system error occurs, the UI provides clear, actionable error messages rather than failing silently.
