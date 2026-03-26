@@ -49,6 +49,7 @@ Welcome to the official wiki of our **Neighborhood Accessibility Mapper** projec
 * [Lab 3 Report (26.02.2026)](https://github.com/bounswe/bounswe2026group1/wiki/Lab-3-Report)
 * [Lab 4 Report (05.03.2026)](https://github.com/bounswe/bounswe2026group1/wiki/Lab-4-Report)
 * [Lab 5 Report (12.03.2026)](https://github.com/bounswe/bounswe2026group1/wiki/Lab-5-Report)
+* [Lab 6 Report (26.03.2026)](https://github.com/bounswe/bounswe2026group1/wiki/Lab-6-Report)
 
 ## 📅 Weekly Meetings
 🕘 Every Thursday or Saturday, 9 PM
