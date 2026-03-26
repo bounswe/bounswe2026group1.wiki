@@ -63,5 +63,9 @@
 
 # Class Diagram
 * [Class Diagram](https://github.com/bounswe/bounswe2026group1/wiki/Class-Diagram)
+
 # Sequence Diagram 
 * [Sequence Diagram](https://github.com/bounswe/bounswe2026group1/wiki/Sequence-Diagram)
+
+# Test & Coverage Plan
+* [Test & Coverage Plan](https://github.com/bounswe/bounswe2026group1/wiki/Test-Plan)
