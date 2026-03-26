@@ -24,6 +24,11 @@ Our testing strategy employs a multi-layered approach, catching bugs at the lowe
 * **Scope:** Verify that different modules or services work correctly when combined (e.g., React frontend communicating with the Java backend, or the backend querying the database).
 * **Process:** Conducted automatically in the CI/CD pipeline after a merge to the main or staging branches to detect breaking changes between system components.
 
+### UI/UX Tests
+* **Scope:** Validate the visual elements, responsiveness, accessibility, and overall user flow of the frontend to ensure it matches design specifications and provides an intuitive, frictionless experience.
+* **Process:** Conducted manually by the programmer (and ideally a designer or QA tester) to "get the feel" of the application and perform exploratory testing. This involves clicking through user journeys, resizing browser windows to check responsiveness, and verifying that states (loading, error, success) render correctly.
+* **Tools:** Browser Developer Tools (for responsive/layout testing), Figma (for design comparison).
+
 ---
 
 ## User Acceptence Criteria
