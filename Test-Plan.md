@@ -1,23 +1,30 @@
 # Testing Plan For Our Team
 
-This is a document for specifying tests for our code.
+This document specifies the testing standards, strategies, and acceptance criteria for our codebase to ensure stability, reliability, and alignment with user needs.
 
-## Testing Strategy
+## 1. Testing Strategy
+
+Our testing strategy employs a multi-layered approach, catching bugs at the lowest possible level while ensuring end-to-end functionality remains intact after integrations.
 
 ### Unit Tests
-
-For members pushing or merging code, they should create Unit tests for business logic.
-Ex: Calculation or validation functions
-If necessary, mock database or classes will be simulated.
-For Java Junit and for React Jest should be used.
+* **Scope:** Focus on isolated business logic, calculation functions, state management, and data validation rules.
+* **Process:** Developers must write and pass unit tests before pushing or merging code. 
+* **Dependencies:** External dependencies (e.g., databases, external APIs, or complex classes) will be simulated using mock data and mock functions to ensure isolation.
+* **Tools:** 
+  * **Backend:** JUnit (Java) along with Mockito for mocking dependencies.
+  * **Frontend:** Jest (React) for component logic and state testing.
+  * **Mobile:** flutter_test (Flutter) for testing widgets
 
 ### API Tests
-
-For backend, there should be a Postman collection to test CRUD operations.
+* **Scope:** Validate the functionality, reliability, and security of the backend services.
+* **Process:** Every REST API endpoint must have automated tests verifying CRUD operations, correct HTTP status codes, and proper error handling.
+* **Tools:** Postman collections will be maintained and executed against the staging environment.
 
 ### Integration Tests
+* **Scope:** Verify that different modules or services work correctly when combined (e.g., React frontend communicating with the Java backend, or the backend querying the database).
+* **Process:** Conducted automatically in the CI/CD pipeline after a merge to the main or staging branches to detect breaking changes between system components.
 
-After a merge integration tests should be conducted to see if there is anything broken.
+---
 
 ## User Acceptence Criteria
 
