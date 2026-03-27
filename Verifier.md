@@ -37,14 +37,14 @@
 * **1.1.1.1.4** Guest users shall be able to view crowdsourced reports on the map.
 * **1.1.1.1.5** Guest users shall be able to open detailed issue panels to view reports.
 * **1.1.1.1.6** Guest users shall be able to play or view media (photos/videos) attached to the reports.
-* **(NEW)1.1.1.1.10** Guest users shall be prompted to authenticate (log in or register) when attempting to perform actions restricted to registered users, such as approving a report.
-* **(NEW)1.1.1.1.11** Guest users shall be able to view comments left by other users on crowdsourced reports.
+* **1.1.1.1.10** Guest users shall be prompted to authenticate (log in or register) when attempting to perform actions restricted to registered users, such as approving a report.
+* **1.1.1.1.11** Guest users shall be able to view comments left by other users on crowdsourced reports.
 * **1.1.1.2.2** Registered users shall be able to verify and confirm the validity of a report submitted by other users.
-* **(NEW)1.1.1.2.11** Registered users shall be able to add comments on reports.
+* **1.1.1.2.11** Registered users shall be able to add comments on reports.
 
-* **(NEW)1.1.5.1** The system shall pause any restricted action initiated by a guest user and present a login interface.
-* **(NEW)1.1.5.2** The system shall automatically execute the paused action immediately upon successful authentication, without requiring the user to repeat the action.
-* **(NEW)1.1.5.3** The system shall display the authenticated user's profile information (e.g., name and picture) in the application header upon successful login.
+* **1.1.5.1** The system shall pause any restricted action initiated by a guest user and present a login interface.
+* **1.1.5.2** The system shall automatically execute the paused action immediately upon successful authentication, without requiring the user to repeat the action.
+* **1.1.5.3** The system shall display the authenticated user's profile information (e.g., name and picture) in the application header upon successful login.
 
 System Requirements
 
@@ -54,8 +54,8 @@ System Requirements
 * **1.2.3.1** The system shall display a detailed issue panel containing the report description and attached media when an unverified pin is clicked.
 * **1.2.3.2** The system shall provide an integrated media player to view or play attached media files.
 * **1.2.3.3** The system shall update the central database and log the validation event when a user clicks the verify button.
-* **(NEW)1.2.3.4** The system shall track and maintain a count of both approvals and disapprovals for each report.
-* **(NEW)1.2.3.5** The system shall automatically change a report's status from "Unverified" to "Verified" when its approval count reaches a predefined threshold.
+* **1.2.3.4** The system shall track and maintain a count of both approvals and disapprovals for each report.
+* **1.2.3.5** The system shall automatically change a report's status from "Unverified" to "Verified" when its approval count reaches a predefined threshold.
 
 **Mock-up**
 <img width="1920" height="1080" alt="1" src="https://github.com/user-attachments/assets/4a875d81-aae7-43de-bbed-8799de159aee" />
