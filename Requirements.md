@@ -2,8 +2,7 @@
 
 * **Report:** A user-submitted record of an accessibility issue or obstacle, containing geographic location, description, and attached media.
 * **Route:** A calculated path from a starting location to a destination, specifically tailored and filtered for accessibility.
-* **User:** A registered ~individual who can navigate routes, report new accessibility issues, and validate existing crowdsourced data.~
-* **User:** An individual interacting with the system. Permissions of the user can be found in **1.1 User Requirements**.
+* **User:** An individual interacting with the system. Different user types and permissions of them can be found in **1.1 User Requirements**.
 * **Pin/Marker:** A visual element on the interactive map indicating an unverified report, a verified obstacle, or a point of interest.
 * **Tag:** A predefined category label attached to a report to describe the type of accessibility issue (e.g., Missing Ramp, Broken Elevator, Narrow Passage, Wet Floor, Construction, Other).
 
@@ -52,7 +51,6 @@ There are 3 types of users: Guest User, Registered User and Admin User
 * **1.1.1.3.3** Admin users can edit any report by hiding/removing verifications/unverifications or hiding/removing comments.
 
 #### 1.1.2 User Interactions
-* ~**1.1.2.1** All users shall be able to interact with the platform by contributing crowdsourced geographic data.~
 * **1.1.2.1** Registered users shall be able to interact with the platform by contributing crowdsourced geographic data.
 * **1.1.2.2** Registered users shall be able to review and validate the reports submitted by others to ensure community map reliability.
 
