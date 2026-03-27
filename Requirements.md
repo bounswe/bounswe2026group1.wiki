@@ -28,9 +28,9 @@ There are 3 types of users: Guest User, Registered User and Admin User
 * **1.1.1.1.6** Guest users shall be able to play or view media (photos/videos) attached to the reports.
 * **1.1.1.1.7** Guest users shall be able to filter reports by criteria such as status (verified/unverified) or date.
 * **1.1.1.1.8** Guest users shall be able to view profile pages of registered users by interacting with submitted reports.
-* **(NEW)1.1.1.1.9** Guest users shall be able to sign-up to create an account.
-* **(NEW)1.1.1.1.10** Guest users shall be prompted to authenticate (log in or register) when attempting to perform actions restricted to registered users, such as verifying a report.
-* **(NEW)1.1.1.1.11** Guest users shall be able to view comments left by other users on crowdsourced reports.
+* **1.1.1.1.9** Guest users shall be able to sign-up to create an account.
+* **1.1.1.1.10** Guest users shall be prompted to authenticate (log in or register) when attempting to perform actions restricted to registered users, such as verifying a report.
+* **1.1.1.1.11** Guest users shall be able to view comments left by other users on crowdsourced reports.
 
 **1.1.1.2 Registered Users**
 * **1.1.1.2.1** Registered users shall be able to submit new accessibility reports with photos, a manually selected or GPS-based location, a tag chosen from predefined categories, and text descriptions.
@@ -69,7 +69,7 @@ There are 3 types of users: Guest User, Registered User and Admin User
 * **1.1.4.1** Users shall be able to set and save accessibility routing filters based on their physical capacity.
 * **1.1.4.2** Users shall be able to grant or revoke application permissions for device location sharing and media/gallery access.
 
-#### (NEW) 1.1.5 Session Management
+#### 1.1.5 Session Management
 * **1.1.5.1** The system shall pause any restricted action initiated by a guest user and present a login interface.
 * **1.1.5.2** The system shall automatically execute the paused action immediately upon successful authentication, without requiring the user to repeat the action.
 * **1.1.5.3** The system shall display the authenticated user's profile information (e.g., name and picture) in the application header upon successful login.
@@ -95,8 +95,8 @@ There are 3 types of users: Guest User, Registered User and Admin User
 * **1.2.3.1** The system shall display a detailed issue panel containing the report description and attached media when a report is clicked.
 * **1.2.3.2** The system shall provide an integrated media player to view or play attached media files.
 * **1.2.3.3** The system shall update the central database and log the validation event when a user clicks the verify button.
-* **(NEW)1.2.3.4** The system shall track and maintain a count of both approvals and disapprovals for each report.
-* **(NEW)-(We should look onto this) 1.2.3.5** The system shall automatically change a report's status from "Unverified" to "Verified" when its approval count reaches a predefined threshold (e.g., 5 total approvals).
+* **1.2.3.4** The system shall track and maintain a count of both approvals and disapprovals for each report.
+* **1.2.3.5** The system shall automatically change a report's status from "Unverified" to "Verified" when its approval count reaches a predefined threshold (e.g., 5 total approvals).
 
 #### 1.2.4 Routing & Navigation Engine
 * **1.2.4.1** The system shall geolocate searched destinations and cross-reference geographic data with the user's selected accessibility filters.
