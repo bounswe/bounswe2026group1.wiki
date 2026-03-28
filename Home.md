@@ -60,6 +60,7 @@ Welcome to the official wiki of our **Neighborhood Accessibility Mapper** projec
 * [Weekly Meeting 4 (12.03.2026)](https://github.com/bounswe/bounswe2026group1/wiki/Weekly-Meeting-4)
 * [Weekly Meeting 4 'Extra' (14.03.2026)](https://github.com/bounswe/bounswe2026group1/wiki/Weekly-Meeting-4-(Extra)-Report)
 * [Weekly Meeting 5 (22.03.2026)](https://github.com/bounswe/bounswe2026group1/wiki/Weekly-Meeting-5)
+* [Weekly Meeting 6 (28.03.2026)](https://github.com/bounswe/bounswe2026group1/wiki/Weekly-Meeting-6)
 
 ## 👨‍💻 Sub-Group Meetings
 
