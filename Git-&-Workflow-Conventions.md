@@ -65,7 +65,7 @@ We strictly follow the [Conventional Commits](https://www.conventionalcommits.or
 * **`ci:`** Changes to CI configuration files and scripts.
 
 ### Rules for the Subject Line (First Line)
-1. Use the **imperative mood** (e.g., "Add feature" not "Added feature" or "Adding feature").
+1. Use the **imperative mood** (e.g., "feat: add feature" not "feat: added feature" or "feat: adding feature").
 2. Do not capitalize the first letter.
 3. Do not end with a period (`.`).
 4. Keep it under **50 characters**.
