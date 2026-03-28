@@ -76,3 +76,6 @@
 
 # API Endpoints
 * [API Endpoints](https://github.com/bounswe/bounswe2026group1/wiki/API-Endpoints)
+
+# Mapping API Comparison Report
+* [Mapping API Comparison Report](https://github.com/bounswe/bounswe2026group1/wiki/Mapping API Comparison Report)
