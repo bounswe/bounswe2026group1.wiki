@@ -2,6 +2,8 @@
 
 Base URL: `http://localhost:8080`
 
+Note : This document assumes PR #82 is merged. 
+
 ---
 
 # Comments
