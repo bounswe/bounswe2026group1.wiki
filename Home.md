@@ -66,6 +66,8 @@ Welcome to the official wiki of our **Neighborhood Accessibility Mapper** projec
 
 * [🎨 Frontend Meeting 1 (22.03.2026)](https://github.com/bounswe/bounswe2026group1/wiki/Frontend-Meeting-1)
 * [🔧 Backend Meeting 1 (22.03.2026)](https://github.com/bounswe/bounswe2026group1/wiki/Backend-Meeting-Report-1)
+* [🎨 Frontend Meeting 2 (28.03.2026)](https://github.com/bounswe/bounswe2026group1/wiki/Frontend-Meeting-2)
+* [🔧 Backend Meeting 2 (28.03.2026)](https://github.com/bounswe/bounswe2026group1/wiki/Backend-Meeting-Report-2)
 
 ## 📚 Project Documents
 
