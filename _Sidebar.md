@@ -67,6 +67,9 @@
 # Sequence Diagram 
 * [Sequence Diagram](https://github.com/bounswe/bounswe2026group1/wiki/Sequence-Diagram)
 
+# Standards & Conventions
+* [Git & Workflow Conventions] (https://github.com/bounswe/bounswe2026group1/wiki/Git-&-Workflow-Conventions)
+
 # Test & Coverage Plan
 * [Test & Coverage Plan](https://github.com/bounswe/bounswe2026group1/wiki/Test-Plan)
 
