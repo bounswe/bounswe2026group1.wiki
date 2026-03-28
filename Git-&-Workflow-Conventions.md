@@ -18,7 +18,7 @@ Keep issue titles clear and concise. A good practice is to prefix the issue titl
 
 ### Issue Management
 * Always assign the issue to yourself before starting work.
-* Add relevant labels (e.g., `enhancement`, `bug`, `documentation`, `high-priority`).
+* Add relevant labels (e.g., `enhancement`, `bug`, `documentation`, `backend`).
 
 ---
 
@@ -27,14 +27,14 @@ Keep issue titles clear and concise. A good practice is to prefix the issue titl
 All branches must be created from the `develop` branch (or `main` if `develop` is not used) and should follow a strict naming convention. We use **kebab-case** for all branch names.
 
 ### Format
-`type/issue-number-short-description`
+`type/short-description`
 
 ### Branch Types
 | Prefix | Description | Example |
 | :--- | :--- | :--- |
-| `feat/` | A new feature or enhancement. | `feat/12-add-payment-gateway` |
-| `fix/` | A bug fix for an existing feature. | `fix/45-button-alignment` |
-| `hotfix/` | An urgent bug fix for the production environment (branches off `main`). | `hotfix/911-memory-leak` |
+| `feat/` | A new feature or enhancement. | `feat/add-payment-gateway` |
+| `fix/` | A bug fix for an existing feature. | `fix/button-alignment` |
+| `hotfix/` | An urgent bug fix for the production environment (branches off `main`). | `hotfix/fix-user-array-memory-leak` |
 | `chore/` | Maintenance, dependency updates, or tool configurations. | `chore/update-webpack` |
 | `refactor/` | Code refactoring that neither adds a feature nor fixes a bug. | `refactor/extract-auth-logic` |
 | `docs/` | Documentation-only changes. | `docs/update-readme-api` |
