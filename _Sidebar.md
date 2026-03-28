@@ -69,3 +69,6 @@
 
 # Test & Coverage Plan
 * [Test & Coverage Plan](https://github.com/bounswe/bounswe2026group1/wiki/Test-Plan)
+
+# API Endpoints
+* [API Endpoints](https://github.com/bounswe/bounswe2026group1/wiki/API-Endpoints)
