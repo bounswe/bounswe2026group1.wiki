@@ -76,3 +76,4 @@ Welcome to the official wiki of our **Neighborhood Accessibility Mapper** projec
 * [📊 Use Case Diagram (Final)](https://github.com/bounswe/bounswe2026group1/wiki/Use-Case-Diagram-(Final))
 * [🏗️ Class Diagram](https://github.com/bounswe/bounswe2026group1/wiki/Class-Diagram)
 * [🔄 Sequence Diagram](https://github.com/bounswe/bounswe2026group1/wiki/Sequence-Diagram)
+* [🔬 Mapping API Comparison Report](https://github.com/bounswe/bounswe2026group1/wiki/Mapping-API-Comparison-Report)
