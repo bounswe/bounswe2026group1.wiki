@@ -1,4 +1,4 @@
-# 🗓️ General Meeting Report
+# 🗓️ Weekly Meeting Report
 
 ## Time
 - **Time:** March 28th, 2026, 2 PM
