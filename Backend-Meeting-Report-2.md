@@ -32,12 +32,10 @@
 
 | Action Item | Owner | Due Date |
 |---|---|---|
-| Complete Spring Security authentication and push branch | Alaaddin Eren Namlı | 30.03.2026 |
 | Implement User module (all user types, registration flow) | Alaaddin Eren Namlı | 30.03.2026 |
 | Fix Report class — add @NotNull on location, add cascade delete | Alaaddin Eren Namlı | 30.03.2026 |
 | Write database migration script (seed users with default credentials) | Efe Feyzi Mantaroğlu | 30.03.2026 |
 | Research and implement map service with negative report avoidance | Burak Altunay | 30.03.2026 |
-| Research positive waypoint routing approach for accessible features | Efe Feyzi Mantaroğlu | 30.03.2026 |
 | Research Firebase vs AWS for media storage and share recommendation | Mücahit Şimşek | 30.03.2026 |
 
 
