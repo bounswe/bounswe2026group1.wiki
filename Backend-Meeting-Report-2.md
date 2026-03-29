@@ -1,7 +1,7 @@
 # 🗓️ Backend Meeting Report
 
 ## Time
-- **Time:** March 28th, 2026 2 PM
+- **Time:** March 28th, 2026, 2 PM
 
 ## Location
 - Carried out online
