@@ -39,6 +39,7 @@ All branches must be created from the `develop` branch (or `main` if `develop` i
 | `refactor/` | Code refactoring that neither adds a feature nor fixes a bug. | `refactor/extract-auth-logic` |
 | `docs/` | Documentation-only changes. | `docs/update-readme-api` |
 | `test/` | Adding missing tests or correcting existing ones. | `test/user-service-coverage` |
+| `ci/` | Changes to CI configuration files and scripts (e.g., GitHub Actions, Docker, Jenkins). | `ci/setup-github-actions` |
 
 ---
 
