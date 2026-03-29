@@ -2,8 +2,6 @@
 
 Base URL: `http://localhost:8080`
 
-Note : This document assumes PR #82 is merged. 
-
 ---
 
 # Comments
@@ -32,15 +30,7 @@ Note : This document assumes PR #82 is merged.
 |---|---|---|
 | `id` | Long | Comment ID |
 
-**Response** `200 OK`
-```json
-{
-  "id": 1,
-  "content": "There is a broken ramp here.",
-  "author": { "id": 1 },
-  "createdAt": "2026-03-28T10:00:00"
-}
-```
+**Response** `200 OK` — Comment object.
 
 **Response** `404 Not Found` — Comment does not exist.
 
@@ -53,8 +43,7 @@ Note : This document assumes PR #82 is merged.
 |---|---|---|
 | `authorId` | Long | ID of the author (RegisteredUser) |
 
-**Response** `200 OK` — Array of comment objects (same structure as above). 
-Returns an empty array if no comments exist for the given author.
+**Response** `200 OK` — Array of comment objects. Returns empty array if none found.
 
 ---
 
@@ -87,8 +76,6 @@ Returns an empty array if no comments exist for the given author.
 ```
 
 > `createdAt` is set automatically on creation.
-
-> ⚠️ **TODO:** No validation is done on the `author` field. If the referenced user does not exist, the behavior is undefined. A `404 Not Found` response should be returned in this case.
 
 ---
 
@@ -127,8 +114,6 @@ Returns an empty array if no comments exist for the given author.
 
 # Users
 
-> Note: The `RegisteredUser` model is currently minimal and will be expanded with auth-related fields.
-
 ### 2.1 Get All Users
 **GET** `/api/users`
 
@@ -160,19 +145,12 @@ Returns an empty array if no comments exist for the given author.
 ### 2.3 Create User
 **POST** `/api/users`
 
-**Request Body**
-```json
-{}
-```
+> Use `/auth/register` instead for creating users with proper validation and password hashing.
 
-> No fields required yet. `id` is auto-generated.
-
-**Response** `200 OK`
+**Response** `201 Created`
 ```json
 { "id": 2 }
 ```
-
-> ⚠️ **TODO:** Should return `201 Created` instead of `200 OK` for a creation endpoint.
 
 ---
 
@@ -189,7 +167,115 @@ Returns an empty array if no comments exist for the given author.
 
 ---
 
+# Reports
+
+### 3.1 Get All Reports
+**GET** `/api/reports`
+
+**Response** `200 OK` — Array of ReportResponse objects.
+
+---
+
+### 3.2 Get Report by ID
+**GET** `/api/reports/{id}`
+
+| Path Param | Type | Description |
+|---|---|---|
+| `id` | Long | Report ID |
+
+**Response** `200 OK`
+```json
+{
+  "reportId": 1,
+  "userId": 1,
+  "latitude": 41.0082,
+  "longitude": 28.9784,
+  "description": "Broken ramp at entrance.",
+  "tag": "BROKEN_ELEVATOR",
+  "status": "PENDING",
+  "agrees": 0,
+  "disagrees": 0,
+  "publishDate": "2026-03-28T10:00:00",
+  "mediaUrls": []
+}
+```
+
+**Response** `404 Not Found` — Report does not exist.
+
+---
+
+### 3.3 Get Reports by User
+**GET** `/api/reports/user/{userId}`
+
+| Path Param | Type | Description |
+|---|---|---|
+| `userId` | Long | ID of the user |
+
+**Response** `200 OK` — Array of ReportResponse objects. Returns empty array if none found.
+
+---
+
+### 3.4 Create Report
+**POST** `/api/reports`
+
+**Request Body**
+```json
+{
+  "userId": 1,
+  "latitude": 41.0082,
+  "longitude": 28.9784,
+  "description": "Broken ramp at entrance.",
+  "tag": "BROKEN_ELEVATOR"
+}
+```
+
+| Field | Type | Required | Description |
+|---|---|---|---|
+| `userId` | Long | Yes | ID of the user creating the report |
+| `latitude` | double | Yes | Geographic latitude |
+| `longitude` | double | Yes | Geographic longitude |
+| `description` | String | Yes | Max 1000 chars |
+| `tag` | Enum | Yes | `MISSING_RAMP`, `BROKEN_ELEVATOR`, `NARROW_PASSAGE`, `WET_FLOOR`, `CONSTRUCTION`, `OTHER` |
+
+**Response** `201 Created` — ReportResponse object.
+
+---
+
+### 3.5 Update Report
+**PUT** `/api/reports/{id}`
+
+| Path Param | Type | Description |
+|---|---|---|
+| `id` | Long | Report ID to update |
+
+**Request Body** — Same structure as Create Report.
+
+**Response** `200 OK` — Updated ReportResponse object.
+
+**Response** `404 Not Found` — Report does not exist.
+
+---
+
+### 3.6 Delete Report
+**DELETE** `/api/reports/{id}`
+
+| Path Param | Type | Description |
+|---|---|---|
+| `id` | Long | Report ID to delete |
+
+**Response** `204 No Content`
+
+**Response** `404 Not Found` — Report does not exist.
+
+---
+
 # Reference
+
+### Tag Enum
+`MISSING_RAMP`, `BROKEN_ELEVATOR`, `NARROW_PASSAGE`, `WET_FLOOR`, `CONSTRUCTION`, `OTHER`
+
+### ReportStatus Enum
+`PENDING`, `VERIFIED`, `REJECTED`
 
 ### Comment Object
 | Field | Type | Description |
@@ -199,20 +285,87 @@ Returns an empty array if no comments exist for the given author.
 | `author` | RegisteredUser | The user who wrote the comment |
 | `createdAt` | LocalDateTime | Auto-set on creation (ISO 8601) |
 
-### Report Object (for reference)
+### ReportResponse Object
 | Field | Type | Description |
 |---|---|---|
 | `reportId` | Long | Auto-generated |
-| `createdBy` | RegisteredUser | Required |
-| `location.latitude` | double | Required |
-| `location.longitude` | double | Required |
-| `description` | String | Max 1000 chars, required |
-| `tag` | Enum | `MISSING_RAMP`, `BROKEN_ELEVATOR`, `NARROW_PASSAGE`, `WET_FLOOR`, `CONSTRUCTION`, `OTHER` |
-| `status` | Enum | `PENDING`, `VERIFIED`, `REJECTED` |
+| `userId` | Long | ID of the user who created the report |
+| `latitude` | double | Geographic latitude |
+| `longitude` | double | Geographic longitude |
+| `description` | String | Max 1000 chars |
+| `tag` | Enum | Category |
+| `status` | Enum | Default: `PENDING` |
 | `agrees` | int | Upvote count |
 | `disagrees` | int | Downvote count |
-| `publishDate` | LocalDateTime | Auto-set |
+| `publishDate` | LocalDateTime | Auto-set on creation (ISO 8601) |
+| `mediaUrls` | List\<String\> | URLs of attached media files |
 
-> Auth endpoints (register, login, JWT) are not yet implemented and will be added here once complete.
+> Media upload will rely on an external service (AWS or Firebase); `mediaUrls` stores the returned URLs.
 
-> Report and Media endpoints are not yet implemented. Tracked in issue [#59 [Backend] Report class + media upload](https://github.com/bounswe/bounswe2026group1/issues/59). Media upload will rely on an external service (AWS or Firebase); the `filePath` field in `Media` stores the returned URL.
+---
+
+# Auth
+
+> All endpoints except `/auth/register` and `/auth/login` require a JWT token in the `Authorization` header:
+> ```
+> Authorization: Bearer <token>
+> ```
+
+### 4.1 Register
+**POST** `/auth/register`
+
+**Request Body**
+```json
+{
+  "name": "John Doe",
+  "email": "john@example.com",
+  "password": "securepassword"
+}
+```
+
+| Field | Type | Required | Validation |
+|---|---|---|---|
+| `name` | String | Yes | 2–50 characters |
+| `email` | String | Yes | Valid email format |
+| `password` | String | Yes | Min 8 characters |
+
+**Response** `201 Created`
+```json
+{
+  "id": 1,
+  "name": "John Doe",
+  "email": "john@example.com",
+  "role": "USER"
+}
+```
+
+**Response** `409 Conflict` — Email already in use.
+
+**Response** `400 Bad Request` — Weak password or validation error.
+
+---
+
+### 4.2 Login
+**POST** `/auth/login`
+
+**Request Body**
+```json
+{
+  "email": "john@example.com",
+  "password": "securepassword"
+}
+```
+
+| Field | Type | Required | Validation |
+|---|---|---|---|
+| `email` | String | Yes | Valid email format |
+| `password` | String | Yes | Non-blank |
+
+**Response** `200 OK`
+```json
+{
+  "token": "<jwt-token>"
+}
+```
+
+**Response** `401 Unauthorized` — Wrong email or password.
