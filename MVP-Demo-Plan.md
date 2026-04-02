@@ -1,6 +1,15 @@
 # Script
 
-Javascript
+A user will search a route
+Then adds a negative report
+We collectively agree
+Then this report is shown updated in the map
+We again ask for a route, we see that it avoids the issue.
+
+Then we show another feature.
+There is a ramp missing on the map.
+But somebody added it and it is validated.
+It returns a path with the ramp.
 
 # Demo Data Strategy
 
