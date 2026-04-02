@@ -80,4 +80,4 @@
 * [Mapping API Comparison Report](https://github.com/bounswe/bounswe2026group1/wiki/Mapping-API-Comparison-Report)
 
 # MVP Demo
-* [MVP Demo](https://github.com/bounswe/bounswe2026group1/wiki/MVP-Demo)
+* [MVP Demo Plan](https://github.com/bounswe/bounswe2026group1/wiki/MVP-Demo-Plan)
