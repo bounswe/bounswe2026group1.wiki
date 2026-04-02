@@ -7,6 +7,7 @@ Link to MVP Demo Plan Wiki Page [here](https://github.com/bounswe/bounswe2026gro
 ## 🛠️ Individual Contributions
 - **Burak Altunay**
   - Contributed to MVP demo planning and clarification of demo deliverables
+  - Discussed the routing algorithm implementation
 
 - **Mustafa Aytekin**
   - Contributed to MVP demo planning and clarification of demo deliverables
@@ -16,6 +17,11 @@ Link to MVP Demo Plan Wiki Page [here](https://github.com/bounswe/bounswe2026gro
 
 - **Efe Feyzi Mantaroğlu**
   - Contributed to MVP demo planning and clarification of demo deliverables
+  - Discussed the routing algorithm implementation
+
+- **Alaaddin Eren Namlı**
+  - Contributed to MVP demo planning and clarification of demo deliverables
+  - Discussed the routing algorithm implementation
 
 - **Mert Özüstün**
   - Contributed to MVP demo planning and clarification of demo deliverables
