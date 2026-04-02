@@ -4,7 +4,7 @@ Javascript
 
 # Demo Data Strategy
 
-Strategy
+Data will be used from North Campus region.
 
 # Roles
 
