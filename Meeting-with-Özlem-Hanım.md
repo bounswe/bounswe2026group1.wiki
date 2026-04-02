@@ -18,7 +18,7 @@
 ## Discussion
 
 The discussion was a general talk about accessibility and architecture around it.
-Özlem hanım has provided us about insights on accessibility. 
+Özlem Hanım has provided us about insights on accessibility. 
 
 ### About the Users of the Project
 
