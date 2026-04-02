@@ -1,4 +1,4 @@
-# Milestones Roadmap (Tentative)
+# Milestones Roadmap
 
 ## Milestone 1: Minimum Viable Product (MVP)
 
