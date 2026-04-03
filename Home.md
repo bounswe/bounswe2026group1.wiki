@@ -31,7 +31,7 @@ Welcome to the official wiki of our **Neighborhood Accessibility Mapper** projec
 | Burak Altunay | 🔧 Backend | 🎨 Frontend |
 | Osman Talha Çolakerol | 🎨 Frontend | 📱 Mobile |
 | Mert Özüstün | 🎨 Frontend | 📱 Mobile |
-| Mustafa Aytekin | 🎨 Frontend | |
+| Mustafa Aytekin | 🎨 Frontend |🔧 Backend |
 | Yeldos Urashev | ⚙️ DevOps | 🎨 Frontend |
 
 ## 📋 Project Plan
