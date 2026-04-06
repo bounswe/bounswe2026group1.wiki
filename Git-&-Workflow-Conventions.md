@@ -32,7 +32,7 @@ All branches must be created from the `main` branch and should follow a strict n
 ### Branch Types
 | Prefix | Description | Example |
 | :--- | :--- | :--- |
-| `feature/` | A new feature or enhancement. | `feature/add-payment-gateway` |
+| `feat/` | A new feature or enhancement. | `feat/add-payment-gateway` |
 | `fix/` | A bug fix for an existing feature. | `fix/button-alignment` |
 | `hotfix/` | An urgent bug fix for the production environment (branches off `main`). | `hotfix/fix-user-array-memory-leak` |
 | `chore/` | Maintenance, dependency updates, or tool configurations. | `chore/update-webpack` |
