@@ -1,4 +1,3 @@
-
 ***
 # Glossary
 
@@ -17,8 +16,7 @@
 ### 1.1 User Requirements
 
 #### 1.1.1 User Types
-There are 3 types of users: Guest User, Registered User and Admin User
-
+There are 3 types of users: Guest User, Registered User and Admin User.
 
 **1.1.1.1 Guest Users**
 * **1.1.1.1.1** Guest users shall be able to search for specific destinations using the search bar.
@@ -44,34 +42,38 @@ There are 3 types of users: Guest User, Registered User and Admin User
 * **1.1.1.2.9** Registered users shall be able to manually select or adjust the report location on the map instead of relying solely on their current GPS position.
 * **1.1.1.2.10** Registered users shall be able to assign a tag to their report by selecting from a predefined set of accessibility issue categories.
 * **1.1.1.2.11** Registered users shall be able to add comments on reports.
-
+* **1.1.1.2.12** Registered users shall be able to permanently delete their account via the profile settings; upon deletion, the system shall erase their personal data but retain and anonymize their previously submitted reports and validation votes to maintain map integrity.
 
 **1.1.1.3 Admin Users**
 * **1.1.1.3.1** Admin users shall be able to change another user's status to banned or unbanned.
 * **1.1.1.3.2** Admin users shall be able to delete any report.
 * **1.1.1.3.3** Admin users shall be able to edit any report by hiding/removing verifications/unverifications or hiding/removing comments.
+* **1.1.1.3.4** Admin users shall access a dedicated, secure web-based dashboard (Admin Panel) separated from the public map interface.
+* **1.1.1.3.5** Admin users shall be able to view a tabular list of all registered users, including their registration dates and current account statuses, within the Admin Panel.
+* **1.1.1.3.6** Admin users shall be able to filter, search, and review all submitted crowdsourced reports globally via a dedicated moderation feed in the Admin Panel.
+* **1.1.1.3.7** The system shall require multi-factor authentication (MFA) for admin users logging into the Admin Panel to ensure elevated security.
 
-#### 1.1.2 User Interactions
-* **1.1.2.1** Registered users shall be able to interact with the platform by contributing crowdsourced geographic data.
-* **1.1.2.2** Registered users shall be able to review and validate the reports submitted by others to ensure community map reliability.
+#### 1.1.2 Sign up & Login
+* **1.1.2.1** Users shall provide their real names, e-mail addresses, and passwords to sign up.
+* **1.1.2.2** E-mail addresses shall be unique.
+* **1.1.2.3** User passwords shall be at least 8 characters long and contain a minimum of 1 uppercase letter, 1 lowercase letter, and 1 special character (e.g., !,@,_,-).
+* **1.1.2.4** E-mail addresses shall be confirmed via clicking a time-limited verification link sent to the corresponding address.
+* **1.1.2.5** The system shall restrict access to registered user features (e.g., submitting or verifying reports) until the user successfully verifies their e-mail address.
+* **1.1.2.6** Users shall be able to request a password reset by submitting their registered e-mail address.
+* **1.1.2.7** The system shall send a time-limited, single-use password reset link to the provided e-mail address upon a valid reset request.
 
-#### 1.1.3 Sign up & Login
-* **1.1.3.1** Users shall provide their real names, e-mail addresses, and passwords to sign up.
-* **1.1.3.2** E-mail addresses shall be unique.
-* **1.1.3.3** User passwords shall meet safety criteria
-  * **1.1.3.3.1** A safe password must be at least 8 characters long.
-  * **1.1.3.3.2** A safe password must contain at least 1 uppercase letter and 1 lowercase letter.
-  * **1.1.3.3.3** A safe password must contain at least 1 special character (e.g., !,@,_,-).
-* **1.1.3.4** E-mail addresses shall be confirmed via clicking a time-limited verification link sent to the corresponding adress.
+#### 1.1.3 Profile Preferences
+* **1.1.3.1** Users shall be able to set and save accessibility routing filters based on their physical capacity.
+* **1.1.3.2** Users shall be able to grant or revoke application permissions for device location sharing and media/gallery access.
+* **1.1.3.3** Registered users shall be able to enable or disable push notifications and email notifications independently via the profile settings.
+* **1.1.3.4** Registered users shall be able to opt-out of the public Leaderboard via their profile preferences, which shall hide their points and remove their profile from the public ranking.
 
-#### 1.1.4 Profile Preferences
-* **1.1.4.1** Users shall be able to set and save accessibility routing filters based on their physical capacity.
-* **1.1.4.2** Users shall be able to grant or revoke application permissions for device location sharing and media/gallery access.
+#### 1.1.4 Session Management
+* **1.1.4.1** The system shall pause any restricted action initiated by a guest user and present a login interface for actions restricted to registered users, such as verifying a report.
+* **1.1.4.2** The system shall automatically execute the paused action immediately upon successful authentication, without requiring the user to repeat the action.
+* **1.1.4.3** The system shall display the authenticated user's profile information (e.g., name and picture) in the application header upon successful login.
+* **1.1.4.4** Authenticated users shall be able to securely terminate their active session (log out) via the application interface.
 
-#### 1.1.5 Session Management
-* **1.1.5.1** The system shall pause any restricted action initiated by a guest user and present a login interface for actions restricted to registered users, such as verifying a report.
-* **1.1.5.2** The system shall automatically execute the paused action immediately upon successful authentication, without requiring the user to repeat the action.
-* **1.1.5.3** The system shall display the authenticated user's profile information (e.g., name and picture) in the application header upon successful login.
 ---
 
 ### 1.2 System Requirements
@@ -79,24 +81,28 @@ There are 3 types of users: Guest User, Registered User and Admin User
 #### 1.2.1 Map Interface
 * **1.2.1.1** The system shall load an interactive map centered on the current GPS location upon opening.
 * **1.2.1.2** The system shall display pending, unverified reports using specific indicators (e.g., an exclamation mark pin).
-* **1.2.1.3** The system shall dynamically ~and instantly~ update the map interface when a report is verified by a user (e.g., changing pin color to red for an inaccessible route).
+* **1.2.1.3** The system shall dynamically update the map interface when a report is verified by a user (e.g., changing pin color to red for an inaccessible route).
 
 #### 1.2.2 Reporting Module
 * **1.2.2.1** The system shall automatically suggest the user's current GPS location as the report pin, but shall allow the user to manually reposition the pin on the map before submission.
-* **1.2.2.2** The system shall prompt and allow users to upload media files (photos or videos) from their local device gallery.
-* **1.2.2.3** The system shall provide a text field for users to write a description of the reported issue.
+* **1.2.2.2** The system shall allow users to upload a maximum of 5 media files (photos or videos) from their local device gallery for a single report.
+* **1.2.2.3** The system shall provide a text field with a maximum character limit of 1000 for users to write a description of the reported issue.
 * **1.2.2.4** The system shall process, log, and store report data (media, description, location, tag) into the central crowdsourced database.
 * **1.2.2.5** The system shall display a success or action confirmation popup upon successful report submission.
 * **1.2.2.6** The system shall provide a tag selection interface presenting a predefined, fixed set of accessibility issue categories (e.g., Missing Ramp, Broken Elevator, Narrow Passage, Wet Floor, Construction, Other) for the user to choose from when creating a report.
 * **1.2.2.7** The system shall store the selected tag alongside the report's media, description, and location data in the central database.
+* **1.2.2.8** The system shall display a real-time character count indicator (e.g., "950/1000") within the description text field and prevent further input once the 1000-character limit is reached.
 
 #### 1.2.3 Validation Module
 * **1.2.3.1** The system shall display a detailed issue panel containing the report description and attached media when a report is clicked.
 * **1.2.3.2** The system shall provide an integrated media player to view or play attached media files.
 * **1.2.3.3** The system shall update the central database and log the validation event when a user clicks the verify button.
-* **1.2.3.4** The system shall track and maintain a count of both approvals and disapprovals for each report.
-* **1.2.3.5** The system shall automatically change a report's status from "Unverified" to "Verified" when its approval count reaches a predefined threshold (e.g., 5 total approvals).
-* **1.2.3.6** The system shall automatically change a report's status to "Rejected" and hide it from the public map when its disapproval count reaches a predefined threshold (e.g., 5 total disapprovals).
+* **1.2.3.4** The system shall track and maintain a count of both agreements and disagreements for each report.
+* **1.2.3.5** The system shall automatically change a report's status from "Unverified" to "Verified" when its agreement count reaches exactly 5 total agreements.
+* **1.2.3.6** The system shall automatically change a report's status to "Rejected" and hide it from the public map when its disagreement count reaches exactly 5 total disagreements.
+* **1.2.3.7** The system shall strictly prevent users from voting on (agreeing or disagreeing with) their own submitted reports.
+* **1.2.3.8** The system shall automatically reset the agreement and disagreement counts to zero and change the status back to "Unverified" if a registered user edits the description or media of their previously submitted report.
+* **1.2.3.9** The system shall allow registered users to modify (change from agree to disagree, or vice versa) or completely withdraw their previously cast validation vote on an "Unverified" report.
 
 #### 1.2.4 Routing & Navigation Engine
 * **1.2.4.1** The system shall geolocate searched destinations and cross-reference geographic data with the user's selected accessibility filters.
@@ -109,19 +115,56 @@ There are 3 types of users: Guest User, Registered User and Admin User
 * **1.2.4.8** The system shall track the user's live location via device GPS during active navigation.
 * **1.2.4.9** The system shall display a "Trip Complete" summary showing the distance traveled and elevation avoided upon reaching the destination.
 * **1.2.4.10** The system's routing algorithm shall prioritize cross-referencing against verified crowdsourced data over unverified data to ensure user safety.
+* **1.2.4.11** The system shall automatically recalculate and update the active route (rerouting) within 3 seconds if the user's live GPS location deviates from the calculated path by more than 15 meters.
+* **1.2.4.12** The system shall provide an audible cue and a visual on-screen notification to inform the user that the route is being recalculated.
+* **1.2.4.13** The system shall display a distinct warning prompt before starting navigation if the only available route includes unverified obstacle reports.
+
+#### 1.2.5 Notification System
+* **1.2.5.1** The system shall send an in-app notification to the registered user when their submitted report changes status to "Verified" or "Rejected".
+* **1.2.5.2** The system shall send an in-app notification to the report author when another user submits a comment on their report.
+* **1.2.5.3** The system shall send a real-time push notification to users actively navigating if a new verified report is mapped directly onto their current calculated path.
+* **1.2.5.4** The system shall log all received in-app notifications in a dedicated "Notification Center" accessible from the user's dashboard.
+* **1.2.5.5** The system shall send an automated e-mail notification to a registered user if their account status is changed to "banned" by an admin, including a generic reason for the action.
+* **1.2.5.6** The system shall mark in-app notifications as "read" immediately after the user clicks or taps on them.
+
+#### 1.2.6 Gamification & Leaderboard Module
+* **1.2.6.1** The system shall award exactly 10 points to a registered user immediately upon the successful submission of a new report.
+* **1.2.6.2** The system shall award exactly 5 points to a registered user immediately after they cast a validation vote (agree or disagree) on another user's report.
+* **1.2.6.3** The system shall award an additional bonus of exactly 20 points to the original report author when their submitted report officially reaches the "Verified" status.
+* **1.2.6.4** The system shall deduct exactly 15 points from the original report author if their submitted report officially reaches the "Rejected" status.
+* **1.2.6.5** The system shall award an additional bonus of exactly 15 points to every registered user who cast a validation vote aligning with the final status of a report (i.e., agreed with a "Verified" report or disagreed with a "Rejected" report) at the moment the status change occurs.
+* **1.2.6.6** The system shall deduct exactly 5 points from every registered user who cast a validation vote opposing the final status of a report (i.e., disagreed with a "Verified" report or agreed with a "Rejected" report) at the moment the status change occurs.
+* **1.2.6.7** The system shall not allow a user's total accumulated point score to drop below 0 (zero); any deduction resulting in a negative total shall set the score exactly to 0.
+* **1.2.6.8** The system shall display a dedicated "Leaderboard" interface ranking registered users in descending order based on their total accumulated points.
+* **1.2.6.9** The Leaderboard interface shall specifically display only the top 100 ranked users.
+* **1.2.6.10** The system shall display the authenticated user's current rank and total points prominently within the Leaderboard interface, even if the user is not ranked within the top 100.
+* **1.2.6.11** The system shall display a user's total accumulated points and their current global rank on their public profile page, provided they have not opted out.
+* **1.2.6.12** The system shall automatically award a "Trusted Reporter" badge to a registered user immediately upon reaching exactly 10 "Verified" reports.
+* **1.2.6.13** The system shall automatically award an "Expert Mapper" badge to a registered user immediately upon reaching exactly 50 "Verified" reports.
+* **1.2.6.14** The system shall dynamically award a "Top 10" badge to the users currently holding the top 10 positions on the global Leaderboard.
+* **1.2.6.15** The system shall automatically revoke the "Top 10" badge from a user immediately if their global rank drops below the 10th position.
+* **1.2.6.16** The system shall display all permanently earned milestone badges (e.g., Trusted Reporter, Expert Mapper) prominently on the user's public profile page.
+* **1.2.6.17** The system shall display a user's highest-tier earned badge as a visual icon next to their username within the detailed issue panels of the reports they have submitted.
+* **1.2.6.18** The system shall send an in-app notification to the user immediately when a new badge is successfully awarded to their account.
+* **1.2.6.19** The system shall automatically deduct 5 points from a user's total score immediately if they completely withdraw their previously cast validation vote from a report.
+* **1.2.6.20** The system shall strictly prevent a user from earning duplicate validation points (an additional 5 points) when they modify an existing validation vote on the same report.
 
 ---
 
 ## 2. Non-functional Requirements
 
 ### 2.1 Availability & Offline Capabilities
-* **2.1.1** The system shall cache map data up to a 50 km radius and store the currently active route locally to ensure uninterrupted navigation when the device loses network connectivity.
+* **2.1.1** The system shall cache map data up to a 5 km radius and store the currently active route locally to ensure uninterrupted navigation when the device loses network connectivity.
 * **2.1.2** The system shall instantly disable the submission of new reports and live map updates, displaying a clear "No Internet Connection" UI indicator, when network latency exceeds 5000ms or the connection drops entirely.
 
 ### 2.2 Performance
 * **2.2.1** The system shall reflect validated report status updates (e.g., changing a pin from unverified to verified) on the map interface across all active client sessions within exactly 30 seconds of the database update.
 * **2.2.2** The system shall load the initial map interface and render the user's current GPS location within 5 seconds on a standard 4G network or equivalent broadband connection.
 * **2.2.3** The routing engine shall calculate and return a route (including distance, ETA, and accessibility filters) within 2 seconds for distances under 50 km.
+* **2.2.4** The system shall deliver in-app notifications to online users within 5 seconds of the triggering event (e.g., a status change or a new comment).
+* **2.2.5** The system shall deliver routing push notifications (safety alerts) to actively navigating users within 2 seconds of a report being verified on their route.
+* **2.2.6** The system shall update a user's total point score in the database within 2 seconds of any point-awarding or point-deducting event.
+* **2.2.7** The system shall recalculate and update the global Leaderboard rankings across all active client sessions at least once every 5 minutes to ensure competitive accuracy without overloading the server.
 
 ### 2.3 Privacy & Security
 * **2.3.1** The system shall display a native operating system permission dialog requesting explicit user consent before accessing the device's GPS hardware for the first time.
@@ -131,10 +174,12 @@ There are 3 types of users: Guest User, Registered User and Admin User
 ### 2.4 Reliability
 * **2.4.1** The system shall maintain a minimum operational uptime of 99.9% measured over a rolling 30-day period, excluding scheduled and pre-announced maintenance windows.
 
+
 ### 2.5 Portability & Compatibility
 * **2.5.1** The system's web application shall be fully functional, responsive, and render correctly on the latest two major versions of Google Chrome, Apple Safari, Mozilla Firefox, and Microsoft Edge.
 * **2.5.2** The system's mobile application shall be fully functional and installable on Apple devices running iOS 15.0 or later, and Android devices running Android 10.0 (API level 29) or later.
 
 ### 2.6 Capacity & Scalability
-* **2.6.1** The system shall strictly reject any media (photo/video) upload that exceeds 15.0 MB in file size and shall display a specific error message to the user explaining the size limit.
-* **2.6.2** The system architecture shall support and maintain response times under 2 seconds for at least 10,000 concurrent active users performing search or routing operations.
+* **2.6.1** The system shall strictly reject any individual media (photo/video) file upload that exceeds 15.0 MB in size.
+* **2.6.2** The system shall display a specific UI error message explaining the 15.0 MB size limit when an upload is rejected.
+* **2.6.3** The system architecture shall support and maintain response times under 2 seconds for at least 10,000 concurrent active users performing search or routing operations.
