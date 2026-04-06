@@ -98,11 +98,12 @@ There are 3 types of users: Guest User, Registered User and Admin User.
 * **1.2.3.2** The system shall provide an integrated media player to view or play attached media files.
 * **1.2.3.3** The system shall update the central database and log the validation event when a user clicks the verify button.
 * **1.2.3.4** The system shall track and maintain a count of both agreements and disagreements for each report.
-* **1.2.3.5** The system shall automatically change a report's status from "Unverified" to "Verified" when its agreement count reaches exactly 5 total agreements.
-* **1.2.3.6** The system shall automatically change a report's status to "Rejected" and hide it from the public map when its disagreement count reaches exactly 5 total disagreements.
-* **1.2.3.7** The system shall strictly prevent users from voting on (agreeing or disagreeing with) their own submitted reports.
-* **1.2.3.8** The system shall automatically reset the agreement and disagreement counts to zero and change the status back to "Unverified" if a registered user edits the description or media of their previously submitted report.
-* **1.2.3.9** The system shall allow registered users to modify (change from agree to disagree, or vice versa) or completely withdraw their previously cast validation vote on an "Unverified" report.
+* **1.2.3.5** The system shall automatically change a report's status from "Unverified" to "Verified" when it receives a minimum of 5 total agreements and the ratio of approvals to total votes is at least 60%.
+* **1.2.3.6** The system shall automatically change a report's status from "Verified" to "Unverified" when its ratio of agreemnets to total votes falls below 60% AND it has received a minimum of 5 total disapprovals.
+* **1.2.3.7** The system shall automatically change a report's status to "Rejected" and hide it from the public map when it receives a minimum of 5 total disapprovals and the ratio of disapprovals to total votes is at least 60%.
+* **1.2.3.8** The system shall strictly prevent users from voting on (agreeing or disagreeing with) their own submitted reports.
+* **1.2.3.9** The system shall automatically reset the agreement and disagreement counts to zero and change the status back to "Unverified" if a registered user edits the description or media of their previously submitted report.
+* **1.2.3.10** The system shall allow registered users to modify (change from agree to disagree, or vice versa) or completely withdraw their previously cast validation vote on an "Unverified" report.
 
 #### 1.2.4 Routing & Navigation Engine
 * **1.2.4.1** The system shall geolocate searched destinations and cross-reference geographic data with the user's selected accessibility filters.
