@@ -24,7 +24,7 @@ Keep issue titles clear and concise. A good practice is to prefix the issue titl
 
 ## 2. Branch Naming Conventions
 
-All branches must be created from the `develop` branch (or `main` if `develop` is not used) and should follow a strict naming convention. We use **kebab-case** for all branch names.
+All branches must be created from the `main` branch and should follow a strict naming convention. We use **kebab-case** for all branch names.
 
 ### Format
 `type/short-description`
@@ -32,7 +32,7 @@ All branches must be created from the `develop` branch (or `main` if `develop` i
 ### Branch Types
 | Prefix | Description | Example |
 | :--- | :--- | :--- |
-| `feat/` | A new feature or enhancement. | `feat/add-payment-gateway` |
+| `feature/` | A new feature or enhancement. | `feature/add-payment-gateway` |
 | `fix/` | A bug fix for an existing feature. | `fix/button-alignment` |
 | `hotfix/` | An urgent bug fix for the production environment (branches off `main`). | `hotfix/fix-user-array-memory-leak` |
 | `chore/` | Maintenance, dependency updates, or tool configurations. | `chore/update-webpack` |
