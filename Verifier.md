@@ -53,7 +53,7 @@ System Requirements
 * **1.2.3.2** The system shall provide an integrated media player to view or play attached media files.
 * **1.2.3.3** The system shall update the central database and log the validation event when a user clicks the verify button.
 * **1.2.3.4** The system shall track and maintain a count of both agreements and disagreements for each report.
-* **1.2.3.5** The system shall automatically change a report's status from "Unverified" to "Verified" when its agreement count reaches exactly 5 total agreements.
+* **1.2.3.5** The system shall automatically change a report's status from "Unverified" to "Verified" when it receives a minimum of 5 total agreements and the ratio of approvals to total votes is at least 60%.
 
 **Mock-up**
 <img width="1920" height="1080" alt="1" src="https://github.com/user-attachments/assets/4a875d81-aae7-43de-bbed-8799de159aee" />
