@@ -29,23 +29,25 @@
 **Criteria**
 
 **User Requirements**
-* **1.1.1.2.1** Registered users shall be able to submit new accessibility reports with photos, location data, and text descriptions.
-* **1.1.2.1** All users shall be able to interact with the platform by contributing crowdsourced geographic data.
+* **1.1.1.2.1** Registered users shall be able to submit new accessibility reports with photos, a manually selected or GPS-based location, a tag chosen from predefined categories, and text descriptions.
+* **1.1.1.2.9** Registered users shall be able to manually select or adjust the report location on the map instead of relying solely on their current GPS position.
+* **1.1.3.2** Users shall be able to grant or revoke application permissions for device location sharing and media/gallery access.
 
 **System Requirements**
 * **1.2.1.1** The system shall load an interactive map centered on the current GPS location upon opening.
 * **1.2.1.2** The system shall display pending, unverified reports using specific indicators (e.g., an exclamation mark pin).
-* **1.2.2.1** The system shall automatically drop a location pin based on the user's exact current device GPS location when creating a new report.
-* **1.2.2.2** The system shall prompt and allow users to upload media files (photos) from their local device gallery.
-* **1.2.2.3** The system shall provide a text field for users to write a description of the reported issue.
-* **1.2.2.4** The system shall process, log, and store report data (media, description, location) into the central crowdsourced database.
+* **1.2.2.1** The system shall automatically suggest the user's current GPS location as the report pin, but shall allow the user to manually reposition the pin on the map before submission.
+* **1.2.2.2** The system shall allow users to upload a maximum of 5 media files (photos or videos) from their local device gallery for a single report.
+* **1.2.2.3** The system shall provide a text field with a maximum character limit of 1000 for users to write a description of the reported issue.
+* **1.2.2.4** The system shall process, log, and store report data (media, description, location, tag) into the central crowdsourced database.
 * **1.2.2.5** The system shall display a success or action confirmation popup upon successful report submission.
 
 
 **Non-functional Requirements**
-* **2.1.1** The system shall be available and functional as a web application.
-* **2.3.1** The system shall require explicit user permission to access device location services.
-* **2.3.2** The system shall require explicit user permission to access the device's local media gallery.
+* **2.3.1** The system shall display a native operating system permission dialog requesting explicit user consent before accessing the device's GPS hardware for the first time.
+* **2.3.2** The system shall display a native operating system permission dialog requesting explicit user consent before accessing the device's local file system or media gallery for the first time.
+* **2.5.1** The system's web application shall be fully functional, responsive, and render correctly on the latest two major versions of Google Chrome, Apple Safari, Mozilla Firefox, and Microsoft Edge.
+* **2.6.1** The system shall strictly reject any individual media (photo/video) file upload that exceeds 15.0 MB in size.
 
 
 **Mock-up**
