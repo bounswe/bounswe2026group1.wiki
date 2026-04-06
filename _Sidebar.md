@@ -44,6 +44,8 @@
 * [Backend Meeting 1 (22.03.2026)](https://github.com/bounswe/bounswe2026group1/wiki/Backend-Meeting-Report-1)
 * [Frontend Meeting 2 (28.03.2026)](https://github.com/bounswe/bounswe2026group1/wiki/Frontend-Meeting-2)
 * [Backend Meeting 2 (28.03.2026)](https://github.com/bounswe/bounswe2026group1/wiki/Backend-Meeting-Report-2)
+* [Backend Meeting 3 (03.04.2026)](https://github.com/bounswe/bounswe2026group1/wiki/Backend-Meeting-3)
+* [Frontend Meeting 3 (03.04.2026)](https://github.com/bounswe/bounswe2026group1/wiki/Frontend-Meeting-3)
 
 # Other Meetings
 * [Meeting with Arda Arslan (17.02.2026)](https://github.com/bounswe/bounswe2026group1/wiki/Other-Meeting-1)
