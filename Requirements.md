@@ -21,15 +21,14 @@ There are 3 types of users: Guest User, Registered User and Admin User
 **1.1.1.1 Guest Users**
 * **1.1.1.1.1** Guest users shall be able to search for specific destinations using the search bar.
 * **1.1.1.1.2** Guest users shall be able to start turn-by-turn navigation to a selected destination.
-* **1.1.1.1.3** Guest users shall be able to select and apply physical capacity filters for routing.
+* **1.1.1.1.3** Guest users shall be able to select and apply physical capacity filters for routing (e.g., wheelchair accessible, no stairs).
 * **1.1.1.1.4** Guest users shall be able to view crowdsourced reports on the map.
 * **1.1.1.1.5** Guest users shall be able to open detailed issue panels to view reports.
 * **1.1.1.1.6** Guest users shall be able to play or view media (photos/videos) attached to the reports.
 * **1.1.1.1.7** Guest users shall be able to filter reports by criteria such as status (verified/unverified) or date.
 * **1.1.1.1.8** Guest users shall be able to view profile pages of registered users by interacting with submitted reports.
 * **1.1.1.1.9** Guest users shall be able to sign-up to create an account.
-* **1.1.1.1.10** Guest users shall be prompted to authenticate (log in or register) when attempting to perform actions restricted to registered users, such as verifying a report.
-* **1.1.1.1.11** Guest users shall be able to view comments left by other users on crowdsourced reports.
+* **1.1.1.1.10** Guest users shall be able to view comments left by other users on crowdsourced reports.
 
 **1.1.1.2 Registered Users**
 * **1.1.1.2.1** Registered users shall be able to submit new accessibility reports with photos, a manually selected or GPS-based location, a tag chosen from predefined categories, and text descriptions.
@@ -46,9 +45,9 @@ There are 3 types of users: Guest User, Registered User and Admin User
 
 
 **1.1.1.3 Admin Users**
-* **1.1.1.3.1** Admin users can change another user's status to banned or unbanned.
-* **1.1.1.3.2** Admin users can delete any report.
-* **1.1.1.3.3** Admin users can edit any report by hiding/removing verifications/unverifications or hiding/removing comments.
+* **1.1.1.3.1** Admin users shall be able to change another user's status to banned or unbanned.
+* **1.1.1.3.2** Admin users shall be able to delete any report.
+* **1.1.1.3.3** Admin users shall be able to edit any report by hiding/removing verifications/unverifications or hiding/removing comments.
 
 #### 1.1.2 User Interactions
 * **1.1.2.1** Registered users shall be able to interact with the platform by contributing crowdsourced geographic data.
@@ -68,7 +67,7 @@ There are 3 types of users: Guest User, Registered User and Admin User
 * **1.1.4.2** Users shall be able to grant or revoke application permissions for device location sharing and media/gallery access.
 
 #### 1.1.5 Session Management
-* **1.1.5.1** The system shall pause any restricted action initiated by a guest user and present a login interface.
+* **1.1.5.1** The system shall pause any restricted action initiated by a guest user and present a login interface for actions restricted to registered users, such as verifying a report.
 * **1.1.5.2** The system shall automatically execute the paused action immediately upon successful authentication, without requiring the user to repeat the action.
 * **1.1.5.3** The system shall display the authenticated user's profile information (e.g., name and picture) in the application header upon successful login.
 ---
@@ -82,7 +81,7 @@ There are 3 types of users: Guest User, Registered User and Admin User
 
 #### 1.2.2 Reporting Module
 * **1.2.2.1** The system shall automatically suggest the user's current GPS location as the report pin, but shall allow the user to manually reposition the pin on the map before submission.
-* **1.2.2.2** The system shall prompt and allow users to upload media files (photos or videos) ~(photos)~ from their local device gallery.
+* **1.2.2.2** The system shall prompt and allow users to upload media files (photos or videos) from their local device gallery.
 * **1.2.2.3** The system shall provide a text field for users to write a description of the reported issue.
 * **1.2.2.4** The system shall process, log, and store report data (media, description, location, tag) into the central crowdsourced database.
 * **1.2.2.5** The system shall display a success or action confirmation popup upon successful report submission.
@@ -95,6 +94,7 @@ There are 3 types of users: Guest User, Registered User and Admin User
 * **1.2.3.3** The system shall update the central database and log the validation event when a user clicks the verify button.
 * **1.2.3.4** The system shall track and maintain a count of both approvals and disapprovals for each report.
 * **1.2.3.5** The system shall automatically change a report's status from "Unverified" to "Verified" when its approval count reaches a predefined threshold (e.g., 5 total approvals).
+* **1.2.3.6** The system shall automatically change a report's status to "Rejected" and hide it from the public map when its disapproval count reaches a predefined threshold (e.g., 5 total disapprovals).
 
 #### 1.2.4 Routing & Navigation Engine
 * **1.2.4.1** The system shall geolocate searched destinations and cross-reference geographic data with the user's selected accessibility filters.
@@ -106,15 +106,14 @@ There are 3 types of users: Guest User, Registered User and Admin User
 * **1.2.4.7** The system shall provide high-contrast visual cues during navigation, highlighting safe paths with distinct visual lines.
 * **1.2.4.8** The system shall track the user's live location via device GPS during active navigation.
 * **1.2.4.9** The system shall display a "Trip Complete" summary showing the distance traveled and elevation avoided upon reaching the destination.
+* **1.2.4.10** The system's routing algorithm shall prioritize cross-referencing against verified crowdsourced data over unverified data to ensure user safety.
 
 ---
 
 ## 2. Non-functional Requirements
 
 ### 2.1 Availability
-* **2.1.1** The system shall be available and functional as a web application.
-* **2.1.2** The system shall be available and functional as a mobile application.
-* **2.1.3** The system shall run, although limited, from offline cache when the internet connection is lost.
+* **2.1.1** The system shall allow users to view previously downloaded map areas and active routes offline; however, the submission of new reports and live map updates shall be disabled without an internet connection.
 
 ### 2.2 Performance
 * **2.2.1** The system shall update map statuses in at most 30 seconds upon data validation across all connected clients.
@@ -124,4 +123,11 @@ There are 3 types of users: Guest User, Registered User and Admin User
 * **2.3.2** The system shall require explicit user permission to access the device's local media gallery.
 
 ### 2.4 Reliability
-* **2.4.1** The system's routing algorithm shall prioritize cross-referencing against verified crowdsourced data over unverified data to ensure user safety.
+* **2.4.1** The system shall have an availability probability of 99% during peak hours.
+
+### 2.5 Portability
+* **2.5.1** The system shall be available and functional as a web application.
+* **2.5.2** The system shall be available and functional as a mobile application.
+
+### 2.6 Capacity
+* **2.6.1** The system shall reject media uploads that exceed the 15 MB file size limit.
