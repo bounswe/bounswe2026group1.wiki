@@ -1,3 +1,5 @@
+
+***
 # Glossary
 
 * **Report:** A user-submitted record of an accessibility issue or obstacle, containing geographic location, description, and attached media.
@@ -112,22 +114,27 @@ There are 3 types of users: Guest User, Registered User and Admin User
 
 ## 2. Non-functional Requirements
 
-### 2.1 Availability
-* **2.1.1** The system shall allow users to view previously downloaded map areas and active routes offline; however, the submission of new reports and live map updates shall be disabled without an internet connection.
+### 2.1 Availability & Offline Capabilities
+* **2.1.1** The system shall cache map data up to a 50 km radius and store the currently active route locally to ensure uninterrupted navigation when the device loses network connectivity.
+* **2.1.2** The system shall instantly disable the submission of new reports and live map updates, displaying a clear "No Internet Connection" UI indicator, when network latency exceeds 5000ms or the connection drops entirely.
 
 ### 2.2 Performance
-* **2.2.1** The system shall update map statuses in at most 30 seconds upon data validation across all connected clients.
+* **2.2.1** The system shall reflect validated report status updates (e.g., changing a pin from unverified to verified) on the map interface across all active client sessions within exactly 30 seconds of the database update.
+* **2.2.2** The system shall load the initial map interface and render the user's current GPS location within 5 seconds on a standard 4G network or equivalent broadband connection.
+* **2.2.3** The routing engine shall calculate and return a route (including distance, ETA, and accessibility filters) within 2 seconds for distances under 50 km.
 
-### 2.3 Privacy
-* **2.3.1** The system shall require explicit user permission to access device location services.
-* **2.3.2** The system shall require explicit user permission to access the device's local media gallery.
+### 2.3 Privacy & Security
+* **2.3.1** The system shall display a native operating system permission dialog requesting explicit user consent before accessing the device's GPS hardware for the first time.
+* **2.3.2** The system shall display a native operating system permission dialog requesting explicit user consent before accessing the device's local file system or media gallery for the first time.
+* **2.3.3** The system shall encrypt all user passwords and sensitive personal data at rest using AES-256 encryption and in transit using TLS 1.3 protocols to ensure data security.
 
 ### 2.4 Reliability
-* **2.4.1** The system shall have an availability probability of 99% during peak hours.
+* **2.4.1** The system shall maintain a minimum operational uptime of 99.9% measured over a rolling 30-day period, excluding scheduled and pre-announced maintenance windows.
 
-### 2.5 Portability
-* **2.5.1** The system shall be available and functional as a web application.
-* **2.5.2** The system shall be available and functional as a mobile application.
+### 2.5 Portability & Compatibility
+* **2.5.1** The system's web application shall be fully functional, responsive, and render correctly on the latest two major versions of Google Chrome, Apple Safari, Mozilla Firefox, and Microsoft Edge.
+* **2.5.2** The system's mobile application shall be fully functional and installable on Apple devices running iOS 15.0 or later, and Android devices running Android 10.0 (API level 29) or later.
 
-### 2.6 Capacity
-* **2.6.1** The system shall reject media uploads that exceed the 15 MB file size limit.
+### 2.6 Capacity & Scalability
+* **2.6.1** The system shall strictly reject any media (photo/video) upload that exceeds 15.0 MB in file size and shall display a specific error message to the user explaining the size limit.
+* **2.6.2** The system architecture shall support and maintain response times under 2 seconds for at least 10,000 concurrent active users performing search or routing operations.
