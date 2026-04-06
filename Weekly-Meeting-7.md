@@ -1,7 +1,7 @@
 # 🗓️ Weekly Meeting Report
 
 ## Time
-- Time: April 4th, 9:00 PM
+- Time: April 3th, 9:00 PM
 
 ## Location
 - Carried out online
