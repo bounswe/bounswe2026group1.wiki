@@ -67,7 +67,6 @@
 ### Deployment & Device Permissions
 * Web and Mobile application deployment to respective stores/hosting
 * Explicit application permission requests for device location and local media access
----
 
 ## Milestone 2: Final
 
