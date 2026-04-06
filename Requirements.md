@@ -123,10 +123,9 @@ There are 3 types of users: Guest User, Registered User and Admin User.
 #### 1.2.5 Notification System
 * **1.2.5.1** The system shall send an in-app notification to the registered user when their submitted report changes status to "Verified" or "Rejected".
 * **1.2.5.2** The system shall send an in-app notification to the report author when another user submits a comment on their report.
-* **1.2.5.3** The system shall send a real-time push notification to users actively navigating if a new verified report is mapped directly onto their current calculated path.
-* **1.2.5.4** The system shall log all received in-app notifications in a dedicated "Notification Center" accessible from the user's dashboard.
-* **1.2.5.5** The system shall send an automated e-mail notification to a registered user if their account status is changed to "banned" by an admin, including a generic reason for the action.
-* **1.2.5.6** The system shall mark in-app notifications as "read" immediately after the user clicks or taps on them.
+* **1.2.5.3** The system shall log all received in-app notifications in a dedicated "Notification Center" accessible from the user's dashboard.
+* **1.2.5.4** The system shall send an automated e-mail notification to a registered user if their account status is changed to "banned" by an admin, including a generic reason for the action.
+* **1.2.5.5** The system shall mark in-app notifications as "read" immediately after the user clicks or taps on them.
 
 #### 1.2.6 Gamification & Leaderboard Module
 * **1.2.6.1** The system shall award exactly 10 points to a registered user immediately upon the successful submission of a new report.
