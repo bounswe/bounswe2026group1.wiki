@@ -47,7 +47,18 @@ Base URL: `http://localhost:8080`
 
 ---
 
-### 1.4 Create Comment
+### 1.4 Get Comments by Report
+**GET** `/api/comments/report/{reportId}`
+
+| Path Param | Type | Description |
+|---|---|---|
+| `reportId` | Long | ID of the report |
+
+**Response** `200 OK` — Array of comment objects linked to the specified report. Returns empty array if none found.
+
+---
+
+### 1.5 Create Comment
 **POST** `/api/comments`
 
 **Request Body**
@@ -79,7 +90,7 @@ Base URL: `http://localhost:8080`
 
 ---
 
-### 1.5 Update Comment
+### 1.6 Update Comment
 **PUT** `/api/comments/{id}`
 
 | Path Param | Type | Description |
@@ -99,7 +110,7 @@ Base URL: `http://localhost:8080`
 
 ---
 
-### 1.6 Delete Comment
+### 1.7 Delete Comment
 **DELETE** `/api/comments/{id}`
 
 | Path Param | Type | Description |
@@ -183,22 +194,7 @@ Base URL: `http://localhost:8080`
 |---|---|---|
 | `id` | Long | Report ID |
 
-**Response** `200 OK`
-```json
-{
-  "reportId": 1,
-  "userId": 1,
-  "latitude": 41.0082,
-  "longitude": 28.9784,
-  "description": "Broken ramp at entrance.",
-  "tag": "BROKEN_ELEVATOR",
-  "status": "PENDING",
-  "agrees": 0,
-  "disagrees": 0,
-  "publishDate": "2026-03-28T10:00:00",
-  "mediaUrls": []
-}
-```
+**Response** `200 OK` — ReportResponse object.
 
 **Response** `404 Not Found` — Report does not exist.
 
@@ -269,38 +265,124 @@ Base URL: `http://localhost:8080`
 
 ---
 
-# Reference
+### 3.7 Verify Report
+**POST** `/api/reports/{id}/verify`
 
-### Tag Enum
-`MISSING_RAMP`, `BROKEN_ELEVATOR`, `NARROW_PASSAGE`, `WET_FLOOR`, `CONSTRUCTION`, `OTHER`
-
-### ReportStatus Enum
-`PENDING`, `VERIFIED`, `REJECTED`
-
-### Comment Object
-| Field | Type | Description |
+| Path Param | Type | Description |
 |---|---|---|
-| `id` | Long | Auto-generated |
-| `content` | String | Text of the comment |
-| `author` | RegisteredUser | The user who wrote the comment |
-| `createdAt` | LocalDateTime | Auto-set on creation (ISO 8601) |
+| `id` | Long | Report ID to verify (upvote) |
 
-### ReportResponse Object
-| Field | Type | Description |
+**Response** `200 OK` — Updated ReportResponse object with incremented `agrees` count.
+
+---
+
+### 3.8 Unverify Report
+**POST** `/api/reports/{id}/unverify`
+
+| Path Param | Type | Description |
 |---|---|---|
-| `reportId` | Long | Auto-generated |
-| `userId` | Long | ID of the user who created the report |
-| `latitude` | double | Geographic latitude |
-| `longitude` | double | Geographic longitude |
-| `description` | String | Max 1000 chars |
-| `tag` | Enum | Category |
-| `status` | Enum | Default: `PENDING` |
-| `agrees` | int | Upvote count |
-| `disagrees` | int | Downvote count |
-| `publishDate` | LocalDateTime | Auto-set on creation (ISO 8601) |
-| `mediaUrls` | List\<String\> | URLs of attached media files |
+| `id` | Long | Report ID to unverify (downvote) |
 
-> Media upload will rely on an external service (AWS or Firebase); `mediaUrls` stores the returned URLs.
+**Response** `200 OK` — Updated ReportResponse object with incremented `disagrees` count.
+
+---
+
+### 3.9 Upload Media for Report
+**POST** `/api/reports/{id}/media`
+
+**Content-Type:** `multipart/form-data`
+
+| Path Param | Type | Description |
+|---|---|---|
+| `id` | Long | Report ID to attach media to |
+
+| Form-Data Field | Type | Description |
+|---|---|---|
+| `file` | MultipartFile | The media file (image/video) to upload |
+
+**Response** `201 Created`
+```json
+{
+  "mediaUrl": "https://s3.bucket.url/to/media.jpg"
+}
+```
+
+**Response** `400 Bad Request` — Invalid file.
+**Response** `404 Not Found` — Report ID not found.
+
+---
+
+# Ramp Reports
+
+### 4.1 Get All Ramp Reports
+**GET** `/api/reports/ramp`
+
+**Response** `200 OK` — Array of `RampReportResponse` objects.
+
+---
+
+### 4.2 Get Ramp Report by ID
+**GET** `/api/reports/ramp/{id}`
+
+| Path Param | Type | Description |
+|---|---|---|
+| `id` | Long | Ramp Report ID |
+
+**Response** `200 OK` — `RampReportResponse` object.
+
+**Response** `404 Not Found` — Ramp report does not exist.
+
+---
+
+### 4.3 Create Ramp Report
+**POST** `/api/reports/ramp`
+
+**Request Body (CreateRampReportRequest)**
+```json
+{
+  "userId": 1,
+  "latitude": 41.0082,
+  "longitude": 28.9784,
+  "description": "Steep incline on the ramp."
+}
+```
+
+**Response** `201 Created` — `RampReportResponse` object.
+
+---
+
+# Routes (Routing)
+
+### 5.1 Get Route Options
+**POST** `/api/routes`
+
+**Request Body (RouteRequest)**
+```json
+{
+  "startLat": 41.0082,
+  "startLon": 28.9784,
+  "endLat": 41.0090,
+  "endLon": 28.9800,
+  "mode": "WALKING"
+}
+```
+
+| Field | Type | Required | Description |
+|---|---|---|---|
+| `mode` | Enum | Yes | Mode of travel. Options: `WALKING`, `WHEELCHAIR` |
+
+**Response** `200 OK` — Array of `RouteResponse` objects containing routing steps, geometry, and coordinates.
+
+---
+
+# Public Server-Sent Events (SSE)
+
+### 6.1 Subscribe to Events
+**GET** `/api/sse/public/subscribe`
+
+**Produces:** `text/event-stream`
+
+Subscribes the client to public server-side events (e.g., live notifications/updates).
 
 ---
 
@@ -311,7 +393,7 @@ Base URL: `http://localhost:8080`
 > Authorization: Bearer <token>
 > ```
 
-### 4.1 Register
+### 7.1 Register
 **POST** `/auth/register`
 
 **Request Body**
@@ -345,7 +427,7 @@ Base URL: `http://localhost:8080`
 
 ---
 
-### 4.2 Login
+### 7.2 Login
 **POST** `/auth/login`
 
 **Request Body**
@@ -369,3 +451,54 @@ Base URL: `http://localhost:8080`
 ```
 
 **Response** `401 Unauthorized` — Wrong email or password.
+
+---
+
+# Reference
+
+### Tag Enum
+`MISSING_RAMP`, `BROKEN_ELEVATOR`, `NARROW_PASSAGE`, `WET_FLOOR`, `CONSTRUCTION`, `OTHER`
+
+### ReportStatus Enum
+`PENDING`, `VERIFIED`, `REJECTED`
+
+### TravelMode Enum
+`WALKING`, `WHEELCHAIR`
+
+### Comment Object
+| Field | Type | Description |
+|---|---|---|
+| `id` | Long | Auto-generated |
+| `content` | String | Text of the comment |
+| `author` | RegisteredUser | The user who wrote the comment |
+| `createdAt` | LocalDateTime | Auto-set on creation (ISO 8601) |
+
+### ReportResponse Object
+| Field | Type | Description |
+|---|---|---|
+| `reportId` | Long | Auto-generated |
+| `userId` | Long | ID of the user who created the report |
+| `latitude` | double | Geographic latitude |
+| `longitude` | double | Geographic longitude |
+| `description` | String | Max 1000 chars |
+| `tag` | Enum | Category |
+| `status` | Enum | Default: `PENDING` |
+| `agrees` | int | Upvote count |
+| `disagrees` | int | Downvote count |
+| `publishDate` | LocalDateTime | Auto-set on creation (ISO 8601) |
+| `mediaUrls` | List\<String\> | URLs of attached media files |
+
+### RampReportResponse Object
+| Field | Type | Description |
+|---|---|---|
+| `reportId` | Long | Auto-generated |
+| `userId` | Long | ID of the creator |
+| `latitude` | double | Location latitude |
+| `longitude` | double | Location longitude |
+| `description` | String |  |
+| `status` | Enum | ReportStatus |
+| `publishDate` | LocalDateTime | |
+| `entryLatitude` | double | Computed/Associated entrance lat |
+| `entryLongitude` | double | Computed/Associated entrance long |
+| `exitLatitude` | double | Computed/Associated exit lat |
+| `exitLongitude` | double | Computed/Associated exit long |
