@@ -1,5 +1,43 @@
 # Milestones Roadmap
 
+## Milestone 0: Preparation for MVP
+
+### Planning & Documentation
+
+* Project requirements definition and wiki setup
+* User scenario refinement and creation (Verifier, Routing, Reporting, Guest User)
+* Sequence diagrams for all major user flows
+* Comparative analysis of mapping APIs for accessibility routing
+* Git conventions, PR template, and project logo established
+
+### Architecture & Design
+
+* Frontend UI/UX design on Figma
+* Frontend and backend team syncs for tech stack and roadmap decisions
+
+### Backend Foundation
+
+* Initial Spring Boot project setup with user and report entities
+* User authentication with JWT (register, login, middleware)
+* Report CRUD, verification, and media upload endpoints
+* Public/protected endpoint access rules and Swagger documentation
+* Routing algorithm implementation
+
+### Frontend & Mobile Foundation
+
+* Map integration with GPS centering and location search
+* Login/signup, report panel, and route recommendation UI
+* Backend API connections for reports and routing
+* Mobile visual map, profile pages, guest user mode, and comments section
+
+### DevOps & Infrastructure
+
+* CI/CD pipelines for web and mobile
+* Branch protection and push trigger rules
+* Backend and frontend deployment
+* APK build and distribution
+* Full stack integration testing
+
 ## Milestone 1: Minimum Viable Product (MVP)
 
 ### Planning & Documentation
