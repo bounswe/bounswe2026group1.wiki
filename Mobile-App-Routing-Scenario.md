@@ -31,6 +31,7 @@
 * **1.1.1.1.1** Guest users shall be able to search for specific destinations using the search bar.
 * **1.1.1.1.2** Guest users shall be able to start turn-by-turn navigation to a selected destination.
 * **1.1.1.1.3** Guest users shall be able to select and apply physical capacity filters for routing.
+* **1.1.3.1** Users shall be able to set and save accessibility routing filters based on their physical capacity.
 * **1.2.4.1** The system shall geolocate searched destinations and cross-reference geographic data with the user's selected accessibility filters.
 * **1.2.4.2** The system shall utilize a geospatial routing algorithm and existing crowdsourced data to calculate accessible paths.
 * **1.2.4.3** The system shall calculate and display the total distance and estimated time of arrival (ETA) for generated routes.
@@ -40,8 +41,7 @@
 * **1.2.4.7** The system shall provide high-contrast visual cues during navigation, highlighting safe paths with distinct visual lines.
 * **1.2.4.8** The system shall track the user's live location via device GPS during active navigation.
 * **1.2.4.9** The system shall display a "Trip Complete" summary showing the distance traveled and elevation avoided upon reaching the destination.
-* **2.3.1** The system shall require explicit user permission to access device location services.
-* **2.4.1** The system's routing algorithm shall prioritize cross-referencing against verified crowdsourced data over unverified data to ensure user safety.
+* **2.3.1** The system shall display a native operating system permission dialog requesting explicit user consent before accessing the device's GPS hardware for the first time.
 
 **Mock-up**
 
