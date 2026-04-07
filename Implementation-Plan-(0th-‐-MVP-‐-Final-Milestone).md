@@ -89,7 +89,6 @@
 * Implement turn-by-turn navigation featuring audio cues and high-contrast visual lines
 * Enable live GPS tracking with automatic rerouting within 3 seconds if the user deviates by more than 15 meters
 * Activate user capabilities to comment on reports, as well as edit or delete their own past reports and media
-* Develop the in-app notification center for report status changes and new comment alerts
 
 ---
 
