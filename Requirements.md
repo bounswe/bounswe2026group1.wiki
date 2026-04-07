@@ -71,7 +71,7 @@ There are 3 types of users: Guest User, Registered User and Admin User.
 * **1.1.3.2** Users shall be able to grant or revoke application permissions for device location sharing and media/gallery access.
 * **1.1.3.3** Registered users shall be able to enable or disable push notifications and email notifications independently via the profile settings.
 * **1.1.3.4** Registered users shall be able to opt-out of the public Leaderboard via their profile preferences, which shall hide their points and remove their profile from the public ranking.
-* **1.1.3.5** Users shall be able to change the application's interface language, selecting from English, Turkish, and Arabic.
+* **1.1.3.5** Users shall be able to change the application's interface language, selecting from English and Turkish.
 * **1.1.3.6** Users shall be able to toggle the application's visual theme between "Light Mode", "Dark Mode", and "System Default".
 * **1.1.3.7** Users shall be able to activate a "High Contrast" visual mode, designed specifically for users with visual impairments, independent of the light/dark theme.
 * **1.1.3.8** Users should be able to activate a "Voice Command" accessibility mode via their profile preferences to interact with the application hands-free.
@@ -216,5 +216,4 @@ There are 3 types of users: Guest User, Registered User and Admin User.
 * **2.6.3** The system architecture shall support and maintain response times under 2 seconds for at least 10,000 concurrent active users performing search or routing operations.
 
 ### 2.7 Localization & Internationalization (Yeni NFR Modülü)
-* **2.7.1** The system shall dynamically switch all UI text, warning prompts, error messages, and navigation cues to the user's selected language (English, Turkish, or Arabic) without requiring an application restart.
-* **2.7.2** The system's user interface shall fully support Right-to-Left (RTL) text rendering and layout mirroring when the Arabic language is selected.
+* **2.7.1** The system shall dynamically switch all UI text, warning prompts, error messages, and navigation cues to the user's selected language (English or Turkish) without requiring an application restart.
