@@ -12,13 +12,13 @@ Before writing any code, there should be an Issue describing the bug, feature, o
 Keep issue titles clear and concise. A good practice is to prefix the issue title with its general category, though tags/labels can also serve this purpose.
 * **Format:** `[Type] Short, descriptive summary`
 * **Examples:**
-  * `[Feature] Add Google OAuth Login`
+  * `[Backend] Add Google OAuth Login`
   * `[Bug] Navigation menu collapses on mobile`
-  * `[Chore] Update React to v18`
+  * `[DevOps] Update React to v18`
 
 ### Issue Management
 * Always assign the issue to yourself before starting work.
-* Add relevant labels (e.g., `enhancement`, `bug`, `documentation`, `backend`).
+* Add relevant labels (e.g., `frontend`, `bug`, `documentation`, `backend`).
 
 ---
 
