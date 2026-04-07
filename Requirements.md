@@ -215,5 +215,5 @@ There are 3 types of users: Guest User, Registered User and Admin User.
 * **2.6.2** The system shall display a specific UI error message explaining the 15.0 MB size limit when an upload is rejected.
 * **2.6.3** The system architecture shall support and maintain response times under 2 seconds for at least 10,000 concurrent active users performing search or routing operations.
 
-### 2.7 Localization & Internationalization (Yeni NFR Modülü)
+### 2.7 Localization & Internationalization
 * **2.7.1** The system shall dynamically switch all UI text, warning prompts, error messages, and navigation cues to the user's selected language (English or Turkish) without requiring an application restart.
