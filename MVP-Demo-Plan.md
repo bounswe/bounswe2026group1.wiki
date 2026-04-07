@@ -24,7 +24,7 @@
 
 ## 3. Demo-Data Strategy
 
-* **Real-World Location Data:** We have pre-populated our database with real geographic data from the Boğaziçi University South Campus to ensure accurate ETA, distance, and realistic pathing.
+* **Real-World Location Data:** We have pre-populated our database with real geographic data from the Boğaziçi University North Campus to ensure accurate ETA, distance, and realistic pathing.
 * **User Roles:** We will use a registered web user account ('Alice'), a mobile reporter account ('Bob'), and 4 additional registered accounts logged into the presenters' personal mobile phones for live verification.
 * **Pre-populated State & Media:** The map is initially configured to consider the main square path as fully accessible. We have saved a clear, recognizable photo of the North Campus stairs in the mobile device's local gallery to quickly demonstrate the media upload requirement without delay.
 
