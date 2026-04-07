@@ -176,8 +176,8 @@ There are 3 types of users: Guest User, Registered User and Admin User.
 * **1.2.8.2** The system should provide audible feedback confirming the recognition and execution of a voice command.
 
 #### 1.2.9 Report Lifecycle & Retention Policy
-* **1.2.9.1** The system shall automatically delete reports with status Fixed after a predefined number of days.
-* **1.2.9.2** The system shall automatically delete reports with status Rejected after a predefined number of days.
+* **1.2.9.1** The system shall automatically delete reports with status Fixed after 7 days.
+* **1.2.9.2** The system shall automatically delete reports with status Rejected after 7 days.
 * **1.2.9.3** The system shall persist reports with status Pending and Verified indefinitely unless explicitly deleted by an Admin user.
 
 ---
