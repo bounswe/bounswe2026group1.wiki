@@ -117,7 +117,7 @@
 * Complete account deletion and data anonymization processes to ensure map integrity and privacy compliance
 
 ### Accessibility, Localization & Theming
-* Implement dynamic language selection (English, Turkish, Arabic) with full Right-to-Left (RTL) layout rendering support for Arabic without requiring an application restart
+* Implement dynamic language selection (English, Turkish, Arabic)
 * Implement toggle controls for visual themes: "Light Mode", "Dark Mode", and "System Default"
 * Implement a standalone "High Contrast" visual mode designed specifically for users with visual impairments
 * Develop a "Voice Command" accessibility mode enabling hands-free search, navigation, and reporting via system-supported voice recognition with audible feedback
