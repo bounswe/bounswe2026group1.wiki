@@ -31,7 +31,7 @@
 
 # Deliverables
 * [D1 - Software Requirements Specification](wiki/Requirements)
-* [D2 - Software Design UML Diagrams (not Done)](wiki/Requirements)  
+* [D2 - Software Design UML Diagrams](wiki/Requirements)  
 * [D3 - Scenarios and Mockups](wiki/Scenarios-and-Mockups)  
 * [D4 - Project Plan (not Done), Communication Plan, Responsibility Assignment Matrix](wiki/Project-Plan,-Communication-Plan-and-RAM)  
 
