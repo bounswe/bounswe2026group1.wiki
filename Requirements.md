@@ -104,18 +104,17 @@ There are 3 types of users: Guest User, Registered User and Admin User.
 * **1.2.3.2** The system shall provide an integrated media player to view or play attached media files.
 * **1.2.3.3** The system shall update the central database and log the validation event when a user clicks the verify button.
 * **1.2.3.4** The system shall track and maintain a count of both agreements and disagreements for each report.
-* **1.2.3.5** The system shall automatically change a report's status from "Unverified" to "Verified" when it receives a minimum of 5 total agreements and the ratio of aggreements to total votes is at least 60%.
-* **1.2.3.6** The system shall automatically change a report's status from "Verified" to "Unverified" when its ratio of agreemnets to total votes falls below 60% and it has received a minimum of 5 total disagreements.
-* **1.2.3.7** The system shall automatically change a report's status to "Rejected" and hide it from the public map when it receives a minimum of 5 total disagreements and the ratio of disagreements to total votes is at least 60%.
-* **1.2.3.8** The system shall strictly prevent users from voting on (agreeing or disagreeing with) their own submitted reports.
-* **1.2.3.9** The system shall allow registered users to modify (change from agree to disagree, or vice versa) or completely withdraw their previously cast validation vote on an "Unverified" report.
-* **1.2.3.10** The system shall define four report statuses: Pending, Verified, Fixed, and Rejected.
-* **1.2.3.11** The system shall assign the status Pending to newly created reports until they meet the defined verification or rejection thresholds based on agree and disagree votes (both count and ratio).
-* **1.2.3.12** The system shall update a report’s status to Verified when it reaches a minimum of 5 total agree votes and an agree ratio of at least 60% of total votes.
-* **1.2.3.13** The system shall allow a registered user to submit a Fixed request for a report, which shall require mandatory media upload.
-* **1.2.3.14** A Fixed request shall be treated as a validation entity that collects agree/disagree votes independently until it reaches the required thresholds.
-* **1.2.3.15** The system shall update the report’s status to Fixed when the Fixed request receives a minimum of 5 agree votes and an agree ratio of at least 60% in a certain timeline.
-* **1.2.3.16** The system shall update a report’s status to Rejected when it receives a minimum of 5 total disagree votes and a disagree ratio of at least 60% of total votes.
+* **1.2.3.5** The system shall define four report statuses: Pending, Verified, Fixed, and Rejected.
+* **1.2.3.6** The system shall assign the status Pending to newly created reports until they meet the defined verification or rejection thresholds based on agree and disagree votes (both count and ratio).
+* **1.2.3.7** The system shall automatically change a report's status from "Pending" to "Verified" when it receives a minimum of 5 total agreements and the ratio of aggreements to total votes is at least 60%.
+* **1.2.3.8** The system shall automatically change a report's status from "Verified" to "Unverified" when its ratio of agreemnets to total votes falls below 60% and it has received a minimum of 5 total disagreements.
+* **1.2.3.9** The system shall automatically change a report's status to "Rejected" and hide it from the public map when it receives a minimum of 5 total disagreements and the ratio of disagreements to total votes is at least 60%.
+* **1.2.3.10** The system shall strictly prevent users from voting on (agreeing or disagreeing with) their own submitted reports.
+* **1.2.3.11** The system shall allow registered users to modify (change from agree to disagree, or vice versa) or completely withdraw their previously cast validation vote on an "Unverified" report.
+* **1.2.3.12** The system shall allow a registered user to submit a Fixed request for a report, which shall require mandatory media upload.
+* **1.2.3.13** A Fixed request shall be treated as a validation entity that collects agree/disagree votes independently until it reaches the required thresholds.
+* **1.2.3.14** The system shall update the report’s status to Fixed when the Fixed request receives a minimum of 5 agree votes and an agree ratio of at least 60% in a certain timeline.
+
 
 #### 1.2.4 Routing & Navigation Engine
 * **1.2.4.1** The system shall geolocate searched destinations and cross-reference geographic data with the user's selected accessibility filters.
