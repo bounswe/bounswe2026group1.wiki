@@ -1,0 +1,2 @@
+- UML Class diagram link is [here](https://github.com/bounswe/bounswe2026group1/wiki/Class-Diagram-(Final)).
+- Sequence diagrams link is [here](https://github.com/bounswe/bounswe2026group1/wiki/Sequence-Diagram-(Final)).
