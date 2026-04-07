@@ -31,6 +31,7 @@
 * **1.1.1.1.1** Guest users shall be able to search for specific destinations using the search bar.
 * **1.1.1.1.2** Guest users shall be able to start turn-by-turn navigation to a selected destination.
 * **1.1.1.1.3** Guest users shall be able to select and apply physical capacity filters for routing.
+* **1.1.1.2.3** Registered users shall be able to perform the same actions as guest users except sign-up.
 * **1.1.3.1** Users shall be able to set and save accessibility routing filters based on their physical capacity.
 * **1.2.4.1** The system shall geolocate searched destinations and cross-reference geographic data with the user's selected accessibility filters.
 * **1.2.4.2** The system shall utilize a geospatial routing algorithm and existing crowdsourced data to calculate accessible paths.
