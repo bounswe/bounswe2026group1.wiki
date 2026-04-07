@@ -60,7 +60,7 @@
 # Project Documentation
 * [Requirements](https://github.com/bounswe/bounswe2026group1/wiki/Requirements)
 * [Elicitation Questions](https://github.com/bounswe/bounswe2026group1/wiki/Elicitation-Questions-Neighborhood-Accessibility-Mapper)
-* [Milestones](https://github.com/bounswe/bounswe2026group1/wiki/Implementation-Plan-(0th-%E2%80%90-MVP-%E2%80%90-Final-Milestone))
+* [Project Plan - Milestones](https://github.com/bounswe/bounswe2026group1/wiki/Project-Plan)
 
 # RAM
 * [Responsibility Assignment Matrix](https://github.com/bounswe/bounswe2026group1/wiki/RAM)
