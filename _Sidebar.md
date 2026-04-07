@@ -62,7 +62,7 @@
 * [Elicitation Questions](https://github.com/bounswe/bounswe2026group1/wiki/Elicitation-Questions-Neighborhood-Accessibility-Mapper)
 * [Milestones](https://github.com/bounswe/bounswe2026group1/wiki/Implementation-Plan-(0th-%E2%80%90-MVP-%E2%80%90-Final-Milestone))
 
-# Responsibility Assignment Matrix
+# Responsibility Assignment Matrix
 * [RAM](https://github.com/bounswe/bounswe2026group1/wiki/Responsibility-Assignment-Matrix)
 
 # Scenarios and Mock-ups
