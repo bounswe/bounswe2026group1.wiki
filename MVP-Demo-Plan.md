@@ -5,7 +5,7 @@
 **Overview:** We will demonstrate the core crowdsourced routing and reporting capabilities of our MVP across web and mobile environments, highlighting how community-verified reports instantly generate color-coded re-routing.
 
 **User Scenarios:**
-* **Web Scenario 1 (Initial Route):** A registered user (Alice) generates a route to the South Campus Library via the web application. The system provides route options, displaying ETA, total distance, and a Green (accessible) path through the main square.
+* **Web Scenario 1 (Initial Route):** A registered user (Alice) generates a route to the North Campus Library via the web application. The system provides route options, displaying ETA, total distance, and a Green (accessible) path through the main square.
 * **Mobile Scenario (Reporting):** Another registered user (Bob) spots an obstacle (stairs) at the main square. He uses the mobile app to submit a report with a manually adjusted GPS pin, a photo, a text description, and the "Missing Ramp" tag.
 * **Live Validation & Web Scenario 2 (Dynamic Re-routing):** The team on stage provides 4 live verifications via personal phones. The 5th verification is done on the web dashboard. Once verified, Alice recalculates her route. The system generates a new path, marking the old path as Red (Avoid) and showing a new Green detour with updated ETA/distance.
 
