@@ -106,10 +106,10 @@ Our Pull Request titles must follow a specific format indicating the platform/do
 * **Allowed Task Types:** `BACKEND`, `FRONTEND`, `MOBILE`, `TASK`
 
 * **Good Examples:**
-  * `[FRONTEND] Implement Drag And Drop Functionality`
-  * `[BACKEND] Update Payment Gateway Endpoint`
-  * `[MOBILE] Fix Navigation Bar Padding`
-  * `[TASK] Update Project Documentation`
+  * `[Frontend] Implement Drag And Drop Functionality`
+  * `[Backend] Update Payment Gateway Endpoint`
+  * `[Mobile] Fix Navigation Bar Padding`
+  * `[Task] Update Project Documentation`
 
 * **Bad Examples:**
   * `Added drag and drop` (Missing task type and title case)
