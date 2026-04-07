@@ -30,7 +30,7 @@
 * [D1 - Software Requirements Specification](wiki/Requirements)
 * [D2 - Software Design UML Diagrams (not Done)](wiki/Requirements)  
 * [D3 - Scenarios and Mockups](wiki/Scenarios-and-Mockups)  
-* [D4 - Project Plan (not Done), Communication Plan, Responsibility Assignment Matrix](wiki/Requirements)  
+* [D4 - Project Plan (not Done), Communication Plan, Responsibility Assignment Matrix](wiki/Project-Plan,-Communication-Plan-and-RAM)  
 
 # Communication Plan
 * [Communication Plan](https://github.com/bounswe/bounswe2026group1/wiki/Communication-Plan)  
