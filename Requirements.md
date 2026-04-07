@@ -43,6 +43,8 @@ There are 3 types of users: Guest User, Registered User and Admin User.
 * **1.1.1.2.10** Registered users shall be able to assign a tag to their report by selecting from a predefined set of accessibility issue categories.
 * **1.1.1.2.11** Registered users shall be able to add comments on reports.
 * **1.1.1.2.12** Registered users shall be able to permanently delete their account via the profile settings; upon deletion, the system shall erase their personal data but retain and anonymize their previously submitted reports and validation votes to maintain map integrity.
+* **1.1.1.2.13** Registered users shall be able to view a scrollable list (Feed) of crowdsourced reports as an alternative to the map interface.
+* **1.1.1.2.14** Registered users shall be able to search for other registered users by their exact username or display name.
 
 **1.1.1.3 Admin Users**
 * **1.1.1.3.1** Admin users shall be able to change another user's status to banned or unbanned.
@@ -51,7 +53,6 @@ There are 3 types of users: Guest User, Registered User and Admin User.
 * **1.1.1.3.4** Admin users shall access a dedicated, secure web-based dashboard (Admin Panel) separated from the public map interface.
 * **1.1.1.3.5** Admin users shall be able to view a tabular list of all registered users, including their registration dates and current account statuses, within the Admin Panel.
 * **1.1.1.3.6** Admin users shall be able to filter, search, and review all submitted crowdsourced reports globally via a dedicated moderation feed in the Admin Panel.
-* **1.1.1.3.7** The system shall require multi-factor authentication (MFA) for admin users logging into the Admin Panel to ensure elevated security.
 
 #### 1.1.2 Sign up & Login
 * **1.1.2.1** Users shall provide their real names, e-mail addresses, and passwords to sign up.
@@ -67,12 +68,17 @@ There are 3 types of users: Guest User, Registered User and Admin User.
 * **1.1.3.2** Users shall be able to grant or revoke application permissions for device location sharing and media/gallery access.
 * **1.1.3.3** Registered users shall be able to enable or disable push notifications and email notifications independently via the profile settings.
 * **1.1.3.4** Registered users shall be able to opt-out of the public Leaderboard via their profile preferences, which shall hide their points and remove their profile from the public ranking.
+* **1.1.3.5** Users shall be able to change the application's interface language, selecting from English, Turkish, and Arabic.
+* **1.1.3.6** Users shall be able to toggle the application's visual theme between "Light Mode", "Dark Mode", and "System Default".
+* **1.1.3.7** Users shall be able to activate a "High Contrast" visual mode, designed specifically for users with visual impairments, independent of the light/dark theme.
+* **1.1.3.8** Users should be able to activate a "Voice Command" accessibility mode via their profile preferences to interact with the application hands-free.
 
 #### 1.1.4 Session Management
 * **1.1.4.1** The system shall pause any restricted action initiated by a guest user and present a login interface for actions restricted to registered users, such as verifying a report.
 * **1.1.4.2** The system shall automatically execute the paused action immediately upon successful authentication, without requiring the user to repeat the action.
 * **1.1.4.3** The system shall display the authenticated user's profile information (e.g., name and picture) in the application header upon successful login.
 * **1.1.4.4** Authenticated users shall be able to securely terminate their active session (log out) via the application interface.
+* **1.1.4.5** The system shall restrict guest users to viewing reports exclusively via the interactive map interface and shall explicitly block their access to the Report Feed and User Search modules, presenting a login prompt instead.
 
 ---
 
@@ -98,9 +104,9 @@ There are 3 types of users: Guest User, Registered User and Admin User.
 * **1.2.3.2** The system shall provide an integrated media player to view or play attached media files.
 * **1.2.3.3** The system shall update the central database and log the validation event when a user clicks the verify button.
 * **1.2.3.4** The system shall track and maintain a count of both agreements and disagreements for each report.
-* **1.2.3.5** The system shall automatically change a report's status from "Unverified" to "Verified" when it receives a minimum of 5 total agreements and the ratio of approvals to total votes is at least 60%.
-* **1.2.3.6** The system shall automatically change a report's status from "Verified" to "Unverified" when its ratio of agreemnets to total votes falls below 60% and it has received a minimum of 5 total disapprovals.
-* **1.2.3.7** The system shall automatically change a report's status to "Rejected" and hide it from the public map when it receives a minimum of 5 total disapprovals and the ratio of disapprovals to total votes is at least 60%.
+* **1.2.3.5** The system shall automatically change a report's status from "Unverified" to "Verified" when it receives a minimum of 5 total agreements and the ratio of aggreements to total votes is at least 60%.
+* **1.2.3.6** The system shall automatically change a report's status from "Verified" to "Unverified" when its ratio of agreemnets to total votes falls below 60% and it has received a minimum of 5 total disagreements.
+* **1.2.3.7** The system shall automatically change a report's status to "Rejected" and hide it from the public map when it receives a minimum of 5 total disagreements and the ratio of disagreements to total votes is at least 60%.
 * **1.2.3.8** The system shall strictly prevent users from voting on (agreeing or disagreeing with) their own submitted reports.
 * **1.2.3.9** The system shall allow registered users to modify (change from agree to disagree, or vice versa) or completely withdraw their previously cast validation vote on an "Unverified" report.
 
@@ -148,6 +154,18 @@ There are 3 types of users: Guest User, Registered User and Admin User.
 * **1.2.6.19** The system shall automatically deduct 5 points from a user's total score immediately if they completely withdraw their previously cast validation vote from a report.
 * **1.2.6.20** The system shall strictly prevent a user from earning duplicate validation points (an additional 5 points) when they modify an existing validation vote on the same report.
 
+#### 1.2.7 Report Feed & User Search Module
+* **1.2.7.1** The system shall provide a dedicated "Feed" interface available strictly to registered users, displaying accessibility reports in a vertical, scrollable list format.
+* **1.2.7.2** The system shall allow users to sort the reports in the Feed by "Most Recent", "Closest Distance", and "Highest Voted".
+* **1.2.7.3** The system shall display a thumbnail of the attached media, the report description snippet, the distance from the user, and the total agreements/disagreements on each item card within the Feed.
+* **1.2.7.4** The system shall provide a dedicated User Search interface containing a text input field for registered users.
+* **1.2.7.5** The system shall return a list of user profiles matching the entered search query (username or display name) within 2 seconds.
+* **1.2.7.6** The system shall navigate the user to the corresponding public profile page when a search result is clicked.
+
+#### 1.2.8 Accessibility Features
+* **1.2.8.1** The system should allow users to execute core actions (e.g., searching for a destination, starting navigation, and initiating a report) using system-supported voice recognition when Voice Command mode is active.
+* **1.2.8.2** The system should provide audible feedback confirming the recognition and execution of a voice command.
+
 ---
 
 ## 2. Non-functional Requirements
@@ -182,3 +200,7 @@ There are 3 types of users: Guest User, Registered User and Admin User.
 * **2.6.1** The system shall strictly reject any individual media (photo/video) file upload that exceeds 15.0 MB in size.
 * **2.6.2** The system shall display a specific UI error message explaining the 15.0 MB size limit when an upload is rejected.
 * **2.6.3** The system architecture shall support and maintain response times under 2 seconds for at least 10,000 concurrent active users performing search or routing operations.
+
+### 2.7 Localization & Internationalization (Yeni NFR Modülü)
+* **2.7.1** The system shall dynamically switch all UI text, warning prompts, error messages, and navigation cues to the user's selected language (English, Turkish, or Arabic) without requiring an application restart.
+* **2.7.2** The system's user interface shall fully support Right-to-Left (RTL) text rendering and layout mirroring when the Arabic language is selected.
