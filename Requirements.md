@@ -6,7 +6,10 @@
 * **User:** An individual interacting with the system. Different user types and permissions of them can be found in **1.1 User Requirements**.
 * **Pin/Marker:** A visual element on the interactive map indicating an unverified report, a verified obstacle, or a point of interest.
 * **Tag:** A predefined category label attached to a report to describe the type of accessibility issue (e.g., Missing Ramp, Broken Elevator, Narrow Passage, Wet Floor, Construction, Other).
-
+* **Pending Status:** A report status indicating that the report is newly created or still under community evaluation. Reports in this state have not yet met the required agree or disagree thresholds (both count and ratio) for status transition.
+* **Verified Status:** A report status indicating that the accessibility issue has been confirmed by the community. Reports in this state have met the required minimum number of agree votes and the defined agree ratio threshold. Verified reports represent active and validated accessibility issues.
+* **Fixed Status:** A report status indicating that the reported issue has been resolved through a user-submitted Fixed request that includes mandatory media evidence and satisfies the required agree count and ratio thresholds within a defined timeframe. Fixed reports are considered resolved and are scheduled for automatic deletion after a predefined retention period.
+* **Rejected Status:** A report status indicating that the reported issue has been deemed invalid or not credible by the community after reaching the required minimum number of disagree votes and the defined disagree ratio threshold. Rejected reports are removed from public visibility and are scheduled for automatic deletion after a predefined retention period.
 ---
 
 # Requirements
