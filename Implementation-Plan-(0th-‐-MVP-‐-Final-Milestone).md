@@ -95,6 +95,14 @@
 
 ## Milestone 3: Final (Administration, Security, Offline & Performance)
 
+### Notifications & Lifecycle Management
+* Develop the in-app notification center to log and deliver alerts for report status changes ("Verified" or "Rejected") and new comments, marking them as "read" upon interaction
+* Configure the system to automatically trigger an in-app notification when a new milestone badge is awarded
+* Implement real-time routing push notifications (safety alerts) delivered within 2 seconds to actively navigating users
+* Develop automated email notifications for administrative actions, including generic reasons for account bans
+* Implement automated background jobs to permanently delete reports with "Fixed" or "Rejected" statuses after a 7-day retention period
+* Configure the database to persist "Pending" and "Verified" reports indefinitely unless manually removed by an Admin
+
 ### Feed, Search & Data Optimization
 * Implement image compression and caching mechanisms to ensure performant loading of high-resolution media on the Feed page
 * Utilize a caching layer for frequently accessed Feed data to reduce database load and improve fetch times
