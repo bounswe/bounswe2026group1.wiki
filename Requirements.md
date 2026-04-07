@@ -102,8 +102,7 @@ There are 3 types of users: Guest User, Registered User and Admin User.
 * **1.2.3.6** The system shall automatically change a report's status from "Verified" to "Unverified" when its ratio of agreemnets to total votes falls below 60% and it has received a minimum of 5 total disapprovals.
 * **1.2.3.7** The system shall automatically change a report's status to "Rejected" and hide it from the public map when it receives a minimum of 5 total disapprovals and the ratio of disapprovals to total votes is at least 60%.
 * **1.2.3.8** The system shall strictly prevent users from voting on (agreeing or disagreeing with) their own submitted reports.
-* **1.2.3.9** The system shall automatically reset the agreement and disagreement counts to zero and change the status back to "Unverified" if a registered user edits the description or media of their previously submitted report.
-* **1.2.3.10** The system shall allow registered users to modify (change from agree to disagree, or vice versa) or completely withdraw their previously cast validation vote on an "Unverified" report.
+* **1.2.3.9** The system shall allow registered users to modify (change from agree to disagree, or vice versa) or completely withdraw their previously cast validation vote on an "Unverified" report.
 
 #### 1.2.4 Routing & Navigation Engine
 * **1.2.4.1** The system shall geolocate searched destinations and cross-reference geographic data with the user's selected accessibility filters.
