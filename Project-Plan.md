@@ -1,6 +1,6 @@
 # Milestones Roadmap
 
-## Milestone 0: Preparation for MVP
+## Milestone 0: Preparation for MVP - 03.04.2026
 
 ### Planning & Documentation
 * Define project requirements and set up the wiki
@@ -35,7 +35,7 @@
 
 ---
 
-## Milestone 1: Minimum Viable Product (MVP)
+## Milestone 1: Minimum Viable Product (MVP) - 07.04.2026
 
 ### Planning & Documentation
 * Finalize comprehensive requirements documentation and update the project wiki
@@ -67,7 +67,7 @@
 
 ---
 
-## Milestone 2: Advanced Features, Gamification & Engagement
+## Milestone 2: Advanced Features, Gamification & Engagement - 01.05.2026
 
 ### Report Feed & User Search Modules
 * Develop a paginated report listing API supporting filtering by date, tag, and verification status
@@ -92,7 +92,7 @@
 
 ---
 
-## Milestone 3: Final (Administration, Security, Offline & Performance)
+## Milestone 3: Final (Administration, Security, Offline & Performance) - 14.05.2026
 
 ### Notifications & Lifecycle Management
 * Develop the in-app notification center to log and deliver alerts for report status changes ("Verified" or "Rejected") and new comments, marking them as "read" upon interaction
