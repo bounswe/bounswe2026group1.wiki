@@ -69,13 +69,15 @@
 
 ## Milestone 2: Advanced Features, Gamification & Engagement
 
-### Report Feed System - Development
+### Report Feed & User Search Modules
 * Develop a paginated report listing API supporting filtering by date, tag, and verification status
-* Implement query logic to sort reports by popularity or recency
+* Implement query logic to sort reports in the Feed by "Most Recent", "Closest Distance", and "Highest Voted"
 * Design the UI/UX for the Feed page to present crowdsourced reports in a vertical scrolling list
-* Create report card components displaying a thumbnail preview, category tag, brief description, and distance from the user
+* Create report card components displaying a thumbnail preview, description snippet, distance from the user, and total agreements/disagreements
 * Integrate infinite scroll and pull-to-refresh functionalities into the Feed page
 * Implement navigation logic to redirect users to the detailed issue panel when a report card is tapped
+* Develop a User Search interface allowing registered users to find others by exact username or display name and navigate to their public profile
+* Implement strict session logic to explicitly block Guest users from the Report Feed and User Search modules, presenting a login prompt instead
 
 ### Gamification & Leaderboard
 * Implement the core point system (+10 points for a new report, +5 points for a validation vote)
@@ -93,10 +95,10 @@
 
 ## Milestone 3: Final (Administration, Security, Offline & Performance)
 
-### Feed & Data Optimization
+### Feed, Search & Data Optimization
 * Implement image compression and caching mechanisms to ensure performant loading of high-resolution media on the Feed page
 * Utilize a caching layer for frequently accessed Feed data to reduce database load and improve fetch times
-* Ensure sub-2-second response times for Feed retrieval and navigation calculations under a load of 10,000 concurrent users
+* Ensure sub-2-second response times for Feed retrieval, User Search queries, and navigation calculations under a load of 10,000 concurrent users
 
 ### Admin Dashboard & Moderation
 * Develop a secure Admin Panel
@@ -106,6 +108,12 @@
 ### Security & Account Management
 * Implement the time-limited email verification and secure password reset workflows
 * Complete account deletion and data anonymization processes to ensure map integrity and privacy compliance
+
+### Accessibility, Localization & Theming
+* Implement dynamic language selection (English, Turkish, Arabic) with full Right-to-Left (RTL) layout rendering support for Arabic without requiring an application restart
+* Implement toggle controls for visual themes: "Light Mode", "Dark Mode", and "System Default"
+* Implement a standalone "High Contrast" visual mode designed specifically for users with visual impairments
+* Develop a "Voice Command" accessibility mode enabling hands-free search, navigation, and reporting via system-supported voice recognition with audible feedback
 
 ### Offline Capabilities & Resilience
 * Implement offline map caching for up to a 5 km radius and store the currently active route locally
