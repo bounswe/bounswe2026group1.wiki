@@ -103,7 +103,7 @@ Before opening a PR, ensure you have done the following:
 Our Pull Request titles must follow a specific format indicating the platform/domain and a Title Case description.
 
 * **Format:** `[TASK TYPE] Title With First Letters Capitalized`
-* **Allowed Task Types:** `BACKEND`, `FRONTEND`, `MOBILE`, `TASK`
+* **Allowed Task Types:** `Backend`, `Frontend`, `Mobile`, `Task`
 
 * **Good Examples:**
   * `[Frontend] Implement Drag And Drop Functionality`
