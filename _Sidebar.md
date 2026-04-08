@@ -27,13 +27,7 @@
 * [Lab 4 Report (05/03/2026)](https://github.com/bounswe/bounswe2026group1/wiki/Lab-4-Report)
 * [Lab 5 Report (12/03/2026)](https://github.com/bounswe/bounswe2026group1/wiki/Lab-5-Report)
 * [Lab 6 Report (26/03/2026)](https://github.com/bounswe/bounswe2026group1/wiki/Lab-6-Report)
-* [Lab 7 Report (02/04/2026)](https://github.com/bounswe/bounswe2026group1/wiki/Lab-7-Report)
-
-# Deliverables
-* [D1 - Software Requirements Specification](wiki/Requirements)
-* [D2 - Software Design UML Diagrams](wiki/Requirements)  
-* [D3 - Scenarios and Mockups](wiki/Scenarios-and-Mockups)  
-* [D4 - Project Plan (not Done), Communication Plan, Responsibility Assignment Matrix](wiki/Project-Plan,-Communication-Plan-and-RAM)  
+* [Lab 7 Report (02/04/2026)](https://github.com/bounswe/bounswe2026group1/wiki/Lab-7-Report) 
 
 # Communication Plan
 * [Communication Plan](https://github.com/bounswe/bounswe2026group1/wiki/Communication-Plan)  
