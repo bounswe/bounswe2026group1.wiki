@@ -411,13 +411,10 @@ Before transitioning into the coding phases for our milestones, we utilized Use 
      - [#34](https://github.com/bounswe/bounswe2026group1/issues/34): Created a sequence diagram visualizing the Delete/Modify Report scenario flow to document frontend-backend-database interactions.
 
 4. **Pull Requests:**
-- [#115](https://github.com/bounswe/bounswe2026group1/pull/115): [Backend] Add Route Entity And Data Layer — Added Route entity with travelMode enum and RouteRepository to establish the foundational data layer for map routing. Includes a database table creation SQL script and a DataJpaTest to verify correct persistence.
-
-    - RouteRepositoryTest — Verifies correct persistence of Route entities via Spring Data JPA. ([Test file](https://github.com/bounswe/bounswe2026group1/pull/115/files))
-
-- [#139](https://github.com/bounswe/bounswe2026group1/pull/139): [Backend] Integrate OpenRouteService & Multimodal Accessibility Routing — Backend calls ORS for route geometry, turn-by-turn steps, and wheelchair options. Returns multiple route options: normal walking, wheelchair (crowd-aware avoid polygons), and wheelchair with optional community waypoints when positive reports exist along the corridor. Conflict resolution: resolved merge conflicts in SecurityConfig (CORS/Swagger vs. local routing changes), removed redundant JWT ignore paths, and added GlobalExceptionHandler for RoutingException returning clean 400/503 error responses.
-
-    - AccessibilityFilterServiceTest — Unit tests verifying accessibility scoring logic against mocked report data. ([Test file](https://github.com/bounswe/bounswe2026group1/pull/139/files))
+   - [#115](https://github.com/bounswe/bounswe2026group1/pull/115): **[Backend] Add Route Entity And Data Layer** — Added `Route` entity with `travelMode` enum and `RouteRepository` to establish the foundational data layer for map routing. Includes a database table creation SQL script and a `DataJpaTest` to verify correct persistence.
+     - `RouteRepositoryTest` — Verifies correct persistence of `Route` entities via Spring Data JPA. ([Test file](https://github.com/bounswe/bounswe2026group1/pull/115/files))
+   - [#139](https://github.com/bounswe/bounswe2026group1/pull/139): **[Backend] Integrate OpenRouteService & Multimodal Accessibility Routing** — Backend calls ORS for route geometry, turn-by-turn steps, and wheelchair options. Returns multiple route options: normal walking, wheelchair (crowd-aware avoid polygons), and wheelchair with optional community waypoints when positive reports exist along the corridor. Conflict resolution: resolved merge conflicts in `SecurityConfig` (CORS/Swagger vs. local routing changes), removed redundant JWT ignore paths, and added `GlobalExceptionHandler` for `RoutingException` returning clean 400/503 error responses.
+     - `AccessibilityFilterServiceTest` — Unit tests verifying accessibility scoring logic against mocked report data. ([Test file](https://github.com/bounswe/bounswe2026group1/pull/139/files))
 
 5. **Additional Information**
    - Authored the mapping API comparative research that directly informed the team's decision to adopt OpenRouteService, enabling accessible wheelchair routing with avoid-polygon support — a critical architectural choice for the MVP demo.
