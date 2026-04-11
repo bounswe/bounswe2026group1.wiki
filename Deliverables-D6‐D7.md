@@ -133,8 +133,6 @@ Mapcess follows a multi-layered testing strategy covering all three application 
 
 **Test execution:** `flutter test --reporter=json` produces JUnit XML and the HTML report at `mobile/test-results/report.html`.
 
----
-
 
 ### D6.4.2 Test Execution Reports
 
@@ -147,6 +145,27 @@ Mapcess follows a multi-layered testing strategy covering all three application 
 ### D6.4.3 Impact Analysis
 
 - **Coverage:**
+**Backend API**
+
+The test suite covers all active API controllers and all major service classes. The four test packages and their pass rates are:
+
+- `controller` — 14/14 (100%)
+- `service` — 42/43 (97.7%; 1 skipped due to missing `ORS_API_KEY` in CI)
+- `repository` — 1/1 (100%)
+- root (context load) — 1/1 (100%)
+
+The skipped test (`RouteServiceLiveOrsIntegrationTest`) is an optional live integration test that verifies ramp-assisted routing against the real OpenRouteService API. It is intentionally disabled in environments without the API key and does not represent a gap in functional coverage.
+
+**Web App**
+
+92 unit and component tests pass across all 9 active test files. The 4 `system-err` entries are test framework setup artefacts (typically jsdom environment warnings) and do not represent test logic failures. The `SocialAuthButtons` test file is temporarily commented out pending OAuth provider integration.
+
+**Mobile App**
+
+All 16 tests pass. Coverage spans the SSE event parsing model and the core authentication UI widgets (login, register).
+
+---
+
 - **Bug Detection:**
   1.
   2.
