@@ -547,3 +547,61 @@ Developed the mobile application from scratch based on custom Figma designs, ens
 
 ### 5. Additional Information
 Implemented Flutter widget tests to validate UI components and interactions. Performed extensive manual integration testing for mobile-backend communication. Improved team efficiency by actively identifying missing requirements and refining API contracts. Contributed to system stability and demo readiness through proactive debugging and cross-team communication.
+
+--- 
+### Yeldos (Frontend & DevOps)
+
+**Responsibilities:**
+
+- Web frontend development (React/Vite): authentication, map integration, real-time updates, report interactions
+- DevOps & CI: GitHub Actions pipelines for Web and Mobile, deployment infrastructure, dependency security
+- Issue planning: authoring and triaging issues for current and upcoming milestones (accessibility, i18n, user profiles, search, gamification)
+
+**Main Contributions:**
+
+- Bootstrapped the entire React + Vite frontend project from scratch, including routing, API service layer, and folder structure.
+- Built the full authentication system (Login/Signup UI, AuthContext, authService, backend API integration, and unit tests).
+- Integrated OpenStreetMap via Leaflet with a custom Navbar for the interactive map page.
+- Implemented SSE-based real-time updates using a native EventSource wrapper with exponential backoff, TanStack Query cache sync, and a connection status indicator — enabling live report vote counts and state changes without page refresh.
+- Set up GitHub Actions CI for both the Web (React/Vitest) and Mobile (Flutter) sub-projects.
+- Responded to an active axios supply chain attack by pinning all npm dependency versions and setting min-release-age=7 in .npmrc.
+- Fixed datasource initialization order bug causing relation "registered_users" does not exist on backend startup.
+- Authored 38 issues covering upcoming feature milestones (accessibility, dark/light mode, language support, user profiles, search, gamification).
+
+**Significant Issues (Top 3 per category):**
+
+*Code-Related:*
+
+- [#252 — \[Web\] Add SSE listener and TanStack Query cache sync for live updates](https://github.com/bounswe/bounswe2026group1/issues/252): Tracked the real-time update feature — implemented SSE client with reconnection logic, shared SSE context, TanStack Query hooks with polling fallback, and surgical cache sync for all 5 event types.
+- [#88 — \[Web\] Login / Signup Page](https://github.com/bounswe/bounswe2026group1/issues/88): Full authentication UI — React + Vite project setup, Signup/Login pages, shared components (AuthFooter, AuthLeftPanel), unit tests with Vitest and Testing Library.
+- [#97 — \[DevOps\] Set Up CI Workflow for Pull Requests](https://github.com/bounswe/bounswe2026group1/issues/97): Established GitHub Actions CI for Web (React build + test) and Mobile (Flutter build + test), giving the team automated quality gates on every PR.
+
+*Non-Code-Related:*
+
+- [#64 — Define Project Test Plan](https://github.com/bounswe/bounswe2026group1/issues/64): Authored the project-wide test plan document covering testing strategy, coverage targets, and tooling choices for frontend, mobile, and backend.
+- [#41 — Establish Git Workflow and Conventions](https://github.com/bounswe/bounswe2026group1/issues/41): Defined the team's branching model, commit message conventions, PR review process, and merge policy — foundations the whole team built on.
+- [#43 — Select Team Organizational Structure](https://github.com/bounswe/bounswe2026group1/issues/43): Drove the decision between Specialized Sub-Teams vs. Full-Stack structure; led to the sub-team model (Frontend, Backend, DevOps) that shaped all subsequent task assignments.
+
+**Pull Requests:**
+
+- [PR #99 — \[Frontend\] Implement Authentication Screens With Login, Signup And Tests](https://github.com/bounswe/bounswe2026group1/pull/99): Bootstrapped the React/Vite project and implemented full auth UI with form validation and shared components.
+  - Unit tests for Login, Signup, and SocialAuthButtons using Vitest + Testing Library — [frontend/src/pages/Login.test.jsx, Signup.test.jsx, components/SocialAuthButtons.test.jsx]
+- [PR #117 — \[Web\] Connect login and signup pages to backend API](https://github.com/bounswe/bounswe2026group1/pull/117): Wired auth forms to the backend API via authService, added AuthContext with JWT storage, protected route guards, and API error display.
+  - Updated integration tests for Login/Signup with mocked API responses — [frontend/src/pages/Login.test.jsx, Signup.test.jsx]
+- [PR #131 — \[DevOps\] Add Web CI Workflow for Pull Requests](https://github.com/bounswe/bounswe2026group1/pull/131): GitHub Actions pipeline running npm ci, npm run build, and npm test on every PR targeting main.
+  - No test file; the workflow itself runs the full test suite as its verification.
+- [PR #132 — \[DevOps\] Add Mobile CI Workflow for Pull Requests](https://github.com/bounswe/bounswe2026group1/pull/132): GitHub Actions pipeline running flutter pub get, flutter analyze, and flutter test + APK build for every PR.
+  - No test file; the workflow invokes flutter test as its verification step.
+- [PR #138 — \[DevOps\] Implement Proactive npm Dependency Protection Strategy](https://github.com/bounswe/bounswe2026group1/pull/138): Pinned all npm package versions (removed ^) and added min-release-age=7 to .npmrc in response to the active axios v1.14.1 supply chain attack.
+  - No dedicated test; verified by confirming the project builds successfully with pinned versions.
+- [PR #159 — \[Web\] Add Navbar and OpenStreetMap Integration](https://github.com/bounswe/bounswe2026group1/pull/159): Integrated Leaflet map with custom report markers and built the responsive top Navbar component.
+  - Snapshot/render tests for Navbar — [frontend/src/components/Navbar.test.jsx]
+- [PR #275 — \[Web\] Add SSE listener and TanStack Query cache sync for live updates](https://github.com/bounswe/bounswe2026group1/pull/275): Full real-time update system — SSE client with exponential backoff, SSE context, TanStack Query hooks with polling fallback, and cache sync hook mounted at app root.
+  - [frontend/src/services/sseClient.test.js] — 145 lines covering EventSource lifecycle, reconnect timing, jitter, and all 5 event types
+  - [frontend/src/hooks/useSseSync.test.js] — 80 lines covering cache invalidation logic for each event type
+- [PR #340 — \[Web\] Fix disagree button and standardize Community Consensus component](https://github.com/bounswe/bounswe2026group1/pull/340): Fixed vote button out-of-sync state by lifting vote state to the parent Home component and standardized the CommunityConsensus UI across all report types.
+  - Updated ReportPanel.test.jsx to cover fixed disagree button interaction.
+
+**Additional Information:**
+
+- On demo day, I took the notes of our customer's feedback and observations, documenting crucial points.
