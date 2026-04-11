@@ -249,6 +249,8 @@ Our team organized the project by dividing into functional sub-teams (Frontend, 
 
 Workload distribution was managed using a Work Breakdown Structure (WBS), where major deliverables (like the Map Routing System or the Report feed) were broken down into smaller, manageable tasks and mapped directly to GitHub Issues. We held regular online meetings to review progress, finalize technical strategies, and generate clear Action Items with assigned owners and due dates. Core logic, such as the report validation system, was discussed during these meetings to ensure better performance and catch logical leakages early.
 
+Before transitioning into the coding phases for our milestones, we utilized Use Case, Sequence, and Class diagrams to visualize our system architecture. This design phase was crucial for aligning the Frontend and Backend teams on data structures and API interactions before implementation began. Also, we created extra scenarios for possible interactions and this ensures better planning in the early phase of the project. 
+
 **2. Evaluation of Processes**
 
 * **2.1 Team Meetings:** We held weekly online meetings to synchronize our progress across the sub-teams. During these meetings, we discussed architectural roadblocks (e.g., opting to use our own user reports for obstacle avoidance rather than self-hosting a 100GB+ OSM graph dataset) and distributed unassigned tasks. Every meeting was documented with formal meeting notes and a tabular "Action Items" list with explicit owners and deadlines.
@@ -263,6 +265,8 @@ Workload distribution was managed using a Work Breakdown Structure (WBS), where 
 * **Docker & Spring Boot Integrations:** Utilizing Docker to run PostgreSQL locally was a major success. To ensure all developers were testing against the same data states, we utilized Spring Boot's schema generation alongside a `data.sql` seed script. This eliminated "it works on my machine" discrepancies.
 * **Postman & Swagger:** Postman was initially utilized to bridge the gap between the Backend and Frontend/Mobile teams. By maintaining and sharing a common Postman Collection, frontend developers could test and integrate endpoints without needing to manually inspect backend Java code. Postman was used successfully until we transitioned to using Swagger for live, automated API documentation.
 * **WhatsApp:** WhatsApp was used for instant communication and urgent matters. For example, we used it to inform members in case they missed a meeting or might not have seen an urgent issue on GitHub. Additionally, we used it to coordinate task hand-offs, checking in with teammates on completion times when tasks were blocking other assignments.
+
+* **Lucidchart and Plant UML (UML Diagramming)**: We utilized Lucidchart and Plant UML to collaboratively design and iterate on our UML diagrams. Having a shared, visual representation of our Sequence and Class diagrams allowed us to resolve architectural ambiguities early. It served as a vital reference point when structuring our database models and planning the complex routing logic between the user interface and the backend.
 
 **4. Links and Documentation**
 
