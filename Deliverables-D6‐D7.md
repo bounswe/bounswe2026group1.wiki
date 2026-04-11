@@ -1,14 +1,54 @@
-# D6. Milestone Review
+# D6. MVP Milestone Review
 
-## D6.1 Project Status
+### D6.1 Project Status
 
-[Summary and decisions]
+#### Summary and decisions
+For the MVP milestone of the Mapcess project, our primary objective was to deliver a fully functional core platform that allows users to view the interactive accessibility map, register for accounts, and contribute accessibility data (e.g., wheelchair ramps, elevators, or physical obstacles). We have successfully implemented the core frontend interfaces for both Web and Mobile, and stabilized the underlying backend API.
 
-[Summary of feedback and reflections]
+During this milestone phase, the team made several key strategic decisions:
+
+* **Map and Routing Engine Selection:** We opted to use Open Route Service (ORS) because it is free, highly reliable, and performs exceptionally well for our core mapping and routing needs.
+* **Positive Reporting System:** Since ORS lacks certain detailed accessibility data (such as specific ramps or accessible paths), we introduced "positive reports." Users can report these accessibility-enabling features, and our routing algorithm actively takes these positive reports into consideration to calculate genuinely accessible routes.
+* **Scope Adjustment:** We decided to postpone active turn-by-turn navigation to future iterations. This allowed us to focus strictly on perfecting the core routing logic, crowdsourced data collection, and map visualization for the MVP.
+* **Authentication:** To reduce friction for new users wanting to contribute to the map quickly, we opted for a streamlined registration process that does not require email verification at this stage.
+* **Infrastructure and Cloud Services:** We chose Digital Ocean Droplets for server hosting and AWS S3 for scalable data storage. These services were selected to balance high performance and reliability with cost-effectiveness, specifically leveraging student benefits to maintain a sustainable development environment.
+* **Inclusivity and Global Scope:** Our target audience is not limited strictly to individuals with disabilities; we designed Mapcess for everyone and the entire world. By not restricting the application to specific regions or user types, we have enabled global routing and reporting support, ensuring that any user, anywhere, can contribute to and benefit from the map.
+* **Routing Mode Prioritization:** To ensure the highest quality in core logic, we focused exclusively on pedestrian mode for the MVP. Routing for cars or public transportation was intentionally excluded from this stage to perfect the walking-based accessibility algorithms.
+
+#### Summary of feedback and reflections
+The overall reception of our MVP application and the demo presentation was highly positive. As a team, we are proud of the progress we have made so far and are highly motivated to build upon this foundation using the valuable feedback we received.
+
+**Key Strengths Highlighted During the Demo:**
+* **Performance and Real-time Synchronization:** One of the most praised features was the speed of our routing calculations and the real-time visibility of newly added reports. Stakeholders appreciated the efficient frontend-backend communication, which allows all active users to instantly see new data on the map without delays.
+* **Positive Reporting Mechanism:** The innovative approach of allowing "positive reports" was recognized as a major strength. Stakeholders commended this feature for effectively filling the gaps in existing map databases and significantly enhancing the real-world reliability of our accessible routing.
+
+**Constructive Feedback and Future Action Items:**
+* **Personalized Routing & Diverse Reports:** Stakeholders suggested expanding the variety of report types available. Additionally, there is a strong demand for personalized routing, where calculations are dynamically adjusted based on specific accessibility filters chosen by the user.
+* **User Education and Accessibility Standards (Tutorials):** To ensure high-quality and accurate data crowdsourcing, feedback indicated the need for an in-app tutorial. This feature will educate users on official accessibility standards (e.g., explaining the maximum acceptable incline angle for a functional wheelchair ramp), guiding them on exactly what scientifically and practically qualifies as "accessible" or "inaccessible."
+* **Gamification:** To incentivize continuous user engagement and active reporting, gamification is necessary. This strongly aligns with our existing roadmap, which already includes plans to implement leaderboards, a point system, badges, and community events.
+* **Report Resolution Mechanism:** Currently, there is no workflow to mark a negative report as "fixed" (e.g., if a municipality repairs a broken sidewalk). We recognize this gap and have already opened the necessary issues in our backlog to implement a resolution feature.
+* **Dedicated Report Feed:** A centralized feed page where users and authorities (like municipalities) can view, filter, and analyze reports in specific locations was highly recommended to facilitate real-world action. The implementation of this dashboard was already part of our future planning.
+* **Notification System:** Users need to be informed about the status of their reports (e.g., when a report gets verified) and any interactions, such as comments. Developing a robust notification system is currently in our pipeline and will be implemented in the upcoming phases.
 
 ## D6.2 Deliverables
 
-[List and status of deliverables]
+| Deliverable                          | Status | Link                                                                                                                                                                                     |
+|--------------------------------------|---|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Deployed backend API on DigitalOcean | ✅ | [api.mapcess.live](https://api.mapcess.live)                                                                                                                                             |
+| Deployed web application             | ✅ | [www.mapcess.live](https://www.mapcess.live)                                                                                                                                             |
+| MVP Release                          | ✅ | The first integrated [release](https://github.com/bounswe/bounswe2026group1/releases/tag/mvp-milestone) of the Mapcess platform, encompassing core features for early users and testing. |
+| Test Plan                            | ✅ | [Test Plan wiki](https://github.com/bounswe/bounswe2026group1/wiki/Test-Plan)                                                                                                            |
+| Communication Plan                   | ✅ | [Communication Plan wiki](https://github.com/bounswe/bounswe2026group1/wiki/Communication-Plan)                                                                                          |
+| Requirements document                | ✅ | [Requirements wiki](https://github.com/bounswe/bounswe2026group1/wiki/Requirements)                                                                                                      |
+| Scenarios                            | ✅ | All five [scenarios](https://github.com/bounswe/bounswe2026group1/wiki/Verifier) pass end-to-end on web and mobile.                                                                      |
+| Projet Plan                          | ✅ | [Project Plan](https://github.com/bounswe/bounswe2026group1/wiki/Project-Plan)                                                                                                           |
+| Responsibility Assignment Matrix     | ✅ | [RAM](https://github.com/bounswe/bounswe2026group1/wiki/RAM)                                                                                                                             |
+| Use Case Diagram                     | ✅ | [Use Case Diagram](https://github.com/bounswe/bounswe2026group1/wiki/Use-Case-Diagram-(Final))                                                                                           |
+| Class Diagram                        | ✅ | [Class Diagram](https://github.com/bounswe/bounswe2026group1/wiki/Class-Diagram-(Final))                                                                                                                                                                        |
+| Sequence Diagram                     | ✅ | [Sequence Diagram](https://github.com/bounswe/bounswe2026group1/wiki/Sequence-Diagram-(Final))                                                                                                                                                                       |
+| Git & Workflow Conventions           | ✅ | [Git & Workflow Conventions](https://github.com/bounswe/bounswe2026group1/wiki/Git-&-Workflow-Conventions)                                                                                                                                                                        |
+| Milestone Review                  | ✅ | Milestone review report was written                                                                                                                                                      |
+| Individual Contribution Reports   | ✅ | One per team member, contribution reports were written                                                                                                                                   |
 
 [Reflection]
 
