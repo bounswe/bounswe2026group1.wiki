@@ -59,9 +59,41 @@ The overall reception of our MVP application and the demo presentation was highl
 ## D6.4 Testing
 
 ### D6.4.1 Test Plan & Strategy
-### Overview
+#### Overview
 
 Mapcess follows a multi-layered testing strategy covering all three application components — **Backend API** (Spring Boot/Java), **Web App** (React/Vite), and **Mobile App** (Flutter/Dart). Each layer applies test techniques appropriate to its technology stack, with an emphasis on unit and integration testing of business-critical paths.
+
+---
+
+### Backend API (Spring Boot)
+
+**Framework:** JUnit 5 + Mockito + Spring MockMvc (`maven-surefire-plugin`)
+
+**Test layers:**
+
+| Layer | Annotation / Technique | Purpose |
+|---|---|---|
+| Controller | `@WebMvcTest` + `MockMvc` | Validates HTTP request routing, status codes, and response bodies without starting a full server |
+| Service | `@ExtendWith(MockitoExtension.class)` | Pure unit tests with mocked dependencies; covers business logic in isolation |
+| Repository | `@DataJpaTest` | Validates JPA queries against an in-memory database |
+| Integration | `RouteServiceLiveOrsIntegrationTest` | Live ORS API smoke test; skipped in CI unless `ORS_API_KEY` env var is set |
+
+**Scope of coverage:**
+
+- `AuthController` — registration (success, validation failure, duplicate email, weak password), login (success, validation failure, bad credentials)
+- `MediaController` — file upload (valid JPEG, correct URL, links to report, unsupported type, empty file, report not found, S3 failure)
+- `ReportService` — report CRUD, voting, flagging, ramp-assisted routing logic (17 cases)
+- `RegisteredUserService` — user registration and login flows (6 cases)
+- `S3MediaService` — S3 upload, presigned URL generation, error propagation (9 cases)
+- `OrsRoutingClient` — routing request construction and response parsing (7 cases)
+- `PublicSseService` — SSE subscription limits and rate-limiting (3 cases)
+- `RouteRepository` — route persistence query (1 case)
+
+**Test execution:** `mvn test` generates a Surefire HTML report at `backend/target/reports/surefire.html`.
+
+---
+
+
 
 ### D6.4.2 Test Execution Reports
 
