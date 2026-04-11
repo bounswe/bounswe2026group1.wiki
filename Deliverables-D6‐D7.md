@@ -318,3 +318,68 @@ Mapcess follows a multi-layered testing strategy covering all three application 
    - I proposed the idea of performing a live report verification as a team during our presentation. Executing this collaboratively was a strategic decision to showcase the system's real-time capabilities and the immediate synchronization between the mobile app and the web dashboard, which significantly enhanced the credibility and impact of our demo.
    - I attended all the other teams' demos and took comprehensive notes, which I subsequently shared with my team. This observation process allowed us to refine our own demo by learning from best practices, avoid common pitfalls, and benchmark our project's progress and features against other teams in the cohort.
    - I have been taking an active role in facilitating internal team communication and managing the distribution of tasks. By ensuring a clear workflow and maintaining alignment between different sub-teams (Backend, Web, and Mobile), I helped the team stay focused and meet all milestone objectives efficiently.
+
+
+## Mustafa Aytekin (Frontend & Backend)
+
+1. **Responsibilities:**
+- Designing and implementing web frontend components for ReportPanel, CreateReportPanel, and Navbar
+- Connecting the frontend to the backend REST API
+- Reviewing and merging pull requests from teammates
+- Opening and tracking issues for bugs and missing features discovered through local testing
+- Taking notes during the MVP demo presentation
+
+2. **Main Contributions:**
+- Built the `ReportPanel` component from scratch including report details, voting, comments section, delete own comments, and follow updates toggle
+- Connected `ReportPanel` and `Home` to the backend API (`GET /api/reports`, `POST /api/reports/{id}/verify`, `POST /api/reports/{id}/unverify`)
+- Implemented the comments section with real API integration (`GET /api/comments/report/{id}`, `POST /api/comments`, `DELETE /api/comments/{id}`)
+- Added success toast notification after report submission using a reusable `Toast` component
+- Added real-time character count indicator (`x/1000`) to the report description field with 1000 character cap
+- Implemented dark/light mode using Tailwind CSS v4 CSS variable overrides, `ThemeContext`, localStorage persistence, and system preference detection on first load
+- Updated `Navbar` to display authenticated user's name and initials after login (Req 1.1.4.3)
+- Fixed `apiFetch` Content-Type header override bug that caused all POST requests to send `text/plain` instead of `application/json`
+- Fixed zoom controls overlapping the Community Pulse card on the map
+- Fixed Leaflet CSS not being imported, causing broken map tile rendering
+- Implemented mobile bottom sheet UX for both ReportPanel and CreateReportPanel
+- Fixed `ReportPanel.test.jsx` by adding `getCommentsByReport` mock to `beforeEach` to prevent test failures after comments integration
+- Contributed to the project wiki by adding alternative flows and postconditions to the Web Reporting (Scenario 4) and Guest User (Scenario 5) scenarios
+- Reviewed 8+ pull requests from teammates throughout the milestone, providing actionable feedback
+
+3. **Significant Issues (Top 3 per category):**
+
+- **Code-Related:**
+
+- **#241 (apiFetch Content-Type bug)**: `apiFetch` was spreading `...options` after the headers object, causing the default `Content-Type: application/json` to be overridden on all POST requests. Fixed by destructuring headers out of options and spreading `...rest` first.
+- **#203 (Comments section)**: Comments section was entirely missing from ReportPanel. Implemented full comments fetch, post, and delete functionality connected to the live backend API.
+- **#231 (Delete own comments)**: Added delete button visible only on comments authored by the logged-in user, using loose equality for userId matching to handle type mismatches between JWT payload and API response.
+
+- **Non-Code-Related:**
+
+- **#235**: Identified and reported `TransientPropertyValueException` on `POST /api/comments` — backend was not fetching the Report entity before saving. Documented the exact fix for the backend team.
+- **#164**: Identified and reported map dragging stopping after clicking a report pin with clear reproduction steps.
+- **#195**: Reported missing `ORS_API_KEY` in `backend/.env.example` causing silent 403 errors locally with no guidance for new developers setting up the project.
+
+4. **Pull Requests:**
+
+| PR | Status | Description |
+|----|--------|-------------|
+| **#160** | Merged | `[Web] Connect ReportPanel to backend API` — Wired ReportPanel and Home to live backend, created reportService.js with getReports, agreeReport, disagreeReport, mapReport. |
+| **#163** | Merged | `[Web] Fix Map Not Rendering Due To Missing Leaflet CSS Import` — Added missing `import 'leaflet/dist/leaflet.css'` to main.jsx. |
+| **#199** | Merged | `[Web] Fix Zoom Controls Overlapping Community Pulse Card` — Moved zoom controls from top-1/2 to top-1/3. |
+| **#230** | Merged | `[Web] Add Comments Section to ReportPanel` — Full comments fetch, post, delete. Fixed duplicate useEffect, resolved merge conflicts, fixed false login redirect caused by auth:expired firing on 403 responses. |
+| **#241** | Merged | `[Web] Fix apiFetch Overriding Content-Type Header on POST Requests` — Fixed header spread order. Updated /agree//disagree to /verify//unverify endpoints per backend convention. |
+| **#297** | Merged | `[Web] Show Success Toast After Report Submission` — Reusable Toast component with success/error variants and fade-out animation, wired into Home.jsx onCreated callback. |
+| **#304** | Merged | `[Web] Add Character Count Indicator To Report Description Field` — Real-time counter, turns red at 900+, input capped at 1000 characters (Req 1.2.2.8). |
+| **#308** | Merged | `[Web] Wire Follow Updates Button With Toggle State in ReportPanel` — Toggle between followed/unfollowed state with visual update, guest users redirected to login. |
+| **#285** | Open | `[Web] Implement Dark/Light Mode With Theme Toggle` — ThemeContext with localStorage persistence and system preference detection, CSS variable overrides in index.css, Navbar update, Home.jsx token-based class fixes. |
+| **#348** | Open | `[Web] Optimize Logo and Optical Alignment` — Visual polish and alignment improvements. |
+| **#356** | Open | `[Web] Fix Zoom Controls Overlapping Community Pulse Card Regression` — Regression fix after main branch updates. |
+| **#359** | Open | `[Web] Implement Mobile Bottom Sheet for Report Creation Panel` — Responsive bottom sheet UX for mobile users creating reports. |
+| **#361** | Open | `[Web] Implement Mobile Bottom Sheet for Viewing Report Panel` — Responsive bottom sheet UX for mobile users viewing report details. |
+
+
+5. **Additional Information:**
+Served as the designated notetaker during the MVP demo presentation, documenting feedback and observations from stakeholders.
+
+Actively reviewed 8+ PRs from teammates throughout the milestone including auth integration (#117), OAuth test cleanup (#134), npm security strategy (#138), Leaflet map integration (#159), GPS centering (#169), API key embed (#183), and routing PRs (#171, #197). All bugs reported were discovered through hands-on local testing by running the full stack and testing real user flows end to end rather than code review alone , identifying issues such as the Content-Type override, Leaflet CSS missing, zoom overlap, and the false logout on comment failure.
+
