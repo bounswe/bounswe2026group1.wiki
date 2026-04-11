@@ -222,11 +222,68 @@ Mapcess follows a multi-layered testing strategy covering all three application 
 
 ## D6.5 Planning and Team Process
 
-[Description]
+- **Backend API:** [index.html](https://github.com/user-attachments/files/26646017/index.html) | [junit.xml](https://github.com/user-attachments/files/26646019/junit.xml)
+   - Clean HTML Format: [index.html](https://github.com/user-attachments/files/26646227/index.html)
 
-[Evaluation]
+- **Web App:** [index.html](https://github.com/user-attachments/files/26645981/index.html) | [junit.xml](https://github.com/user-attachments/files/26645985/junit.xml)
+- **Mobile App:** [index.html](https://github.com/user-attachments/files/26646015/index.html) | [junit.xml](https://github.com/user-attachments/files/26646016/junit.xml)
 
-[Links to screenshots, documents]
+### D6.4.3 Impact Analysis
+
+- **Coverage:** The backend test suite covers all active controllers and major service classes across four packages: `controller` 14/14 (100%), `service` 42/43 (97.7%), `repository` 1/1 (100%), and root context load 1/1 (100%). The one skipped service test (`RouteServiceLiveOrsIntegrationTest`) is an optional live integration test that requires a real ORS API key and does not represent a gap in functional coverage. On the web, 92 unit and component tests pass across all 9 active test files; the 4 `system-err` entries are jsdom environment artefacts and do not represent test logic failures. All 16 mobile tests pass, covering the SSE event parsing model and core authentication UI widgets.
+
+- **Bug Detection:**
+  1. **[#157](https://github.com/bounswe/bounswe2026group1/issues/157)** (`BackendApplicationTests`) — CI test context failed because `application-test.properties` lacked stub AWS property values. Fixed by adding dummy values.
+  2. **[#133](https://github.com/bounswe/bounswe2026group1/issues/133)** (`SocialAuthButtons.test.jsx`, `Login.test.jsx`, `Signup.test.jsx`) — Five tests failed after Google/Apple auth buttons were removed without cleaning up the assertions. Stale tests were commented out.
+  3. **[#244](https://github.com/bounswe/bounswe2026group1/issues/244)** (`OrsRoutingClientTest`) — ORS routing client hard-coded `encodedpolyline` format but ORS returns GeoJSON by default. Seven tests were added covering both geometry response shapes.
+  4. **[#352](https://github.com/bounswe/bounswe2026group1/issues/352)** (`CreateReportPanel.test.jsx`, `ReportServiceTest`) — Ramp reports posted to the wrong endpoint, making them invisible to the routing system. Tests updated to assert new error messaging and the 400 response path.
+  5. **[#338](https://github.com/bounswe/bounswe2026group1/issues/338)** (`ReportPanel.test.jsx`) — Agree/disagree vote state not syncing across report cards. `onVoteChange` tests updated alongside the fix to assert correct state transitions.
+
+- **Readiness:** All three components build and their test suites pass in CI with no open failures blocking the current release candidate. The one skipped test (`RouteServiceLiveOrsIntegrationTest`) requires a live ORS API key and is tracked for manual verification before final deployment; `SocialAuthButtons` component tests are deferred until OAuth endpoints are provisioned.
+
+
+## D6.5 Planning and Team Process
+
+**1. Description of Team Organization and Management**
+Our team organized the project by dividing into functional sub-teams (Frontend, Backend, Mobile, and DevOps), with members taking on both primary and secondary roles to balance the workload and prevent bottlenecks. We managed the project by breaking the overall scope into distinct phases: Milestone 0 (Pre-Release), MVP Milestone, Milestone 2, and the Final Milestone. 
+
+Workload distribution was managed using a Work Breakdown Structure (WBS), where major deliverables (like the Map Routing System or the Report feed) were broken down into smaller, manageable tasks and mapped directly to GitHub Issues. We held regular online meetings to review progress, finalize technical strategies, and generate clear Action Items with assigned owners and due dates. Core logic, such as the report validation system, was discussed during these meetings to ensure better performance and catch logical leakages early.
+
+**2. Evaluation of Processes**
+
+* **2.1 Team Meetings:** We held weekly online meetings to synchronize our progress across the sub-teams. During these meetings, we discussed architectural roadblocks (e.g., opting to use our own user reports for obstacle avoidance rather than self-hosting a 100GB+ OSM graph dataset) and distributed unassigned tasks. Every meeting was documented with formal meeting notes and a tabular "Action Items" list with explicit owners and deadlines.
+* **2.2 Issue Creation and Pull Requests:** We managed our workload using GitHub Issues. Each issue was tagged with specific labels (backend, frontend, bug, enhancement) and tied directly to a milestone.
+  * *Process Change:* Early in the project, review requests were sometimes delayed, or PRs were merged with performance flaws. We implemented a strict PR review policy. This proved highly effective when peer reviews successfully caught and patched critical performance-related issues before they were merged into the main branch.
+* **2.3 Environment and DevOps Standardization:**
+  * *Process Change:* Mid-sprint, local development environments broke for several team members due to missing API keys. We recognized a flaw in our DevOps process and established a strict policy requiring the `.env.example` file to be updated and synchronized whenever a new environment variable was introduced.
+
+**3. Evaluation of Tools**
+
+* **GitHub (Issues, Projects, and PRs):** GitHub served as our central source of truth. We utilized Project Boards to track the flow of tasks from "Backlog" to "Done." By strictly tagging issues and tying every Pull Request to a specific Milestone, we maintained high traceability. Each PR being tied to an issue prevented feature creep and kept the team focused on core acceptance criteria.
+* **Docker & Spring Boot Integrations:** Utilizing Docker to run PostgreSQL locally was a major success. To ensure all developers were testing against the same data states, we utilized Spring Boot's schema generation alongside a `data.sql` seed script. This eliminated "it works on my machine" discrepancies.
+* **Postman & Swagger:** Postman was initially utilized to bridge the gap between the Backend and Frontend/Mobile teams. By maintaining and sharing a common Postman Collection, frontend developers could test and integrate endpoints without needing to manually inspect backend Java code. Postman was used successfully until we transitioned to using Swagger for live, automated API documentation.
+* **WhatsApp:** WhatsApp was used for instant communication and urgent matters. For example, we used it to inform members in case they missed a meeting or might not have seen an urgent issue on GitHub. Additionally, we used it to coordinate task hand-offs, checking in with teammates on completion times when tasks were blocking other assignments.
+
+**4. Links and Documentation**
+
+* **Detailed Project Plan & GitHub Project Board:** `[https://github.com/orgs/bounswe/projects/144]`
+* **Meeting Reports Archive:** `[https://github.com/bounswe/bounswe2026group1/wiki#-weekly-meetings]`
+
+**Appendix (Screenshots):**
+*<img width="1918" height="814" alt="Ekran görüntüsü 2026-04-11 201324" src="https://github.com/user-attachments/assets/ebbff54a-9a92-4802-b976-8f37228573c6" />
+*<img width="1901" height="745" alt="image" src="https://github.com/user-attachments/assets/02b46fc0-6b21-4f74-aff1-dde6d69cc017" />
+
+*<img width="1904" height="746" alt="image" src="https://github.com/user-attachments/assets/afb135ab-80fb-4846-a58f-e2fc771ec6bb" />
+
+*<img width="1903" height="751" alt="image" src="https://github.com/user-attachments/assets/c205a351-2689-45d6-b5cf-7424b741e1ab" />
+
+*<img width="1899" height="717" alt="image" src="https://github.com/user-attachments/assets/ee3b70ec-51be-4dd1-b910-4de73df5c904" />
+
+*<img width="1905" height="751" alt="image" src="https://github.com/user-attachments/assets/94f4339f-2135-459d-beb9-56b914ddbf09" />
+
+*<img width="1902" height="754" alt="image" src="https://github.com/user-attachments/assets/c742e906-d30e-4b86-8b5c-37fa936b3720" />
+
+*<img width="1903" height="751" alt="image" src="https://github.com/user-attachments/assets/e6f4c8d4-bb75-410d-beb8-01eb5ff6acf6" />
 
 ---
 
