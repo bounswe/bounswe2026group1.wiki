@@ -24,9 +24,9 @@
 
 ### D6.4.2 Test Execution Reports
 
-- **Backend API:** [Link to HTML Report] | [Link to XML]
-- **Web App:** [Link to HTML Report] | [Link to XML]
-- **Mobile App:** [Link to HTML Report] | [Link to XML]
+- **Backend API:** [index.html](https://github.com/user-attachments/files/26646017/index.html) | [junit.xml](https://github.com/user-attachments/files/26646019/junit.xml)
+- **Web App:** [index.html](https://github.com/user-attachments/files/26645981/index.html) | [junit.xml](https://github.com/user-attachments/files/26645985/junit.xml)
+- **Mobile App:** [index.html](https://github.com/user-attachments/files/26646015/index.html) | [junit.xml](https://github.com/user-attachments/files/26646016/junit.xml)
 
 ### D6.4.3 Impact Analysis
 
