@@ -1,6 +1,6 @@
 # D6. MVP Milestone Review
 
-### D6.1 Project Status
+## D6.1 Project Status
 
 #### Summary and decisions
 For the MVP milestone of the Mapcess project, our primary objective was to deliver a fully functional core platform that allows users to view the interactive accessibility map, register for accounts, and contribute accessibility data (e.g., wheelchair ramps, elevators, or physical obstacles). We have successfully implemented the core frontend interfaces for both Web and Mobile, and stabilized the underlying backend API.
