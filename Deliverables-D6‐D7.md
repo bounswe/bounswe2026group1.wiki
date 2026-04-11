@@ -250,19 +250,55 @@ Mapcess follows a multi-layered testing strategy covering all three application 
 
 ---
 
-## [Member2 Name] ([Subgroup B])
+## Alaaddin Eren Namlı (Backend & DevOps)
 
 1. **Responsibilities:**
+    - Implementation of the user registration, authentication and authorization system
+    - Setting up the CI/CD pipelines for both backend and frontend applications
+    - Setting up the release workflow and creating the necessary configurations for it.
+    - Dockerizing the backend application and creating docker-compose configurations for local development.
+    - Communication with frontend, documenting and messaging the changes on the API
+    - Reviewing the PR's and ensuring whole system works by testing manually.
+    - Planing for the final milestone and creating the necessary tasks and timelines.
+    - Reviewing the requirements and project plan and updating it according to the current progress and future plans.
 2. **Main Contributions:**
+    - Implemented the user registration, authentication and authorization system using JWT, ensuring secure access to the API endpoints and user data.
+    - Set Up Continuous Integration and Continuous Deployment (CI/CD) pipelines using GitHub Actions, automating the testing and deployment processes for both backend and frontend applications.
+    - Dockerized the backend application, creating a Dockerfile and configuring the necessary environment for seamless deployment on DigitalOcean.
+    - Created docker-compose configurations to manage multi-container applications, including the backend API, database, and frontend application for local development environment.
+    - Created README documentation for the application, detailing the setup and usage instructions.
+    - Tested the mobile app and frontend thoroughly on every iteration, ensuring it works
+    - Among 123 PR's I authored 9 of them and reviewed 22 of them.
 3. **Significant Issues (Top 3 per category):**
-   - Code-Related:
-     - [Issue #ID]: [Brief explanation]
-     - [Issue #ID]: [Brief explanation]
-   - Non-Code-Related:
-     - [Issue #ID]: [Brief explanation]
-4. **Pull Requests:**
-   - [PR #ID]: [Description] - [Conflict Resolution if applicable]
-     - [Description of test] - [Link to test file]
-5. **Additional Information**
+    - **Code-Related:**
+        - [Issue #58](https://github.com/bounswe/bounswe2026group1/issues/58): Implementing the user registration, authentication and authorization system using JWT, ensuring secure access to the API endpoints and user data. This involved designing the registration and authentication flow, creating the registered user entity, and implementing the logic for token generation and validation.
+        - [Issue #332](https://github.com/bounswe/bounswe2026group1/issues/332): Dockerizing the whole application and setting up the necessary configurations for local development and production deployment. This included creating Dockerfiles, configuring docker-compose for multi-container management, and ensuring that the application runs smoothly in both environments.
+        - [Issue #97](https://github.com/bounswe/bounswe2026group1/issues/97): Setting up CI/CD pipelines using GitHub Actions to automate the testing and deployment processes for both backend and frontend applications. This involved creating workflow files, defining the necessary steps for building, testing, and deploying the applications, and ensuring that the pipelines run successfully on every push to the repository.
+    - **Non-Code-Related:**
+        - [Issue #33](https://github.com/bounswe/bounswe2026group1/issues/33): Created a sequence diagram to illustrate the report creation flow
+        - [Issue #28](https://github.com/bounswe/bounswe2026group1/issues/28): Finalized the use case diagram for the MVP features, ensuring that all user interactions and system functionalities are accurately represented.
+        - [Issue #16](https://github.com/bounswe/bounswe2026group1/issues/16): Created a scenario and a wiki page for the routing feature in mobile app, detailing the user journey from entering a destination to receiving an accessible route, and ensuring that the scenario covers all relevant edge cases and user interactions.
 
-[Listing contributions which may be technical or non-technical that helped your team perform well during the demo could be a good idea]
+4. **Pull Requests:**
+   - [PR #98](https://github.com/bounswe/bounswe2026group1/pull/98): [Backend] Implement Registration and JWT Authentication
+       - Unit tests for the authentication service (registration, login, token validation) - [Test File](https://github.com/bounswe/bounswe2026group1/blob/main/backend/src/test/java/com/bounswe2026group1/backend/controller/AuthControllerTest.java)
+       - Unit tests for the registered user service (user creation, retrieval) - [Test File](https://github.com/bounswe/bounswe2026group1/blob/main/backend/src/test/java/com/bounswe2026group1/backend/service/RegisteredUserServiceTest.java)
+   - [PR #330](https://github.com/bounswe/bounswe2026group1/pull/330): [DevOps] Docker Setup for Local Development
+       - Tested manually
+   - [PR #254](https://github.com/bounswe/bounswe2026group1/pull/254): [DevOps] Add Workflow To Build And Release APK
+       - A test release was deployed prior to the final MVP launch - [Test Release](https://github.com/bounswe/bounswe2026group1/releases/tag/test-milestone)
+   - [PR #331](https://github.com/bounswe/bounswe2026group1/pull/331): [DevOps] Update Workflows For Automated APK Releases
+       - A test release was deployed prior to the final MVP launch - [Test Release](https://github.com/bounswe/bounswe2026group1/releases/tag/test-milestone)
+   - [PR #180](https://github.com/bounswe/bounswe2026group1/pull/180): [Backend] Deployment Setup and API Key Implementation
+       - Updated the unit tests for the authentication service - [Test File](https://github.com/bounswe/bounswe2026group1/blob/main/backend/src/test/java/com/bounswe2026group1/backend/controller/AuthControllerTest.java)
+   - [PR #177](https://github.com/bounswe/bounswe2026group1/pull/177): [Docs] Update .env.example
+       - N/A
+   - [PR #162](https://github.com/bounswe/bounswe2026group1/pull/162): [DevOps] Update Github Actions to Trigger Pushes on Main Branch
+       - Verified that the GitHub Action workflow runs successfully without errors - [A successful run of the workflow](https://github.com/bounswe/bounswe2026group1/actions/runs/24097173509)
+   - [PR #101](https://github.com/bounswe/bounswe2026group1/pull/101): [DevOps] Add Github Action For Pull Requests To Check Backend Build And Tests
+       - Verified that the GitHub Action workflow runs successfully without errors - [A successful run of the workflow](https://github.com/bounswe/bounswe2026group1/actions/runs/24097173509)
+
+5. **Additional Information**
+   - I proposed the idea of performing a live report verification as a team during our presentation. Executing this collaboratively was a strategic decision to showcase the system's real-time capabilities and the immediate synchronization between the mobile app and the web dashboard, which significantly enhanced the credibility and impact of our demo.
+   - I attended all the other teams' demos and took comprehensive notes, which I subsequently shared with my team. This observation process allowed us to refine our own demo by learning from best practices, avoid common pitfalls, and benchmark our project's progress and features against other teams in the cohort.
+   - I have been taking an active role in facilitating internal team communication and managing the distribution of tasks. By ensuring a clear workflow and maintaining alignment between different sub-teams (Backend, Web, and Mobile), I helped the team stay focused and meet all milestone objectives efficiently.
