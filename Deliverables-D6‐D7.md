@@ -57,8 +57,86 @@ With the MVP successfully released and the core technical requirements met, our 
 
 
 ## D6.3 Requirements
+### Functional User Requirements
 
-[List of addressed requirements]
+| Requirement | Description | Status |
+|------|------|------|
+| 1.1.1.1.1 | Guest users shall be able to search for specific destinations using the search bar. | ✅ |
+| 1.1.1.1.2 | Guest users shall be able to start turn-by-turn navigation to a selected destination. | ✅ |
+| 1.1.1.1.3 | Guest users shall be able to select and apply physical capacity filters for routing (e.g., wheelchair accessible, no stairs). | ✅ |
+| 1.1.1.1.4 | Guest users shall be able to view crowdsourced reports on the map. | ✅ |
+| 1.1.1.1.5 | Guest users shall be able to open detailed issue panels to view reports. | ✅ |
+| 1.1.1.1.6 | Guest users shall be able to play or view media (photos/videos) attached to the reports. | ✅ |
+| 1.1.1.1.7 | Guest users shall be able to filter reports by criteria such as status (verified/unverified) or date. | ✅ |
+| 1.1.1.1.8 | Guest users shall be able to view profile pages of registered users by interacting with submitted reports. | ✅ |
+| 1.1.1.1.9 | Guest users shall be able to sign-up to create an account. | ✅ |
+| 1.1.1.1.10 | Guest users shall be able to view comments left by other users on crowdsourced reports. | ✅ |
+
+| 1.1.1.2.1 | Registered users shall be able to submit new accessibility reports with photos, a manually selected or GPS-based location, a tag chosen from predefined categories, and text descriptions. | ✅ |
+| 1.1.1.2.2 | Registered users shall be able to verify and confirm the validity of a report submitted by other users. | ✅ |
+| 1.1.1.2.3 | Registered users shall be able to perform the same actions as guest users except sign-up. | ✅ |
+| 1.1.1.2.4 | Registered users shall be able to view a list of their previously created reports. | ✅ |
+| 1.1.1.2.5 | Registered users shall be able to edit the description of their own previously submitted reports. | ✅ |
+| 1.1.1.2.6 | Registered users shall be able to remove their own previously submitted reports. | ✅ |
+| 1.1.1.2.7 | Registered users shall be able to replace or update the media attached to their own previously submitted reports. | ✅ |
+| 1.1.1.2.8 | Registered users shall be able to view their own profile, displaying their account information. | ✅ |
+| 1.1.1.2.9 | Registered users shall be able to manually select or adjust the report location on the map instead of relying solely on their current GPS position. | ✅ |
+| 1.1.1.2.10 | Registered users shall be able to assign a tag to their report by selecting from a predefined set of accessibility issue categories. | ✅ |
+| 1.1.1.2.11 | Registered users shall be able to add comments on reports. | ✅ |
+| 1.1.1.2.12 | Registered users shall be able to permanently delete their account via the profile settings; upon deletion, the system shall erase their personal data but retain and anonymize their previously submitted reports and validation votes to maintain map integrity. | ✅ |
+| 1.1.1.2.13 | Registered users shall be able to view a scrollable list (Feed) of crowdsourced reports as an alternative to the map interface. | ✅ |
+| 1.1.1.2.14 | Registered users shall be able to search for other registered users by their exact username or display name. | ✅ |
+
+| 1.1.1.3.1 | Admin users shall be able to change another user's status to banned or unbanned. | ✅ |
+| 1.1.1.3.2 | Admin users shall be able to delete any report. | ✅ |
+| 1.1.1.3.3 | Admin users shall be able to edit any report by hiding/removing verifications/unverifications or hiding/removing comments. | ✅ |
+| 1.1.1.3.4 | Admin users shall access a dedicated, secure web-based dashboard (Admin Panel) separated from the public map interface. | ✅ |
+| 1.1.1.3.5 | Admin users shall be able to view a tabular list of all registered users, including their registration dates and current account statuses, within the Admin Panel. | ✅ |
+| 1.1.1.3.6 | Admin users shall be able to filter, search, and review all submitted crowdsourced reports globally via a dedicated moderation feed in the Admin Panel. | ✅ |
+
+---
+
+### Functional System Requirements
+
+| Requirement | Description | Status |
+|------|------|------|
+| 1.1.2.1 | Users shall provide their real names, e-mail addresses, and passwords to sign up. | ✅ |
+| 1.1.2.2 | E-mail addresses shall be unique. | ✅ |
+| 1.1.2.3 | User passwords shall be at least 8 characters long and contain a minimum of 1 uppercase letter, 1 lowercase letter, and 1 special character (e.g., !,@,_,-). | ✅ |
+| 1.1.2.4 | E-mail addresses shall be confirmed via clicking a time-limited verification link sent to the corresponding address. | ✅ |
+| 1.1.2.5 | The system shall restrict access to registered user features (e.g., submitting or verifying reports) until the user successfully verifies their e-mail address. | ✅ |
+| 1.1.2.6 | Users shall be able to request a password reset by submitting their registered e-mail address. | ✅ |
+| 1.1.2.7 | The system shall send a time-limited, single-use password reset link to the provided e-mail address upon a valid reset request. | ✅ |
+
+| 1.2.1.1 | The system shall load an interactive map centered on the current GPS location upon opening. | ✅ |
+| 1.2.1.2 | The system shall display pending, unverified reports using specific indicators (e.g., an exclamation mark pin). | ✅ |
+| 1.2.1.3 | The system shall dynamically update the map interface when a report is verified by a user (e.g., changing pin color to red for an inaccessible route). | ✅ |
+
+| 1.2.2.1 | The system shall automatically suggest the user's current GPS location as the report pin, but shall allow the user to manually reposition the pin on the map before submission. | ✅ |
+| 1.2.2.2 | The system shall allow users to upload a maximum of 5 media files (photos or videos) from their local device gallery for a single report. | ✅ |
+| 1.2.2.3 | The system shall provide a text field with a maximum character limit of 1000 for users to write a description of the reported issue. | ✅ |
+| 1.2.2.4 | The system shall process, log, and store report data (media, description, location, tag) into the central crowdsourced database. | ✅ |
+| 1.2.2.5 | The system shall display a success or action confirmation popup upon successful report submission. | ✅ |
+| 1.2.2.6 | The system shall provide a tag selection interface presenting a predefined, fixed set of accessibility issue categories for the user to choose from when creating a report. | ✅ |
+
+| 1.2.3.1 | The system shall display a detailed issue panel containing the report description and attached media when a report is clicked. | ✅ |
+| 1.2.3.2 | The system shall provide an integrated media player to view or play attached media files. | ✅ |
+| 1.2.3.3 | The system shall update the central database and log the validation event when a user clicks the verify button. | ✅ |
+| 1.2.3.4 | The system shall track and maintain a count of both agreements and disagreements for each report. | ✅ |
+
+| 1.2.4.1 | The system shall geolocate searched destinations and cross-reference geographic data with the user's selected accessibility filters. | ✅ |
+| 1.2.4.3 | The system shall calculate and display the total distance and estimated time of arrival (ETA) for generated routes. | ✅ |
+| 1.2.4.4 | The system shall display a color-coded path on the map preview to indicate accessibility levels (e.g., Green = accessible, Yellow = manageable, Red = avoid). | ✅ |
+| 1.2.4.5 | The system shall offer and display multiple route options for the user to review. | ✅ |
+
+---
+
+### Non-Functional Requirements (MVP)
+
+| Requirement | Description | Status |
+|------|------|------|
+| 2.3.1 | The system shall display a native operating system permission dialog requesting explicit user consent before accessing the device's GPS hardware for the first time. | ✅ |
+| 2.3.2 | The system shall display a native operating system permission dialog requesting explicit user consent before accessing the device's local file system or media gallery for the first time. | ✅ |
 
 ## D6.4 Testing
 
