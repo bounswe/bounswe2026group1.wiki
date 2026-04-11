@@ -55,69 +55,70 @@ The delivery of this milestone represents a significant step forward, as all cor
 
 With the MVP successfully released and the core technical requirements met, our focus now shifts to refining the platform. Based on the valuable feedback gathered during our MVP demo, our primary goal leading up to the final milestone is to implement the features outlined in our action items. We are strongly committed to enhancing the overall usability and user experience (UX) of both the Mobile and Web applications to make them more intuitive for all users. The solid, modular infrastructure we established in this phase will smoothly facilitate the integration of these upcoming improvements—such as user education tutorials, personalized routing, gamification, report resolution mechanisms, and notification systems—ensuring a highly polished and impactful final product.
 
-
 ## D6.3 Requirements
-### Functional User Requirements
 
-| Requirement | Description | Status |
-|---|---|---|
-| 1.1.1.1.1 | Guest users shall be able to search for specific destinations using the search bar. | ✅ |
-| 1.1.1.1.2 | Guest users shall be able to start turn-by-turn navigation to a selected destination. | ✅ |
-| 1.1.1.1.4 | Guest users shall be able to view crowdsourced reports on the map. | ✅ |
-| 1.1.1.1.5 | Guest users shall be able to open detailed issue panels to view reports. | ✅ |
-| 1.1.1.1.6 | Guest users shall be able to play or view media (photos/videos) attached to the reports. | ✅ |
-| 1.1.1.1.7 | Guest users shall be able to filter reports by criteria such as status (verified/unverified) or date. | ✅ |
-| 1.1.1.1.8 | Guest users shall be able to view profile pages of registered users by interacting with submitted reports. | ✅ |
-| 1.1.1.1.9 | Guest users shall be able to sign-up to create an account. | ✅ |
-| 1.1.1.1.10 | Guest users shall be able to view comments left by other users on crowdsourced reports. | ✅ |
-| 1.1.1.2.1 | Registered users shall be able to submit new accessibility reports with photos, a manually selected or GPS-based location, a tag chosen from predefined categories, and text descriptions. | ✅ |
-| 1.1.1.2.2 | Registered users shall be able to verify and confirm the validity of a report submitted by other users. | ✅ |
-| 1.1.1.2.3 | Registered users shall be able to perform the same actions as guest users except sign-up. | ✅ |
-| 1.1.1.2.4 | Registered users shall be able to view a list of their previously created reports. | ✅ |
-| 1.1.1.2.5 | Registered users shall be able to edit the description of their own previously submitted reports. | ✅ |
-| 1.1.1.2.6 | Registered users shall be able to remove their own previously submitted reports. | ✅ |
-| 1.1.1.2.7 | Registered users shall be able to replace or update the media attached to their own previously submitted reports. | ✅ |
-| 1.1.1.2.8 | Registered users shall be able to view their own profile, displaying their account information. | ✅ |
-| 1.1.1.2.9 | Registered users shall be able to manually select or adjust the report location on the map instead of relying solely on their current GPS position. | ✅ |
-| 1.1.1.2.10 | Registered users shall be able to assign a tag to their report by selecting from a predefined set of accessibility issue categories. | ✅ |
-| 1.1.1.2.12 | Registered users shall be able to permanently delete their account via the profile settings; upon deletion, the system shall erase their personal data but retain and anonymize their previously submitted reports and validation votes to maintain map integrity. | ✅ |
-| 1.1.2.1 | Users shall provide their real names, e-mail addresses, and passwords to sign up. | ✅ |
-| 1.1.2.2 | E-mail addresses shall be unique. | ✅ |
-| 1.1.2.3 | User passwords shall be at least 8 characters long and contain a minimum of 1 uppercase letter, 1 lowercase letter, and 1 special character (e.g., !,@,_,-). | ✅ |
-| 1.1.2.4 | E-mail addresses shall be confirmed via clicking a time-limited verification link sent to the corresponding address. | ✅ |
-| 1.1.2.5 | The system shall restrict access to registered user features (e.g., submitting or verifying reports) until the user successfully verifies their e-mail address. | ✅ |
-| 1.1.2.6 | Users shall be able to request a password reset by submitting their registered e-mail address. | ✅ |
-| 1.1.2.7 | The system shall send a time-limited, single-use password reset link to the provided e-mail address upon a valid reset request. | ✅ |
+The following tables outline the functional and non-functional requirements that have been successfully implemented and addressed until the MVP milestone.
 
-### Functional System Requirements
+### 1. Functional Requirements
 
-| Requirement | Description | Status |
-|---|---|---|
-| 1.2.1.1 | The system shall load an interactive map centered on the current GPS location upon opening. | ✅ |
-| 1.2.1.2 | The system shall display pending, unverified reports using specific indicators (e.g., an exclamation mark pin). | ✅ |
-| 1.2.1.3 | The system shall dynamically update the map interface when a report is verified by a user (e.g., changing pin color to red for an inaccessible route). | ✅ |
-| 1.2.2.1 | The system shall automatically suggest the user's current GPS location as the report pin, but shall allow the user to manually reposition the pin on the map before submission. | ✅ |
-| 1.2.2.2 | The system shall allow users to upload a maximum of 5 media files (photos or videos) from their local device gallery for a single report. | ✅ |
-| 1.2.2.3 | The system shall provide a text field with a maximum character limit of 1000 for users to write a description of the reported issue. | ✅ |
-| 1.2.2.4 | The system shall process, log, and store report data (media, description, location, tag) into the central crowdsourced database. | ✅ |
-| 1.2.2.5 | The system shall display a success or action confirmation popup upon successful report submission. | ✅ |
-| 1.2.2.6 | The system shall provide a tag selection interface presenting a predefined, fixed set of accessibility issue categories (e.g., Missing Ramp, Broken Elevator, Narrow Passage, Wet Floor, Construction, Other) for the user to choose from when creating a report. | ✅ |
-| 1.2.3.1 | The system shall display a detailed issue panel containing the report description and attached media when a report is clicked. | ✅ |
-| 1.2.3.2 | The system shall provide an integrated media player to view or play attached media files. | ✅ |
-| 1.2.3.3 | The system shall update the central database and log the validation event when a user clicks the verify button. | ✅ |
-| 1.2.3.4 | The system shall track and maintain a count of both agreements and disagreements for each report. | ✅ |
-| 1.2.4.1 | The system shall geolocate searched destinations and cross-reference geographic data with the user's selected accessibility filters. | ✅ |
-| 1.2.4.2 | The system shall utilize a geospatial routing algorithm and existing crowdsourced data to calculate accessible paths. | ✅ |
-| 1.2.4.3 | The system shall calculate and display the total distance and estimated time of arrival (ETA) for generated routes. | ✅ |
-| 1.2.4.4 | The system shall display a color-coded path on the map preview to indicate accessibility levels (e.g., Green = accessible, Yellow = manageable, Red = avoid). | ✅ |
-| 1.2.4.5 | The system shall offer and display multiple route options for the user to review. | ✅ |
+| ID | Module / Category | Requirement Description |
+| :--- | :--- | :--- |
+| **1.1.1.1.1** | Guest Users | Guest users shall be able to search for specific destinations using the search bar. |
+| **1.1.1.1.2** | Guest Users | Guest users shall be able to start turn-by-turn navigation to a selected destination. |
+| **1.1.1.1.4** | Guest Users | Guest users shall be able to view crowdsourced reports on the map. |
+| **1.1.1.1.5** | Guest Users | Guest users shall be able to open detailed issue panels to view reports. |
+| **1.1.1.1.6** | Guest Users | Guest users shall be able to play or view media (photos/videos) attached to the reports. |
+| **1.1.1.1.9** | Guest Users | Guest users shall be able to sign-up to create an account. |
+| **1.1.1.1.10**| Guest Users | Guest users shall be able to view comments left by other users on crowdsourced reports. |
+| **1.1.1.2.1** | Registered Users | Registered users shall be able to submit new accessibility reports with photos, a manually selected or GPS-based location, a tag chosen from predefined categories, and text descriptions. |
+| **1.1.1.2.2** | Registered Users | Registered users shall be able to verify and confirm the validity of a report submitted by other users. |
+| **1.1.1.2.3** | Registered Users | Registered users shall be able to perform the same actions as guest users except sign-up. |
+| **1.1.1.2.9** | Registered Users | Registered users shall be able to manually select or adjust the report location on the map instead of relying solely on their current GPS position. |
+| **1.1.1.2.10**| Registered Users | Registered users shall be able to assign a tag to their report by selecting from a predefined set of accessibility issue categories. |
+| **1.1.1.2.11**| Registered Users | Registered users shall be able to add comments on reports. |
+| **1.1.2.1** | Sign up & Login | Users shall provide their real names, e-mail addresses, and passwords to sign up. |
+| **1.1.2.2** | Sign up & Login | E-mail addresses shall be unique. |
+| **1.1.2.3** | Sign up & Login | User passwords shall be at least 8 characters long and contain a minimum of 1 uppercase letter, 1 lowercase letter, and 1 special character (e.g., !,@,_,-). |
+| **1.1.3.2** | Profile Preferences | Users shall be able to grant or revoke application permissions for device location sharing and media/gallery access. |
+| **1.1.4.1** | Session Management | The system shall pause any restricted action initiated by a guest user and present a login interface for actions restricted to registered users, such as verifying a report. |
+| **1.2.1.1** | Map Interface | The system shall load an interactive map centered on the current GPS location upon opening. |
+| **1.2.1.2** | Map Interface | The system shall display pending, unverified reports using specific indicators (e.g., an exclamation mark pin). |
+| **1.2.1.3** | Map Interface | The system shall dynamically update the map interface when a report is verified by a user (e.g., changing pin color to red for an inaccessible route). |
+| **1.2.2.1** | Reporting Module | The system shall automatically suggest the user's current GPS location as the report pin, but shall allow the user to manually reposition the pin on the map before submission. |
+| **1.2.2.2** | Reporting Module | The system shall allow users to upload a maximum of 5 media files (photos or videos) from their local device gallery for a single report. |
+| **1.2.2.3** | Reporting Module | The system shall provide a text field with a maximum character limit of 1000 for users to write a description of the reported issue. |
+| **1.2.2.4** | Reporting Module | The system shall process, log, and store report data (media, description, location, tag) into the central crowdsourced database. |
+| **1.2.2.5** | Reporting Module | The system shall display a success or action confirmation popup upon successful report submission. |
+| **1.2.2.6** | Reporting Module | The system shall provide a tag selection interface presenting a predefined, fixed set of accessibility issue categories (e.g., Missing Ramp, Broken Elevator, Narrow Passage, Wet Floor, Construction, Other) for the user to choose from when creating a report. |
+| **1.2.2.7** | Reporting Module | The system shall store the selected tag alongside the report's media, description, and location data in the central database. |
+| **1.2.2.8** | Reporting Module | The system shall display a real-time character count indicator (e.g., "950/1000") within the description text field and prevent further input once the 1000-character limit is reached. |
+| **1.2.3.1** | Validation Module | The system shall display a detailed issue panel containing the report description and attached media when a report is clicked. |
+| **1.2.3.2** | Validation Module | The system shall provide an integrated media player to view or play attached media files. |
+| **1.2.3.3** | Validation Module | The system shall update the central database and log the validation event when a user clicks the verify button. |
+| **1.2.3.4** | Validation Module | The system shall track and maintain a count of both agreements and disagreements for each report. |
+| **1.2.3.6** | Validation Module | The system shall assign the status Pending to newly created reports until they meet the defined verification or rejection thresholds based on agree and disagree votes (both count and ratio). |
+| **1.2.3.7** | Validation Module | The system shall automatically change a report's status from "Pending" to "Verified" when it receives a minimum of 5 total agreements and the ratio of agreements to total votes is at least 60%. |
+| **1.2.3.8** | Validation Module | The system shall automatically change a report's status from "Verified" to "Unverified" when its ratio of agreements to total votes falls below 60% and it has received a minimum of 5 total disagreements. |
+| **1.2.3.11**| Validation Module | The system shall allow registered users to modify (change from agree to disagree, or vice versa) or completely withdraw their previously cast validation vote on an "Unverified" report. |
+| **1.2.4.1** | Routing Engine | The system shall geolocate searched destinations and cross-reference geographic data with the user's selected accessibility filters. |
+| **1.2.4.2** | Routing Engine | The system shall utilize a geospatial routing algorithm and existing crowdsourced data to calculate accessible paths. |
+| **1.2.4.3** | Routing Engine | The system shall calculate and display the total distance and estimated time of arrival (ETA) for generated routes. |
+| **1.2.4.4** | Routing Engine | The system shall display a color-coded path on the map preview to indicate accessibility levels (e.g., Green = accessible, Yellow = manageable, Red = avoid). |
+| **1.2.4.5** | Routing Engine | The system shall offer and display multiple route options for the user to review. |
 
-### Non-Functional Requirements
+### 2. Non-functional Requirements
 
-| Requirement | Description | Status |
-|---|---|---|
-| 2.3.1 | The system shall display a native operating system permission dialog requesting explicit user consent before accessing the device's GPS hardware for the first time. | ✅ |
-| 2.3.2 | The system shall display a native operating system permission dialog requesting explicit user consent before accessing the device's local file system or media gallery for the first time. | ✅ |
+| ID | Category | Requirement Description |
+| :--- | :--- | :--- |
+| **2.2.1** | Performance | The system shall reflect validated report status updates (e.g., changing a pin from unverified to verified) on the map interface across all active client sessions within exactly 30 seconds of the database update. |
+| **2.2.2** | Performance | The system shall load the initial map interface and render the user's current GPS location within 5 seconds on a standard 4G network or equivalent broadband connection. |
+| **2.2.3** | Performance | The routing engine shall calculate and return a route (including distance, ETA, and accessibility filters) within 2 seconds for distances under 50 km. |
+| **2.3.1** | Privacy & Security | The system shall display a native operating system permission dialog requesting explicit user consent before accessing the device's GPS hardware for the first time. |
+| **2.3.2** | Privacy & Security | The system shall display a native operating system permission dialog requesting explicit user consent before accessing the device's local file system or media gallery for the first time. |
+| **2.3.3** | Privacy & Security | The system shall encrypt all user passwords and sensitive personal data at rest using AES-256 encryption and in transit using TLS 1.3 protocols to ensure data security. |
+| **2.5.1** | Portability & Compatibility| The system's web application shall be fully functional, responsive, and render correctly on the latest two major versions of Google Chrome, Apple Safari, Mozilla Firefox, and Microsoft Edge. |
+| **2.5.2** | Portability & Compatibility| The system's mobile application shall be fully functional and installable on Apple devices running iOS 15.0 or later, and Android devices running Android 10.0 (API level 29) or later. |
+| **2.6.1** | Capacity & Scalability | The system shall strictly reject any individual media (photo/video) file upload that exceeds 15.0 MB in size. |
 
 ## D6.4 Testing
 
