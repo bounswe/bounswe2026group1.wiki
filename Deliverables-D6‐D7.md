@@ -469,3 +469,77 @@ Workload distribution was managed using a Work Breakdown Structure (WBS), where 
     - Actively reviewed 8+ PRs from teammates throughout the milestone including auth integration (#117), OAuth test cleanup (#134), npm security strategy (#138), Leaflet map integration (#159), GPS centering (#169), API key embed (#183), and routing PRs (#171, #197). All bugs reported were discovered through hands-on local testing by running the full stack and testing real user flows end to end rather than code review alone — identifying issues such as the Content-Type override, Leaflet CSS missing, zoom overlap, and the false logout on comment failure.
 
 
+
+---------------------------------------------------
+## Osman Talha Çolakerol (Mobile)
+
+### 1. Responsibilities
+Conducting team communicator duty. Designing and implementing mobile UI screens by translating high-fidelity design mockups into production-ready Flutter widgets. Setting up and maintaining the mobile development environment including Flutter SDK, Android SDK, and emulator configuration. Implementing authentication screens and user-facing flows with a focus on accessibility and design consistency. Building the profile screen with full API integration and guest user support. Contributing to project documentation including sequence diagrams and user scenarios.
+
+### 2. Main Contributions
+Configured the full Flutter development environment from scratch, including resolving Java version conflicts, Android SDK path issues, and AVD emulator setup, enabling the team to run and test the mobile app locally. Converted login and register screen designs from Stitch mockups into pixel-accurate Flutter widgets, implementing form validation, password visibility toggling, and navigation between screens. Implemented the profile screen with two distinct states — an authenticated view fetching user info and past reports from the backend, and a guest view guiding unauthenticated users toward sign-in. Implemented the guest user mode, defining access restrictions at the UI level in alignment with backend authorization rules, including login prompt dialogs for restricted actions. Adapted the API service layer to support web platform by replacing dart:io Platform checks with Flutter's kIsWeb, resolving a cross-platform compatibility issue. Reviewed Swagger API documentation to align mobile service calls with available backend endpoints.
+
+### 3. Significant Issues (Top 3 per category)
+
+**Code-Related:**
+- [Issue #143]: Implemented guest user mode for mobile — defined restricted access flow at the UI level, built login prompt dialogs for gated actions such as agree/disagree and report submission, and implemented navigation back to the authentication flow.
+- [Issue #141]: Designed and implemented the profile screen — built authenticated view with API-driven user info and past reports list, guest view with feature highlights and sign-in CTA, and bottom navigation integration consistent with the rest of the app.
+- [Issue #92]: Implemented login and register screens in Flutter — pixel-accurate conversion from Stitch design mockups including form fields, password visibility toggle, social login buttons, bottom navigation bar, and screen-to-screen transitions.
+
+**Non-Code-Related:**
+- [Issue #30]: Contributed to the creation of individual sequence diagrams covering major user flows including authentication, report submission, and navigation scenarios.
+- [Issue #26]: Refined the Mobile App Reporting user scenario to better reflect the actual app flow and edge cases.
+- [Issue #25]: Refined the Mobile App Routing user scenario with updated interaction details and accessibility filter considerations.
+
+### 4. Pull Requests
+- [PR #92]: feat: add login/register screens — Implemented login and register screens with bottom navigation bar, color theme, form inputs, and screen transitions. Established the foundational navigation structure for the mobile auth flow.
+- [PR #185]: [Mobile] Implement Profile Screen — Implemented profile screen with authenticated and guest views, API integration for user info and past reports, and bottom navigation. Resolved merge conflicts arising from concurrent mobile development.
+- [PR #214]: [Mobile] Add Guest User Mode — Implemented guest user access flow with restricted UI states, login prompt dialogs for gated interactions, and seamless redirection to the login/register screens.
+
+### 5. Additional Information
+Resolved a critical cross-platform compatibility issue in the API service layer where dart:io Platform usage caused the Flutter web build to fail. Migrated the platform detection logic to use Flutter's kIsWeb flag, unblocking web-based development and testing for the entire mobile team. Actively coordinated with backend team members by reviewing Swagger documentation to identify available endpoints and align API service calls, reducing integration friction during development.
+
+---------------------------------------------------------
+## Mert Özüstün (Mobile)
+
+### 1. Responsibilities
+Designing high-fidelity prototypes and translating them into responsive Flutter widgets. Leading the end-to-end mobile development lifecycle using Flutter and Dart. Architecting screen flows and integrating RESTful API endpoints. Conducting internal integration testing to validate backend logic and identify data contract gaps. Acting as the primary liaison between mobile and backend teams to define and refine required endpoints.
+
+### 2. Main Contributions
+Developed the mobile application from scratch based on custom Figma designs, ensuring a seamless and accessible user experience. Integrated mobile screens with live backend endpoints, enabling real-time synchronization for maps, authentication, and reports. Identified missing backend endpoints (e.g., route filtering, comments by report ID), preventing development bottlenecks. Implemented Server-Sent Events (SSE) to provide real-time updates for reports and media without requiring manual refresh. Built core features including map visualization, route search, media upload, and report interaction mechanisms. Authored UML class diagrams and sequence diagrams to standardize system architecture and communication between teams.
+
+### 3. Significant Issues (Top 3 per category)
+
+**Code-Related:**
+- [Issue #218]: Implemented route search and display functionality with complex state management for multiple polyline rendering.
+- [Issue #219]: Developed a robust cross-platform media upload system with permission handling and multipart support.
+- [Issue #253]: Integrated SSE updates with lifecycle-aware reconnection and real-time UI updates.
+
+**Non-Code-Related:**
+- [Issue #55]: Led UI/UX design process in Figma with focus on accessibility and usability.
+- [Issue #215]: Managed transition to live API environment and resolved network/security issues.
+- [Issue #32]: Created sequence diagrams for search and re-routing flows to align backend and mobile logic.
+
+### 4. Pull Requests
+- [PR #355]: Routing via Selected Pins — Tested route calculation and map updates through integration testing.
+- [PR #341]: Added Loading Box for Username — Verified loading states and UI behavior using widget and manual tests.
+- [PR #339]: Fixed Android Media Permission Problem — Tested permission handling and media access across Android devices.
+- [PR #334]: Improved Invalid Requests on Login and Signup — Tested invalid input handling and API error responses.
+- [PR #333]: Fixed iOS Bottom Overflow Error — Verified UI responsiveness across screen sizes.
+- [PR #329]: Updated Bottom Navigation Bar — Tested navigation flow and state consistency.
+- [PR #317]: Fixed Keyboard Auto-Opening Issue — Tested focus and keyboard behavior during navigation.
+- [PR #315]: Fixed iOS Camera Access & Crash Issues — Validated camera usage and app stability on iOS.
+- [PR #296]: Integrate SSE Updates — Tested real-time event streaming, reconnection, and UI updates.
+- [PR #276]: Added RAMP Tag — Verified correct rendering and backend mapping.
+- [PR #255]: Activate Agree/Disagree Button — Tested interaction logic and backend synchronization.
+- [PR #247]: Media Uploading and Viewing — Tested file upload, rendering, and error handling.
+- [PR #224]: Route Search & Display Options — Tested multi-route rendering and backend integration.
+- [PR #217]: Date Mismatch Fix — Verified date consistency between frontend and backend.
+- [PR #216]: Configure Live API URL — Conducted full integration testing with production endpoints.
+- [PR #208]: Comments Section Implementation — Tested end-to-end comment functionality and data consistency.
+- [PR #154]: Replace App Icon — Verified asset integration across platforms.
+- [PR #129]: Add Visual Map — Tested map initialization and interaction.
+- [PR #108]: Core Pages & API Connection — Implemented widget tests and integration testing for authentication flows.
+
+### 5. Additional Information
+Implemented Flutter widget tests to validate UI components and interactions. Performed extensive manual integration testing for mobile-backend communication. Improved team efficiency by actively identifying missing requirements and refining API contracts. Contributed to system stability and demo readiness through proactive debugging and cross-team communication.
