@@ -261,11 +261,11 @@ Mapcess follows a multi-layered testing strategy covering all three application 
 
 4. **Pull Requests:**
     - [PR #155](https://github.com/bounswe/bounswe2026group1/pull/155): [Backend] Add Positive Report Type: Ramp - Introduced the positive-routing pipeline.
-        - Live integration test hitting the real ORS service to verify wheelchair + ramp-assisted routing end-to-end 
+        - Live integration test hitting the real ORS service to verify wheelchair + ramp-assisted routing end-to-end - [RouteServiceLiveOrsIntegrationTest.java](https://github.com/bounswe/bounswe2026group1/blob/main/backend/src/test/java/com/bounswe2026group1/backend/service/RouteServiceLiveOrsIntegrationTest.java)
     - [PR #256](https://github.com/bounswe/bounswe2026group1/pull/256): [Backend] Implement SSE stream for report and media updates - built the Server-Sent Events pipeline broadcasting report create/delete/verify and media upload events to all connected clients in real time.
-        - Unit tests for the public SSE emitter service (subscription lifecycle, broadcast fan-out)
-    - [PR #242](https://github.com/bounswe/bounswe2026group1/pull/242): [Web] Add location search bar to center the map - implemented the Nominatim-backed location search bar that recenters the Leaflet map on the selected result.
-        - Component tests covering the search bar input, result rendering, and map-recentering behavior
+	    - Unit tests for the public SSE emitter service (subscription lifecycle, broadcast fan-out) - [PublicSseServiceTest.java](https://github.com/bounswe/bounswe2026group1/blob/main/backend/src/test/java/com/bounswe2026group1/backend/service/PublicSseServiceTest.java)
+	- [PR #242](https://github.com/bounswe/bounswe2026group1/pull/242): [Web] Add location search bar to center the map - implemented the Nominatim-backed location search bar that recenters the Leaflet map on the selected result.
+	    - Component tests covering the search bar input, result rendering, and map-recentering behavior - [Home.test.jsx](https://github.com/bounswe/bounswe2026group1/blob/main/frontend/src/pages/Home.test.jsx)
 5. **Additional Information**
     - Wrote the automation that auto-assigns Start Date / Target Date / Size / Estimate for project issues ([#227](https://github.com/bounswe/bounswe2026group1/pull/227)), reducing manual project-board overhead for the whole team.
 
