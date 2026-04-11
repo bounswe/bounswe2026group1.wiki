@@ -149,6 +149,13 @@ Mapcess follows a multi-layered testing strategy covering all three application 
 - **Bug Detection:**
   1.
   2.
+
+1. **[#157](https://github.com/bounswe/bounswe2026group1/issues/157)** (`BackendApplicationTests`) — CI test context failed because `application-test.properties` lacked stub AWS property values. Fixed by adding dummy values.
+2. **[#133](https://github.com/bounswe/bounswe2026group1/issues/133)** (`SocialAuthButtons.test.jsx`, `Login.test.jsx`, `Signup.test.jsx`) — Five tests failed after Google/Apple auth buttons were removed without cleaning up the assertions. Stale tests were commented out.
+3. **[#244](https://github.com/bounswe/bounswe2026group1/issues/244)** (`OrsRoutingClientTest`) — ORS routing client hard-coded `encodedpolyline` format but ORS returns GeoJSON by default. Seven tests were added covering both geometry response shapes.
+4. **[#352](https://github.com/bounswe/bounswe2026group1/issues/352)** (`CreateReportPanel.test.jsx`, `ReportServiceTest`) — Ramp reports posted to the wrong endpoint, making them invisible to the routing system. Tests updated to assert new error messaging and the 400 response path.
+5. **[#338](https://github.com/bounswe/bounswe2026group1/issues/338)** (`ReportPanel.test.jsx`) — Agree/disagree vote state not syncing across report cards. `onVoteChange` tests updated alongside the fix to assert correct state transitions.
+
 - **Readiness:** All three components build and their test suites pass in CI with no open failures blocking the current release candidate. The one skipped test (`RouteServiceLiveOrsIntegrationTest`) requires a live ORS API key and is tracked for manual verification before final deployment; `SocialAuthButtons` component tests are deferred until OAuth endpoints are provisioned.
 
 
