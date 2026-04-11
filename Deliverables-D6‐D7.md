@@ -172,6 +172,12 @@ All 16 tests pass. Coverage spans the SSE event parsing model and the core authe
   2.
 - **Readiness:**
 
+- All three components build and their test suites pass in CI.
+- No open test failures block the current release candidate.
+- The one skipped test (`RouteServiceLiveOrsIntegrationTest`) requires a live ORS API key and is tracked for manual verification before final deployment.
+- The `SocialAuthButtons` component tests are deferred until OAuth endpoints are provisioned.
+
+
 ## D6.5 Planning and Team Process
 
 [Description]
