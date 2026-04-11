@@ -232,35 +232,40 @@ Mapcess follows a multi-layered testing strategy covering all three application 
 
 # D7. Individual Contributions
 
-## Efe Feyzi Mantaroğlu (Backend & Frontend)
+## Efe Feyzi Mantaroğlu (Backend)
 
-1. **Responsibilities:** 
-	- Creating the spring-boot initialization
-	- Negative routing (Escaping from polygons), positive routing (Using ramps)
-	- Building the database
-	- Communication with frontend, documenting and messaging the changes on the API
-	- Reviewing the PR's and ensuring whole system works by testing manually.
+1. **Responsibilities:**
+    - Creating the spring-boot initialization
+    - Negative routing (Escaping from polygons), positive routing (Using ramps)
+    - Building the database
+    - Communication with frontend, documenting and messaging the changes on the API
+    - Reviewing the PR's and ensuring whole system works by testing manually.
 2. **Main Contributions:**
-	- Modified the routing algorithm and added positive report following.
-	- Built the search bar for the web
-	- Built the routing actions on the web
-	- Deployed the app on DigitalOcean and did the necessary nginx configuration
-	- Tested the mobile app and frontend thoroughly on every iteration, ensuring it works
-	- Among 123 PR's I authored 45 of them and reviewed 34 of them. 
-	- Implemented SSE for instant frontend updates.
+    - Modified the routing algorithm and added positive report following.
+    - Built the search bar for the web
+    - Built the routing actions on the web
+    - Deployed the app on DigitalOcean and did the necessary nginx configuration
+    - Tested the mobile app and frontend thoroughly on every iteration, ensuring it works
+    - Among 123 PR's I authored 45 of them and reviewed 34 of them.
+    - Implemented SSE for instant frontend updates.
+   
 3. **Significant Issues (Top 3 per category):**
     - **Code-Related:**
         - [#186](https://github.com/bounswe/bounswe2026group1/issues/186): Deploying the API on the web. This included creating a DigitalOcean droplet, using Docker image, writing the necessary nginx configs and .env variables. It also involved getting a domain and adding it to the DNS.
+        - [#251](https://github.com/bounswe/bounswe2026group1/issues/251): Implementing the SSE stream for real-time updates. This involved creating a new service to manage client subscriptions, modifying the report creation and verification logic to broadcast events, and updating the frontend to listen for these events and update the map accordingly.
         - [#152](https://github.com/bounswe/bounswe2026group1/issues/152): Adds the RAMP report so users can add ramps that are non-existent on OSM data.
     - **Non-Code-Related:**
         - [#123](https://github.com/bounswe/bounswe2026group1/issues/123): Suggested disabling direct pushed to main.
+        - [#28](https://github.com/bounswe/bounswe2026group1/issues/28): Finalized the use case diagram for the MVP features, ensuring that all user interactions and system functionalities are accurately represented.
+        - [#14](https://github.com/bounswe/bounswe2026group1/issues/14): Created a scenario and a wiki page for the report verification feature in web app, detailing the user journey from clicking on a report to verifying it, and ensuring that the scenario covers all relevant edge cases and user interactions.
+
 4. **Pull Requests:**
     - [#155](https://github.com/bounswe/bounswe2026group1/pull/155): [Backend] Add Positive Report Type: Ramp - Introduced the positive-routing pipeline.
-        - Live integration test hitting the real ORS service to verify wheelchair + ramp-assisted routing end-to-end - [RouteServiceLiveOrsIntegrationTest.java](https://github.com/bounswe/bounswe2026group1/blob/main/backend/src/test/java/com/bounswe2026group1/backend/service/RouteServiceLiveOrsIntegrationTest.java)
+        - Live integration test hitting the real ORS service to verify wheelchair + ramp-assisted routing end-to-end 
     - [#256](https://github.com/bounswe/bounswe2026group1/pull/256): [Backend] Implement SSE stream for report and media updates - built the Server-Sent Events pipeline broadcasting report create/delete/verify and media upload events to all connected clients in real time.
-	    - Unit tests for the public SSE emitter service (subscription lifecycle, broadcast fan-out) - [PublicSseServiceTest.java](https://github.com/bounswe/bounswe2026group1/blob/main/backend/src/test/java/com/bounswe2026group1/backend/service/PublicSseServiceTest.java)
-	- [#242](https://github.com/bounswe/bounswe2026group1/pull/242): [Web] Add location search bar to center the map - implemented the Nominatim-backed location search bar that recenters the Leaflet map on the selected result.
-	    - Component tests covering the search bar input, result rendering, and map-recentering behavior - [Home.test.jsx]https://github.com/bounswe/bounswe2026group1/blob/main/frontend/src/pages/Home.test.jsx)
+        - Unit tests for the public SSE emitter service (subscription lifecycle, broadcast fan-out)
+    - [#242](https://github.com/bounswe/bounswe2026group1/pull/242): [Web] Add location search bar to center the map - implemented the Nominatim-backed location search bar that recenters the Leaflet map on the selected result.
+        - Component tests covering the search bar input, result rendering, and map-recentering behavior
 5. **Additional Information**
     - Wrote the automation that auto-assigns Start Date / Target Date / Size / Estimate for project issues ([#227](https://github.com/bounswe/bounswe2026group1/pull/227)), reducing manual project-board overhead for the whole team.
 
