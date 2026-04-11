@@ -336,86 +336,13 @@ Before transitioning into the coding phases for our milestones, we utilized Use 
      - [#34](https://github.com/bounswe/bounswe2026group1/issues/34): Created a sequence diagram visualizing the Delete/Modify Report scenario flow to document frontend-backend-database interactions.
 
 4. **Pull Requests:**
-    - [PR #155](https://github.com/bounswe/bounswe2026group1/pull/155): [Backend] Add Positive Report Type: Ramp - Introduced the positive-routing pipeline.
-        - Live integration test hitting the real ORS service to verify wheelchair + ramp-assisted routing end-to-end - [RouteServiceLiveOrsIntegrationTest.java](https://github.com/bounswe/bounswe2026group1/blob/main/backend/src/test/java/com/bounswe2026group1/backend/service/RouteServiceLiveOrsIntegrationTest.java)
-    - [PR #256](https://github.com/bounswe/bounswe2026group1/pull/256): [Backend] Implement SSE stream for report and media updates - built the Server-Sent Events pipeline broadcasting report create/delete/verify and media upload events to all connected clients in real time.
-        - Unit tests for the public SSE emitter service (subscription lifecycle, broadcast fan-out) - [PublicSseServiceTest.java](https://github.com/bounswe/bounswe2026group1/blob/main/backend/src/test/java/com/bounswe2026group1/backend/service/PublicSseServiceTest.java)
-    - [PR #242](https://github.com/bounswe/bounswe2026group1/pull/242): [Web] Add location search bar to center the map - implemented the Nominatim-backed location search bar that recenters the Leaflet map on the selected result.
-        - Component tests covering the search bar input, result rendering, and map-recentering behavior - [Home.test.jsx](https://github.com/bounswe/bounswe2026group1/blob/main/frontend/src/pages/Home.test.jsx)
-    - [PR #357](https://github.com/bounswe/bounswe2026group1/pull/357): [Backend] Return shortest route between wheelchair and ramp-assisted routes
-        - Tested manually on the app. Also updated the CreateReportPanel failure-path assertion to match the new "server error" toast copy - [CreateReportPanel.test.jsx](https://github.com/bounswe/bounswe2026group1/blob/main/frontend/src/components/CreateReportPanel.test.jsx)
-    - [PR #353](https://github.com/bounswe/bounswe2026group1/pull/353): [Bug] Ramp reports created via generic /api/reports endpoint instead of /api/reports/ramp
-        - Tested manually on the app
-    - [PR #351](https://github.com/bounswe/bounswe2026group1/pull/351): [Backend] Add Adminer for remote database management
-        - Tested locally
-    - [PR #345](https://github.com/bounswe/bounswe2026group1/pull/345): [Web] Fix broken ReportPanel tests from bad merge
-        - Updated vote mock payloads to include `userVote` and removed stale `onVoteChange` cases that no longer matched the component's new vote-state flow - [ReportPanel.test.jsx](https://github.com/bounswe/bounswe2026group1/blob/main/frontend/src/components/ReportPanel.test.jsx)
-    - [PR #328](https://github.com/bounswe/bounswe2026group1/pull/328): [Backend] Edit seed data and logic for MVP backend features
-        - Tested locally
-    - [PR #274](https://github.com/bounswe/bounswe2026group1/pull/274): [Backend] Fix SSE broadcast race condition in report create and delete
-        - Tested locally
-    - [PR #271](https://github.com/bounswe/bounswe2026group1/pull/271): [Backend] Add SSE broadcasts for report creation and deletion
-        - Extended ReportService tests to verify that `broadcastReportCreated` and `broadcastReportDeleted` are invoked on the PublicSseService during create/delete flows - [ReportServiceTest.java](https://github.com/bounswe/bounswe2026group1/blob/main/backend/src/test/java/com/bounswe2026group1/backend/service/ReportServiceTest.java)
-    - [PR #246](https://github.com/bounswe/bounswe2026group1/pull/246): [Backend] Handle GeoJSON Geometry In ORS Routing Client And Fix Seed Data Ramp Tag
-        - No tests
-    - [PR #245](https://github.com/bounswe/bounswe2026group1/pull/245): [Web] Add route recommendation UI with origin/destination selection
-        - Tested locally
-    - [PR #238](https://github.com/bounswe/bounswe2026group1/pull/238): [Web] Fix failing tests after expired JWT logout changes
-        - Updated ReportPanel vote-while-logged-out assertion to expect navigation to /login instead of an error message - [ReportPanel.test.jsx](https://github.com/bounswe/bounswe2026group1/blob/main/frontend/src/components/ReportPanel.test.jsx), [CreateReportPanel.test.jsx](https://github.com/bounswe/bounswe2026group1/blob/main/frontend/src/components/CreateReportPanel.test.jsx)
-    - [PR #236](https://github.com/bounswe/bounswe2026group1/pull/236): [Backend] Fix wheelchair route missing due to geometry_format not set in ORS request
-        - No tests
-    - [PR #234](https://github.com/bounswe/bounswe2026group1/pull/234): [Web] Fix 403 on report submission due to expired JWT not being detected
-        - Tested locally
-    - [PR #227](https://github.com/bounswe/bounswe2026group1/pull/227): [DevOps] Auto-assign Start Date, Target Date, Size, and Estimate for Project Issues
-        - No tests required
-    - [PR #225](https://github.com/bounswe/bounswe2026group1/pull/225): [DevOps] Fix Deploy Script to Force-Sync With main Branch
-        - Tested manually on the remote machine
-    - [PR #223](https://github.com/bounswe/bounswe2026group1/pull/223): [Web] Fix API Header Merge to Preserve Auth and API Key Headers
-        - Tested locally
-    - [PR #212](https://github.com/bounswe/bounswe2026group1/pull/212): [DevOps/Backend] Fix deploy git pull and configurable CORS origins
-        - Tested locally
-    - [PR #210](https://github.com/bounswe/bounswe2026group1/pull/210): [Backend] Fix APP_SERVER_URL docker-compose variable syntax
-        - No tests
-    - [PR #209](https://github.com/bounswe/bounswe2026group1/pull/209): [Backend] Fix Swagger HTTPS server URL
-        - Tested manually on the remote machine
-    - [PR #207](https://github.com/bounswe/bounswe2026group1/pull/207): [DevOps] Build backend Docker image on CI and deploy pre-built image to droplet
-        - Verified via successful CI run
-    - [PR #205](https://github.com/bounswe/bounswe2026group1/pull/205): [Backend] Disable API Key For the MVP
-        - Tested locally
-    - [PR #202](https://github.com/bounswe/bounswe2026group1/pull/202): [Backend] Expose userVote in report API responses
-        - Added `getAll_withAuthenticatedUser_returnsUserVote` service test verifying that `ReportResponse.userVote` is populated from the current user's vote tuples - [ReportServiceTest.java](https://github.com/bounswe/bounswe2026group1/blob/main/backend/src/test/java/com/bounswe2026group1/backend/service/ReportServiceTest.java)
-    - [PR #193](https://github.com/bounswe/bounswe2026group1/pull/193): [DevOps][Backend] Fix Swagger UI HTTPS Request URLs Behind Nginx Reverse Proxy
-        - Tested manually on the remote machine
-    - [PR #191](https://github.com/bounswe/bounswe2026group1/pull/191): [DevOps] Set Up CI/CD Auto-Deploy on Merge to Main
-        - Verified by successful CI run
-    - [PR #189](https://github.com/bounswe/bounswe2026group1/pull/189): [DevOps] Deploy Backend API
-        - Tested manually on the remote machine
-    - [PR #184](https://github.com/bounswe/bounswe2026group1/pull/184): [Mobile] Embed API Key In Mobile App Requests
-        - Tested locally
-    - [PR #183](https://github.com/bounswe/bounswe2026group1/pull/183): [Web] Embed API Key In Web App Requests
-        - Tested locally
-    - [PR #173](https://github.com/bounswe/bounswe2026group1/pull/173): [Backend] Increase Obstacle Path Buffer From 5m to 10m
-        - No tests required
-    - [PR #171](https://github.com/bounswe/bounswe2026group1/pull/171): [Web] Ask and Render Routes From Backend with Right-Click
-        - Added a full CreateReportPanel component test suite covering rendering, category selection, form validation (missing location/category/description), close/cancel handlers, and successful submission - [CreateReportPanel.test.jsx](https://github.com/bounswe/bounswe2026group1/blob/main/frontend/src/components/CreateReportPanel.test.jsx), [ReportPanel.test.jsx](https://github.com/bounswe/bounswe2026group1/blob/main/frontend/src/components/ReportPanel.test.jsx)
-    - [PR #169](https://github.com/bounswe/bounswe2026group1/pull/169): [Web] Center map on user's GPS location on load
-    - [PR #158](https://github.com/bounswe/bounswe2026group1/pull/158): [DevOps][Bug] Fix BackendApplicationTests Fails
-    - [PR #124](https://github.com/bounswe/bounswe2026group1/pull/124): [Backend] Add Swagger API Documentation to Backend
-        - No tests required
-    - [PR #122](https://github.com/bounswe/bounswe2026group1/pull/122): [Backend] Add Request and Response Logging to Controllers
-        - Tested locally
-    - [PR #114](https://github.com/bounswe/bounswe2026group1/pull/114): [Backend] Add CORS Configuration to Allow Frontend and Mobile Web Requests
-        - Tested locally
-    - [PR #110](https://github.com/bounswe/bounswe2026group1/pull/110): [Backend] Configure public and protected endpoint access rules
-        - Tested locally
-    - [PR #104](https://github.com/bounswe/bounswe2026group1/pull/104): [Backend] Add seed data script for local development
-        - No tests required
-    - [PR #85](https://github.com/bounswe/bounswe2026group1/pull/85): [Backend] Set Up Postman Collection
-        - No tests required
-    - [PR #82](https://github.com/bounswe/bounswe2026group1/pull/82): Add CRUD implementation for Reports
-        - Added the initial ReportService unit test suite covering getAll, getById (found/not-found), create (valid/invalid user), update, and delete (existing/non-existing) - [ReportServiceTest.java](https://github.com/bounswe/bounswe2026group1/blob/main/backend/src/test/java/com/bounswe2026group1/backend/service/ReportServiceTest.java)
-    - [PR #61](https://github.com/bounswe/bounswe2026group1/pull/61): Add Initial Files for Spring Backend
-        - Created the initial `contextLoads` smoke test verifying the Spring application context boots cleanly - [BackendApplicationTests.java](https://github.com/bounswe/bounswe2026group1/blob/main/backend/src/test/java/com/bounswe2026group1/backend/BackendApplicationTests.java)
+- [#115](https://github.com/bounswe/bounswe2026group1/pull/115): [Backend] Add Route Entity And Data Layer — Added Route entity with travelMode enum and RouteRepository to establish the foundational data layer for map routing. Includes a database table creation SQL script and a DataJpaTest to verify correct persistence.
+
+    - RouteRepositoryTest — Verifies correct persistence of Route entities via Spring Data JPA. ([Test file](https://github.com/bounswe/bounswe2026group1/pull/115/files))
+
+- [#139](https://github.com/bounswe/bounswe2026group1/pull/139): [Backend] Integrate OpenRouteService & Multimodal Accessibility Routing — Backend calls ORS for route geometry, turn-by-turn steps, and wheelchair options. Returns multiple route options: normal walking, wheelchair (crowd-aware avoid polygons), and wheelchair with optional community waypoints when positive reports exist along the corridor. Conflict resolution: resolved merge conflicts in SecurityConfig (CORS/Swagger vs. local routing changes), removed redundant JWT ignore paths, and added GlobalExceptionHandler for RoutingException returning clean 400/503 error responses.
+
+    - AccessibilityFilterServiceTest — Unit tests verifying accessibility scoring logic against mocked report data. ([Test file](https://github.com/bounswe/bounswe2026group1/pull/139/files))
 
 5. **Additional Information**
    - Authored the mapping API comparative research that directly informed the team's decision to adopt OpenRouteService, enabling accessible wheelchair routing with avoid-polygon support — a critical architectural choice for the MVP demo.
