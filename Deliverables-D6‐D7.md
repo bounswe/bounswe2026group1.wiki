@@ -382,6 +382,9 @@ Before transitioning into the coding phases for our milestones, we utilized Use 
 
 5. **Additional Information**
     - Wrote the automation that auto-assigns Start Date / Target Date / Size / Estimate for project issues ([#227](https://github.com/bounswe/bounswe2026group1/pull/227)), reducing manual project-board overhead for the whole team.
+    - Presenter for intro and outro of our demo
+    - Also worked to ensure everybody could run the code by checking maven or build errors.
+
 
 ---
 ## Burak Altunay (Backend)
