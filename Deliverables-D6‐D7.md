@@ -423,7 +423,7 @@ Before transitioning into the coding phases for our milestones, we utilized Use 
     - **Code-Related:**
         - [Issue #59](https://github.com/bounswe/bounswe2026group1/issues/59): Implementation of the Fundamentals of Report Class and Media Uploading System. This was a critical foundational task that set up the architecture for how reports store data and accept multipart media attachments.
         - [Issue #77](https://github.com/bounswe/bounswe2026group1/issues/77): Create report entity. Handled the complex data modeling, constraints, and cascading relationships for the core Report object so the rest of the team could begin building features on top of it.
-        - [Issue #80](https://github.com/bounswe/bounswe2026group1/issues/80): Implement report verification endpoint.
+        - [Issue #80](https://github.com/bounswe/bounswe2026group1/issues/80): Authored the logic that dynamically calculates the voting thresholds required to automatically filter out invalid community reports.
     - **Non-Code-Related:**
         - Media Storage Technical Spike: Researched and evaluated different cloud storage providers (Firebase vs. AWS) for handling our media uploads, presenting the findings to the team to finalize our architecture before implementing Issue #59.
         - [Issue #39](https://github.com/bounswe/bounswe2026group1/issues/39): Verify/Unverify Report Scenario. Mapped out the step-by-step UML interactions between the user, frontend, and backend required to successfully engineer the community voting architecture
@@ -434,8 +434,8 @@ Before transitioning into the coding phases for our milestones, we utilized Use 
     - [PR #109](https://github.com/bounswe/bounswe2026group1/pull/109): Integrated the file upload capabilities into the backend architecture, exposing the necessary endpoints for the mobile and web clients.
     - [PR #81](https://github.com/bounswe/bounswe2026group1/pull/81): Mapped the primary Java objects to the database, establishing the one-to-many relationships necessary for multiple media files per report.
 5. **Additional Information**
-    - I actively participated all the lab sessions and meetings and I actively participated in all meetings and lab sessions, expressed my opinions, and contributed to the planning process. I initiated discussions by presenting my own reasoning.
-    - I highly contributed the documentation processes.
+    - Actively participated in all lab sessions and weekly meetings, consistently initiating discussions, presenting architectural reasoning, and contributing heavily to the sprint planning process.
+    - Served as one of the primary contributor to the project's documentation, ensuring UML diagrams and requirements were kept strictly up-to-date.
 
 ## Mustafa Aytekin (Frontend)
 
