@@ -19,6 +19,7 @@
 
 # MVP Deliverables
 * [Deliverables D1-D5](wiki/Deliverables-D1‐D5)
+* [Deliverables D6-D7](wiki/Deliverables-D6‐D7)
 
 # Lab Reports
 * [Lab 1 Report (12/02/2026)](https://github.com/bounswe/bounswe2026group1/wiki/Lab-1)
