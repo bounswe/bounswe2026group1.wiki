@@ -50,7 +50,10 @@ The overall reception of our MVP application and the demo presentation was highl
 | Milestone Review                  | ✅ | Milestone review report was written                                                                                                                                                      |
 | Individual Contribution Reports   | ✅ | One per team member, contribution reports were written                                                                                                                                   |
 
-[Reflection]
+The delivery of this milestone represents a significant step forward, as all core architectural components—Backend, Web, and Mobile—are now fully synchronized and operational. The most critical achievement was the successful implementation of our crowdsourced data ecosystem, which seamlessly blends third-party ORS data with our user-generated reports. This system robustly handles both positive reports (e.g., functional ramps, accessible paths) to uncover new accessible routes, and negative reports (e.g., physical obstacles, broken pavements) to help users avoid hazards.
+
+With the MVP successfully released and the core technical requirements met, our focus now shifts to refining the platform. Based on the valuable feedback gathered during our MVP demo, our primary goal leading up to the final milestone is to implement the features outlined in our action items. We are strongly committed to enhancing the overall usability and user experience (UX) of both the Mobile and Web applications to make them more intuitive for all users. The solid, modular infrastructure we established in this phase will smoothly facilitate the integration of these upcoming improvements—such as user education tutorials, personalized routing, gamification, report resolution mechanisms, and notification systems—ensuring a highly polished and impactful final product.
+
 
 ## D6.3 Requirements
 
