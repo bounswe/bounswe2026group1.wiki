@@ -14,7 +14,7 @@ During this milestone phase, the team made several key strategic decisions:
 * **Infrastructure and Cloud Services:** We chose Digital Ocean Droplets for server hosting and AWS S3 for scalable data storage. These services were selected to balance high performance and reliability with cost-effectiveness, specifically leveraging student benefits to maintain a sustainable development environment.
 * **Inclusivity and Global Scope:** Our target audience is not limited strictly to individuals with disabilities; we designed Mapcess for everyone and the entire world. By not restricting the application to specific regions or user types, we have enabled global routing and reporting support, ensuring that any user, anywhere, can contribute to and benefit from the map.
 * **Routing Mode Prioritization:** To ensure the highest quality in core logic, we focused exclusively on pedestrian mode for the MVP. Routing for cars or public transportation was intentionally excluded from this stage to perfect the walking-based accessibility algorithms.
-
+---
 #### Summary of feedback and reflections
 The overall reception of our MVP application and the demo presentation was highly positive. As a team, we are proud of the progress we have made so far and are highly motivated to build upon this foundation using the valuable feedback we received.
 
