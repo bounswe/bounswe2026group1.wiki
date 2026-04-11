@@ -402,6 +402,40 @@ Before transitioning into the coding phases for our milestones, we utilized Use 
    - I attended all the other teams' demos and took comprehensive notes, which I subsequently shared with my team. This observation process allowed us to refine our own demo by learning from best practices, avoid common pitfalls, and benchmark our project's progress and features against other teams in the cohort.
    - I have been taking an active role in facilitating internal team communication and managing the distribution of tasks. By ensuring a clear workflow and maintaining alignment between different sub-teams (Backend, Web, and Mobile), I helped the team stay focused and meet all milestone objectives efficiently.
 
+--- 
+## Mücahit Şimşek (Backend)
+
+1. **Responsibilities:**
+    - Designing and implementing the core backend database entities (Report, Media, Location) that serve as the foundation for the application.
+    - Leading the research, architecture, and implementation of the media storage and upload services.
+    - Developing the community consensus mechanism by building the Verify/Unverify logic for accessibility reports.
+    - Maintaining clean, optimized Java/Spring Boot code for all assigned backend tasks.
+    - Reviewing the PR's and ensuring system works as intended by testing manually.
+2. **Main Contributions:**
+    - Built the foundational Report, Media, and Location models, mapping them correctly to the PostgreSQL database and establishing the necessary foreign key relationships.
+    - Successfully implemented the complete Media Upload Service, allowing users to attach real-world visual evidence to their accessibility reports.
+    - Developed the backend verification engine, writing the logic that tallies user votes (agrees/disagrees) to determine if a report is verified, pending, or rejected by the community.
+    - Participated almost all documentation process including MVP and planning phase.
+    - Authored the team's official Pull Request template, standardizing the code review process and enforcing strict merging guidelines for all 8 developers.
+   
+3. **Significant Issues (Top 3 per category):**
+    - **Code-Related:**
+        - [Issue #59](https://github.com/bounswe/bounswe2026group1/issues/59): Implementation of the Fundamentals of Report Class and Media Uploading System. This was a critical foundational task that set up the architecture for how reports store data and accept multipart media attachments.
+        - [Issue #77](https://github.com/bounswe/bounswe2026group1/issues/77): Create report entity. Handled the complex data modeling, constraints, and cascading relationships for the core Report object so the rest of the team could begin building features on top of it.
+        - [Issue #80](https://github.com/bounswe/bounswe2026group1/issues/80): Implement report verification endpoint.
+    - **Non-Code-Related:**
+        - Media Storage Technical Spike: Researched and evaluated different cloud storage providers (Firebase vs. AWS) for handling our media uploads, presenting the findings to the team to finalize our architecture before implementing Issue #59.
+        - [Issue #39](https://github.com/bounswe/bounswe2026group1/issues/39): Verify/Unverify Report Scenario. Mapped out the step-by-step UML interactions between the user, frontend, and backend required to successfully engineer the community voting architecture
+        - [Issue #52](https://github.com/bounswe/bounswe2026group1/issues/52): Pull Request Template for Repository. Created the standardized documentation template that the entire team used to track changes, ensure code quality, and prevent broken features from being merged.
+
+4. **Pull Requests:**
+    - [PR #156](https://github.com/bounswe/bounswe2026group1/pull/156): Merged the core backend functionality allowing the community to validate or reject accessibility reports based on dynamic voting thresholds.
+    - [PR #109](https://github.com/bounswe/bounswe2026group1/pull/109): Integrated the file upload capabilities into the backend architecture, exposing the necessary endpoints for the mobile and web clients.
+    - [PR #81](https://github.com/bounswe/bounswe2026group1/pull/81): Mapped the primary Java objects to the database, establishing the one-to-many relationships necessary for multiple media files per report.
+5. **Additional Information**
+    - I actively participated all the lab sessions and meetings and I actively participated in all meetings and lab sessions, expressed my opinions, and contributed to the planning process. I initiated discussions by presenting my own reasoning.
+    - I highly contributed the documentation processes.
+
 ## Mustafa Aytekin (Frontend)
 
 1. **Responsibilities:**
