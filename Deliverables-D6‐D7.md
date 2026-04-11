@@ -34,7 +34,7 @@ The overall reception of our MVP application and the demo presentation was highl
 
 | Deliverable                          | Status | Link                                                                                                                                                                                     |
 |--------------------------------------|---|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Deployed backend API on DigitalOcean | ✅ | [api.mapcess.live](https://api.mapcess.live)                                                                                                                                             |
+| API Documentation with Swagger | ✅ | [api.mapcess.live](https://api.mapcess.live/swagger-ui/index.html)                                                                                                                                             |
 | Deployed Application             | ✅ | [www.mapcess.live](https://www.mapcess.live)                                                                                                                                             |
 | MVP Release                          | ✅ | The first integrated [release](https://github.com/bounswe/bounswe2026group1/releases/tag/mvp-milestone) of the Mapcess platform, encompassing core features for early users and testing. |
 | Test Plan                            | ✅ | [Test Plan wiki](https://github.com/bounswe/bounswe2026group1/wiki/Test-Plan)                                                                                                            |
