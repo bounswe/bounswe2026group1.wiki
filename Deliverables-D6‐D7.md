@@ -59,8 +59,9 @@ The overall reception of our MVP application and the demo presentation was highl
 ## D6.4 Testing
 
 ### D6.4.1 Test Plan & Strategy
+### Overview
 
-[Description]
+Mapcess follows a multi-layered testing strategy covering all three application components — **Backend API** (Spring Boot/Java), **Web App** (React/Vite), and **Mobile App** (Flutter/Dart). Each layer applies test techniques appropriate to its technology stack, with an emphasis on unit and integration testing of business-critical paths.
 
 ### D6.4.2 Test Execution Reports
 
