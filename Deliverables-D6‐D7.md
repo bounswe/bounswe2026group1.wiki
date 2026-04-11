@@ -327,7 +327,46 @@ Workload distribution was managed using a Work Breakdown Structure (WBS), where 
     - Wrote the automation that auto-assigns Start Date / Target Date / Size / Estimate for project issues ([#227](https://github.com/bounswe/bounswe2026group1/pull/227)), reducing manual project-board overhead for the whole team.
 
 ---
+## Burak Altunay (Backend)
 
+1. **Responsibilities:**
+   - Designing and implementing the backend routing feature, including the Route data model, external API integration, and REST endpoint for accessibility-aware route options.
+   - Conducting research on mapping and routing service providers to determine the best fit for accessibility-related requirements.
+   - Evaluating third-party routing APIs (Google Maps, Mapbox, HERE, OpenRouteService) for accessibility data quality, cost, and scalability.
+   - Implementing accessibility-aware route scoring logic by integrating community-reported obstacle and waypoint data into route computation.
+   - Exposing and documenting RESTful endpoints for route options, ensuring correct persistence and error handling across the routing service layer.
+
+2. **Main Contributions:**
+   - Integrated OpenRouteService (ORS) to compute route geometry and turn-by-turn navigation, returning multiple route options (normal walking, wheelchair, community-waypoint-enhanced).
+   - Exposed a REST endpoint accepting start/end coordinates and accessibility preferences, returning ranked route options.
+   - Researched and compared mapping APIs (Google Maps, Mapbox, HERE, OpenStreetMap/ORS) for accessibility data quality, routing capabilities, cost, and scalability.
+   - Contributed to use case documentation for Web Reporting and Guest User scenarios on the project Wiki.
+   - Contributed to the sequence diagram documenting the Delete/Modify Report flow for system architecture documentation.
+
+3. **Significant Issues (Top 3 per category):**
+   - **Code-Related:**
+     - [#93](https://github.com/bounswe/bounswe2026group1/issues/93): Created the `Route` entity and supporting data model representing navigable paths between two locations as the foundational routing data layer.
+     - [#94](https://github.com/bounswe/bounswe2026group1/issues/94): Integrated OpenRouteService (ORS) to handle external path computation between geographic coordinates.
+     - [#96](https://github.com/bounswe/bounswe2026group1/issues/96): Exposed a REST endpoint accepting start/end positions and accessibility preferences, returning multiple ranked route options.
+   - **Non-Code-Related:**
+     - [#56](https://github.com/bounswe/bounswe2026group1/issues/56): Conducted comparative analysis of major mapping/routing APIs (Google Maps, Mapbox, HERE, OSM) evaluating accessibility data depth, routing capabilities, cost, and scalability.
+     - [#27](https://github.com/bounswe/bounswe2026group1/issues/27): Expanded use case repository by adding detailed scenarios for the Web Reporting feature and Guest User experience to the project Wiki.
+     - [#34](https://github.com/bounswe/bounswe2026group1/issues/34): Created a sequence diagram visualizing the Delete/Modify Report scenario flow to document frontend-backend-database interactions.
+
+4. **Pull Requests:**
+   - [#115](https://github.com/bounswe/bounswe2026group1/pull/115): **[Backend] Add Route Entity And Data Layer** — Added `Route` entity with `travelMode` enum and `RouteRepository` to establish the foundational data layer for map routing. Includes a database table creation SQL script and a `DataJpaTest` to verify correct persistence.
+     - `RouteRepositoryTest` — Verifies correct persistence of `Route` entities via Spring Data JPA. ([Test file](https://github.com/bounswe/bounswe2026group1/pull/115/files))
+   - [#139](https://github.com/bounswe/bounswe2026group1/pull/139): **[Backend] Integrate OpenRouteService & Multimodal Accessibility Routing** — Backend calls ORS for route geometry, turn-by-turn steps, and wheelchair options. Returns multiple route options: normal walking, wheelchair (crowd-aware avoid polygons), and wheelchair with optional community waypoints when positive reports exist along the corridor. Conflict resolution: resolved merge conflicts in `SecurityConfig` (CORS/Swagger vs. local routing changes), removed redundant JWT ignore paths, and added `GlobalExceptionHandler` for `RoutingException` returning clean 400/503 error responses.
+     - `AccessibilityFilterServiceTest` — Unit tests verifying accessibility scoring logic against mocked report data. ([Test file](https://github.com/bounswe/bounswe2026group1/pull/139/files))
+
+5. **Additional Information**
+   - Authored the mapping API comparative research that directly informed the team's decision to adopt OpenRouteService, enabling accessible wheelchair routing with avoid-polygon support — a critical architectural choice for the MVP demo.
+   - Attended all weekly team meetings and took notes during sessions to ensure accurate records of decisions and action items.
+   - Served as the timekeeper during the MVP demo.
+   - Helped organize weekly meeting agendas and facilitated team discussions throughout the milestone.
+   - Contributed to non-code project artifacts including use case scenarios, sequence diagrams, and Wiki documentation.
+
+---
 ## Alaaddin Eren Namlı (Backend & DevOps)
 
 1. **Responsibilities:**
