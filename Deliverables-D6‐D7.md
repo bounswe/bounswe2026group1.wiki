@@ -65,7 +65,7 @@ Mapcess follows a multi-layered testing strategy covering all three application 
 
 ---
 
-### Backend API (Spring Boot)
+#### Backend API (Spring Boot)
 
 **Framework:** JUnit 5 + Mockito + Spring MockMvc (`maven-surefire-plugin`)
 
@@ -93,6 +93,47 @@ Mapcess follows a multi-layered testing strategy covering all three application 
 
 ---
 
+
+#### Web App (React + Vite)
+
+**Framework:** Vitest + React Testing Library + jsdom
+
+**Test strategy:** Component and unit tests colocated with source files (`*.test.js` / `*.test.jsx`). Tests run in a jsdom browser simulation; network calls are mocked via `vi.fn()` / `vi.mock()`.
+
+**Scope of coverage:**
+
+| Test file | What is tested |
+|---|---|
+| `Login.test.jsx` | Rendering, password visibility toggle, form input behaviour |
+| `Signup.test.jsx` | Rendering, form inputs, validation (empty fields, weak password, terms not accepted) |
+| `Home.test.jsx` | Location search bar — suggestions, debounce threshold, error states, keyboard shortcuts (Escape) |
+| `ReportPanel.test.jsx` | Report detail rendering, agree/disagree voting, follow toggle, comment deletion |
+| `CreateReportPanel.test.jsx` | Rendering, category selection, form validation (no location / no category / no description), cancel callback |
+| `AuthContext.test.jsx` | Initial auth state from localStorage, `login()` / `logout()` state and persistence |
+| `authService.test.js` | `loginUser` and `registerUser` — API call construction, response mapping, error propagation |
+| `sseClient.test.js` | EventSource creation, connection lifecycle, all SSE event types (report-updated, media-added, report-created, report-deleted) |
+| `useSseSync.test.js` | `applyReportUpdatedToCache` — field updates, status mapping, no-op on non-matching IDs |
+
+**Test execution:** `npm test` (or `npx vitest run`) generates a JUnit XML and a self-contained HTML report at `frontend/test-results/report.html`.
+
+---
+
+#### Mobile App (Flutter)
+
+**Framework:** `flutter_test` (Dart VM + widget test runner)
+
+**Test strategy:** Unit tests for model/parsing logic (`sse_event_test.dart`) and widget tests for UI component behaviour (`widget_test.dart`). Shared preferences are mocked via `SharedPreferences.setMockInitialValues({})`.
+
+**Scope of coverage:**
+
+| Test file | What is tested |
+|---|---|
+| `sse_event_test.dart` | `SseEvent.tryParse` — all event types (REPORT_UPDATED, MEDIA_ADDED, REPORT_CREATED, REPORT_DELETED), malformed JSON returns null, missing optional fields, `toString` output |
+| `widget_test.dart` | App smoke test (widget tree renders), `ApiException` message mapping (401, 409, 500, backend message precedence), Login/Register validation (empty fields, password requirements, terms not accepted) |
+
+**Test execution:** `flutter test --reporter=json` produces JUnit XML and the HTML report at `mobile/test-results/report.html`.
+
+---
 
 
 ### D6.4.2 Test Execution Reports
