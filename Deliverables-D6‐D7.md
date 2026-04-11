@@ -420,7 +420,7 @@ Workload distribution was managed using a Work Breakdown Structure (WBS), where 
    - I attended all the other teams' demos and took comprehensive notes, which I subsequently shared with my team. This observation process allowed us to refine our own demo by learning from best practices, avoid common pitfalls, and benchmark our project's progress and features against other teams in the cohort.
    - I have been taking an active role in facilitating internal team communication and managing the distribution of tasks. By ensuring a clear workflow and maintaining alignment between different sub-teams (Backend, Web, and Mobile), I helped the team stay focused and meet all milestone objectives efficiently.
 
-## Mustafa Aytekin (Frontend & Backend)
+## Mustafa Aytekin (Frontend)
 
 1. **Responsibilities:**
     - Designing and implementing web frontend components for ReportPanel, CreateReportPanel, and Navbar
