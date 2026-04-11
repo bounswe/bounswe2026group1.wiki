@@ -266,8 +266,8 @@ Workload distribution was managed using a Work Breakdown Structure (WBS), where 
 
 **4. Links and Documentation**
 
-* **Detailed Project Plan & GitHub Project Board:** `[https://github.com/orgs/bounswe/projects/144]`
-* **Meeting Reports Archive:** `[https://github.com/bounswe/bounswe2026group1/wiki#-weekly-meetings]`
+* **Detailed Project Plan & GitHub Project Board:** (https://github.com/orgs/bounswe/projects/144)
+* **Meeting Reports Archive:** (https://github.com/bounswe/bounswe2026group1/wiki#-weekly-meetings)
 
 **Appendix (Screenshots):**
 *<img width="1918" height="814" alt="Ekran görüntüsü 2026-04-11 201324" src="https://github.com/user-attachments/assets/ebbff54a-9a92-4802-b976-8f37228573c6" />
