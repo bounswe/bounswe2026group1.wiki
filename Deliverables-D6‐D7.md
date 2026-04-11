@@ -251,20 +251,20 @@ Mapcess follows a multi-layered testing strategy covering all three application 
    
 3. **Significant Issues (Top 3 per category):**
     - **Code-Related:**
-        - [#186](https://github.com/bounswe/bounswe2026group1/issues/186): Deploying the API on the web. This included creating a DigitalOcean droplet, using Docker image, writing the necessary nginx configs and .env variables. It also involved getting a domain and adding it to the DNS.
-        - [#251](https://github.com/bounswe/bounswe2026group1/issues/251): Implementing the SSE stream for real-time updates. This involved creating a new service to manage client subscriptions, modifying the report creation and verification logic to broadcast events, and updating the frontend to listen for these events and update the map accordingly.
-        - [#152](https://github.com/bounswe/bounswe2026group1/issues/152): Adds the RAMP report so users can add ramps that are non-existent on OSM data.
+        - [Issue #186](https://github.com/bounswe/bounswe2026group1/issues/186): Deploying the API on the web. This included creating a DigitalOcean droplet, using Docker image, writing the necessary nginx configs and .env variables. It also involved getting a domain and adding it to the DNS.
+        - [Issue #251](https://github.com/bounswe/bounswe2026group1/issues/251): Implementing the SSE stream for real-time updates. This involved creating a new service to manage client subscriptions, modifying the report creation and verification logic to broadcast events, and updating the frontend to listen for these events and update the map accordingly.
+        - [Issue #152](https://github.com/bounswe/bounswe2026group1/issues/152): Adds the RAMP report so users can add ramps that are non-existent on OSM data.
     - **Non-Code-Related:**
-        - [#123](https://github.com/bounswe/bounswe2026group1/issues/123): Suggested disabling direct pushed to main.
-        - [#28](https://github.com/bounswe/bounswe2026group1/issues/28): Finalized the use case diagram for the MVP features, ensuring that all user interactions and system functionalities are accurately represented.
-        - [#14](https://github.com/bounswe/bounswe2026group1/issues/14): Created a scenario and a wiki page for the report verification feature in web app, detailing the user journey from clicking on a report to verifying it, and ensuring that the scenario covers all relevant edge cases and user interactions.
+        - [Issue #123](https://github.com/bounswe/bounswe2026group1/issues/123): Suggested disabling direct pushed to main.
+        - [Issue #28](https://github.com/bounswe/bounswe2026group1/issues/28): Finalized the use case diagram for the MVP features, ensuring that all user interactions and system functionalities are accurately represented.
+        - [Issue #14](https://github.com/bounswe/bounswe2026group1/issues/14): Created a scenario and a wiki page for the report verification feature in web app, detailing the user journey from clicking on a report to verifying it, and ensuring that the scenario covers all relevant edge cases and user interactions.
 
 4. **Pull Requests:**
-    - [#155](https://github.com/bounswe/bounswe2026group1/pull/155): [Backend] Add Positive Report Type: Ramp - Introduced the positive-routing pipeline.
+    - [PR #155](https://github.com/bounswe/bounswe2026group1/pull/155): [Backend] Add Positive Report Type: Ramp - Introduced the positive-routing pipeline.
         - Live integration test hitting the real ORS service to verify wheelchair + ramp-assisted routing end-to-end 
-    - [#256](https://github.com/bounswe/bounswe2026group1/pull/256): [Backend] Implement SSE stream for report and media updates - built the Server-Sent Events pipeline broadcasting report create/delete/verify and media upload events to all connected clients in real time.
+    - [PR #256](https://github.com/bounswe/bounswe2026group1/pull/256): [Backend] Implement SSE stream for report and media updates - built the Server-Sent Events pipeline broadcasting report create/delete/verify and media upload events to all connected clients in real time.
         - Unit tests for the public SSE emitter service (subscription lifecycle, broadcast fan-out)
-    - [#242](https://github.com/bounswe/bounswe2026group1/pull/242): [Web] Add location search bar to center the map - implemented the Nominatim-backed location search bar that recenters the Leaflet map on the selected result.
+    - [PR #242](https://github.com/bounswe/bounswe2026group1/pull/242): [Web] Add location search bar to center the map - implemented the Nominatim-backed location search bar that recenters the Leaflet map on the selected result.
         - Component tests covering the search bar input, result rendering, and map-recentering behavior
 5. **Additional Information**
     - Wrote the automation that auto-assigns Start Date / Target Date / Size / Estimate for project issues ([#227](https://github.com/bounswe/bounswe2026group1/pull/227)), reducing manual project-board overhead for the whole team.
