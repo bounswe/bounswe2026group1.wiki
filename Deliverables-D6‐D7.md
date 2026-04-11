@@ -32,7 +32,7 @@ The overall reception of our MVP application and the demo presentation was highl
 
 ## D6.2 Deliverables
 
-| Deliverable                          | Status | Link                                                                                                                                                                                     |
+| Deliverable                          | Status | Link and Description                                                                                                                                                                                     |
 |--------------------------------------|---|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | API Documentation with Swagger | ✅ | [api.mapcess.live](https://api.mapcess.live/swagger-ui/index.html)                                                                                                                                             |
 | Deployed Application             | ✅ | [www.mapcess.live](https://www.mapcess.live)                                                                                                                                             |
