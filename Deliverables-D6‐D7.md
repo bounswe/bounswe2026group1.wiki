@@ -222,28 +222,6 @@ Mapcess follows a multi-layered testing strategy covering all three application 
 
 ## D6.5 Planning and Team Process
 
-- **Backend API:** [index.html](https://github.com/user-attachments/files/26646017/index.html) | [junit.xml](https://github.com/user-attachments/files/26646019/junit.xml)
-   - Clean HTML Format: [index.html](https://github.com/user-attachments/files/26646227/index.html)
-
-- **Web App:** [index.html](https://github.com/user-attachments/files/26645981/index.html) | [junit.xml](https://github.com/user-attachments/files/26645985/junit.xml)
-- **Mobile App:** [index.html](https://github.com/user-attachments/files/26646015/index.html) | [junit.xml](https://github.com/user-attachments/files/26646016/junit.xml)
-
-### D6.4.3 Impact Analysis
-
-- **Coverage:** The backend test suite covers all active controllers and major service classes across four packages: `controller` 14/14 (100%), `service` 42/43 (97.7%), `repository` 1/1 (100%), and root context load 1/1 (100%). The one skipped service test (`RouteServiceLiveOrsIntegrationTest`) is an optional live integration test that requires a real ORS API key and does not represent a gap in functional coverage. On the web, 92 unit and component tests pass across all 9 active test files; the 4 `system-err` entries are jsdom environment artefacts and do not represent test logic failures. All 16 mobile tests pass, covering the SSE event parsing model and core authentication UI widgets.
-
-- **Bug Detection:**
-  1. **[#157](https://github.com/bounswe/bounswe2026group1/issues/157)** (`BackendApplicationTests`) — CI test context failed because `application-test.properties` lacked stub AWS property values. Fixed by adding dummy values.
-  2. **[#133](https://github.com/bounswe/bounswe2026group1/issues/133)** (`SocialAuthButtons.test.jsx`, `Login.test.jsx`, `Signup.test.jsx`) — Five tests failed after Google/Apple auth buttons were removed without cleaning up the assertions. Stale tests were commented out.
-  3. **[#244](https://github.com/bounswe/bounswe2026group1/issues/244)** (`OrsRoutingClientTest`) — ORS routing client hard-coded `encodedpolyline` format but ORS returns GeoJSON by default. Seven tests were added covering both geometry response shapes.
-  4. **[#352](https://github.com/bounswe/bounswe2026group1/issues/352)** (`CreateReportPanel.test.jsx`, `ReportServiceTest`) — Ramp reports posted to the wrong endpoint, making them invisible to the routing system. Tests updated to assert new error messaging and the 400 response path.
-  5. **[#338](https://github.com/bounswe/bounswe2026group1/issues/338)** (`ReportPanel.test.jsx`) — Agree/disagree vote state not syncing across report cards. `onVoteChange` tests updated alongside the fix to assert correct state transitions.
-
-- **Readiness:** All three components build and their test suites pass in CI with no open failures blocking the current release candidate. The one skipped test (`RouteServiceLiveOrsIntegrationTest`) requires a live ORS API key and is tracked for manual verification before final deployment; `SocialAuthButtons` component tests are deferred until OAuth endpoints are provisioned.
-
-
-## D6.5 Planning and Team Process
-
 **1. Description of Team Organization and Management**
 Our team organized the project by dividing into functional sub-teams (Frontend, Backend, Mobile, and DevOps), with members taking on both primary and secondary roles to balance the workload and prevent bottlenecks. We managed the project by breaking the overall scope into distinct phases: Milestone 0 (Pre-Release), MVP Milestone, Milestone 2, and the Final Milestone. 
 
