@@ -25,6 +25,8 @@
 ### D6.4.2 Test Execution Reports
 
 - **Backend API:** [index.html](https://github.com/user-attachments/files/26646017/index.html) | [junit.xml](https://github.com/user-attachments/files/26646019/junit.xml)
+   - Clean HTML Format: [index.html](https://github.com/user-attachments/files/26646227/index.html)
+
 - **Web App:** [index.html](https://github.com/user-attachments/files/26645981/index.html) | [junit.xml](https://github.com/user-attachments/files/26645985/junit.xml)
 - **Mobile App:** [index.html](https://github.com/user-attachments/files/26646015/index.html) | [junit.xml](https://github.com/user-attachments/files/26646016/junit.xml)
 
