@@ -366,6 +366,7 @@ Before transitioning into the coding phases for our milestones, we utilized Use 
     - Dockerized the backend application, creating a Dockerfile and configuring the necessary environment for seamless deployment on DigitalOcean.
     - Created docker-compose configurations to manage multi-container applications, including the backend API, database, and frontend application for local development environment.
     - Created README documentation for the application, detailing the setup and usage instructions.
+    - Opened issues for Milestone 3 and Final Milestone
     - Tested the mobile app and frontend thoroughly on every iteration, ensuring it works
     - Among 123 PR's I authored 9 of them and reviewed 22 of them.
 3. **Significant Issues (Top 3 per category):**
