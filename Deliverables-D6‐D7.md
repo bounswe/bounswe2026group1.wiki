@@ -144,38 +144,12 @@ Mapcess follows a multi-layered testing strategy covering all three application 
 
 ### D6.4.3 Impact Analysis
 
-- **Coverage:**
-
-**Backend API**
-
-The test suite covers all active API controllers and all major service classes. The four test packages and their pass rates are:
-
-- `controller` — 14/14 (100%)
-- `service` — 42/43 (97.7%; 1 skipped due to missing `ORS_API_KEY` in CI)
-- `repository` — 1/1 (100%)
-- root (context load) — 1/1 (100%)
-
-The skipped test (`RouteServiceLiveOrsIntegrationTest`) is an optional live integration test that verifies ramp-assisted routing against the real OpenRouteService API. It is intentionally disabled in environments without the API key and does not represent a gap in functional coverage.
-
-**Web App**
-
-92 unit and component tests pass across all 9 active test files. The 4 `system-err` entries are test framework setup artefacts (typically jsdom environment warnings) and do not represent test logic failures. The `SocialAuthButtons` test file is temporarily commented out pending OAuth provider integration.
-
-**Mobile App**
-
-All 16 tests pass. Coverage spans the SSE event parsing model and the core authentication UI widgets (login, register).
-
----
+- **Coverage:** The backend test suite covers all active controllers and major service classes across four packages: `controller` 14/14 (100%), `service` 42/43 (97.7%), `repository` 1/1 (100%), and root context load 1/1 (100%). The one skipped service test (`RouteServiceLiveOrsIntegrationTest`) is an optional live integration test that requires a real ORS API key and does not represent a gap in functional coverage. On the web, 92 unit and component tests pass across all 9 active test files; the 4 `system-err` entries are jsdom environment artefacts and do not represent test logic failures. All 16 mobile tests pass, covering the SSE event parsing model and core authentication UI widgets.
 
 - **Bug Detection:**
   1.
   2.
-- **Readiness:**
-
-- All three components build and their test suites pass in CI.
-- No open test failures block the current release candidate.
-- The one skipped test (`RouteServiceLiveOrsIntegrationTest`) requires a live ORS API key and is tracked for manual verification before final deployment.
-- The `SocialAuthButtons` component tests are deferred until OAuth endpoints are provisioned.
+- **Readiness:** All three components build and their test suites pass in CI with no open failures blocking the current release candidate. The one skipped test (`RouteServiceLiveOrsIntegrationTest`) requires a live ORS API key and is tracked for manual verification before final deployment; `SocialAuthButtons` component tests are deferred until OAuth endpoints are provisioned.
 
 
 ## D6.5 Planning and Team Process
