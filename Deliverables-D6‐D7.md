@@ -549,7 +549,7 @@ Developed the mobile application from scratch based on custom Figma designs, ens
 Implemented Flutter widget tests to validate UI components and interactions. Performed extensive manual integration testing for mobile-backend communication. Improved team efficiency by actively identifying missing requirements and refining API contracts. Contributed to system stability and demo readiness through proactive debugging and cross-team communication.
 
 --- 
-### Yeldos (Frontend & DevOps)
+### Yeldos Urashev (Frontend & DevOps)
 
 **Responsibilities:**
 
