@@ -597,8 +597,8 @@ Implemented Flutter widget tests to validate UI components and interactions. Per
 - [PR #159 — \[Web\] Add Navbar and OpenStreetMap Integration](https://github.com/bounswe/bounswe2026group1/pull/159): Integrated Leaflet map with custom report markers and built the responsive top Navbar component.
   - Snapshot/render tests for Navbar — [frontend/src/components/Navbar.test.jsx]
 - [PR #275 — \[Web\] Add SSE listener and TanStack Query cache sync for live updates](https://github.com/bounswe/bounswe2026group1/pull/275): Full real-time update system — SSE client with exponential backoff, SSE context, TanStack Query hooks with polling fallback, and cache sync hook mounted at app root.
-  - [frontend/src/services/sseClient.test.js] — 145 lines covering EventSource lifecycle, reconnect timing, jitter, and all 5 event types
-  - [frontend/src/hooks/useSseSync.test.js] — 80 lines covering cache invalidation logic for each event type
+  - [frontend/src/services/sseClient.test.js] — covers EventSource lifecycle, reconnect timing, jitter, and all 5 event types
+  - [frontend/src/hooks/useSseSync.test.js] — covers cache invalidation logic for each event type
 - [PR #340 — \[Web\] Fix disagree button and standardize Community Consensus component](https://github.com/bounswe/bounswe2026group1/pull/340): Fixed vote button out-of-sync state by lifting vote state to the parent Home component and standardized the CommunityConsensus UI across all report types.
   - Updated ReportPanel.test.jsx to cover fixed disagree button interaction.
 
