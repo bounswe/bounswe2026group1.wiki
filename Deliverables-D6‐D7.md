@@ -145,6 +145,7 @@ Mapcess follows a multi-layered testing strategy covering all three application 
 ### D6.4.3 Impact Analysis
 
 - **Coverage:**
+
 **Backend API**
 
 The test suite covers all active API controllers and all major service classes. The four test packages and their pass rates are:
