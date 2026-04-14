@@ -29,7 +29,6 @@
 * [Lab 5 Report (12/03/2026)](https://github.com/bounswe/bounswe2026group1/wiki/Lab-5-Report)
 * [Lab 6 Report (26/03/2026)](https://github.com/bounswe/bounswe2026group1/wiki/Lab-6-Report)
 * [Lab 7 Report (02/04/2026)](https://github.com/bounswe/bounswe2026group1/wiki/Lab-7-Report) 
-* [Lab 7 Report (14/04/2026)](https://github.com/bounswe/bounswe2026group1/wiki/Lab-8-Report) 
 
 # Communication Plan
 * [Communication Plan](https://github.com/bounswe/bounswe2026group1/wiki/Communication-Plan)  
@@ -43,6 +42,7 @@
 * [Weekly Meeting 5 (22.03.2026)](https://github.com/bounswe/bounswe2026group1/wiki/Weekly-Meeting-5)
 * [Weekly Meeting 6 (28.03.2026)](https://github.com/bounswe/bounswe2026group1/wiki/Weekly-Meeting-6)
 * [Weekly Meeting 7 (03.04.2026)](https://github.com/bounswe/bounswe2026group1/wiki/Weekly-Meeting-7)
+* [Weekly Meeting 8 (14.04.2026)](https://github.com/bounswe/bounswe2026group1/wiki/Weekly-Meeting-8)
 
 # Sub-Group Meetings
 * [Frontend Meeting 1 (22.03.2026)](https://github.com/bounswe/bounswe2026group1/wiki/Frontend-Meeting-1)
