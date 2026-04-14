@@ -29,6 +29,7 @@
 * [Lab 5 Report (12/03/2026)](https://github.com/bounswe/bounswe2026group1/wiki/Lab-5-Report)
 * [Lab 6 Report (26/03/2026)](https://github.com/bounswe/bounswe2026group1/wiki/Lab-6-Report)
 * [Lab 7 Report (02/04/2026)](https://github.com/bounswe/bounswe2026group1/wiki/Lab-7-Report) 
+* [Lab 7 Report (14/04/2026)](https://github.com/bounswe/bounswe2026group1/wiki/Lab-8-Report) 
 
 # Communication Plan
 * [Communication Plan](https://github.com/bounswe/bounswe2026group1/wiki/Communication-Plan)  
