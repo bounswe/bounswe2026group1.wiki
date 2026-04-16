@@ -37,42 +37,7 @@ Leaflet (used in the React frontend) and `flutter_map` (used in the Flutter clie
 
 ### How will it be integrated?
 
-**Backend — `ReportResponse.java` and `RampReportResponse.java`**
-
-Add a `geometry` field serialised as a GeoJSON `Feature`:
-
-```json
-{
-  "type": "Feature",
-  "geometry": { "type": "Point", "coordinates": [29.0505, 41.0683] },
-  "properties": { "reportId": 42, "tag": "MISSING_RAMP", "status": "VERIFIED" }
-}
-```
-
-For `RampReport`, the entry and exit points become a `LineString`:
-
-```json
-{
-  "type": "LineString",
-  "coordinates": [[entryLon, entryLat], [exitLon, exitLat]]
-}
-```
-
-**Backend — `RouteResponse.java` and `OrsRoutingClient.java`**
-
-Replace the encoded polyline `geometry` string in `RouteResponse` with a GeoJSON `LineString`. `OrsRoutingClient` already reads the ORS `geometry` JSON node; instead of re-serialising it to a string, carry the typed geometry through to `RoutingDirectionsResult` and expose it directly.
-
-**Backend — report list endpoint**
-
-Add `GET /api/reports/geojson` (or respond to `Accept: application/geo+json`) returning a GeoJSON `FeatureCollection` wrapper around all report features.
-
-**Frontend — `Home.jsx`**
-
-Remove the custom `decodePolyline()` function. Render route geometry using Leaflet's `L.geoJSON()` directly. Update the `mapReport()` adapter in `reportService.js` to read `geometry.coordinates` instead of flat `latitude`/`longitude` fields.
-
-**Flutter — `report_model.dart` and `api_service.dart`**
-
-Update `ReportModel.fromJson()` to read `json['geometry']['coordinates'][1]` (latitude) and `[0]` (longitude). Update `getRoutes()` in `api_service.dart` to parse `LineString.coordinates` arrays for route polylines.
+- Replace custom polyline encoding/decoding with standard GeoJSON geometry across the API, frontend, and mobile app
 
 ---
 
@@ -116,30 +81,7 @@ The `Tag` enum values map naturally onto Schema.org's accessibility vocabulary:
 
 **Backend — `ReportController.java`**
 
-Add a second `@GetMapping("/{id}")` that matches `produces = "application/ld+json"` and returns a JSON-LD decorated response:
-
-```json
-{
-  "@context": "https://schema.org",
-  "@type": "Report",
-  "@id": "https://api.mapcess.live/api/reports/42",
-  "name": "Missing Ramp",
-  "description": "The ramp at the north entrance is absent.",
-  "datePublished": "2026-04-15T14:30:00",
-  "author": { "@type": "Person", "name": "User #7" },
-  "locationCreated": {
-    "@type": "Place",
-    "geo": { "@type": "GeoCoordinates", "latitude": 41.0683, "longitude": 29.0505 }
-  },
-  "accessibilityHazard": "noRamp"
-}
-```
-
-Spring's content negotiation dispatches based on the `Accept` header, keeping the existing JSON endpoint unchanged.
-
-**Frontend — report detail view**
-
-Inject a `<script type="application/ld+json">` block into `<head>` using a `useEffect` hook, enabling search-engine rich results without requiring changes to the REST client logic.
+- Embed structured metadata into report pages (e.g. labelling obstacles as accessibilityHazard and positive features as accessibilityFeature) so search engines and screen readers can understand the content without relying on app-specific field names
 
 ---
 
@@ -163,25 +105,7 @@ Completing the OpenAPI documentation is low-cost (annotations only, no structura
 
 ### How will it be integrated?
 
-**`backend/src/main/java/.../config/OpenApiConfig.java`**
-
-Update the `Info` object: set `title("Mapcess API")`, add a proper `description`, `contact`, and `license`, and set a versioned string (e.g., `"1.0.0"`).
-
-**All controllers**
-
-Add `@Operation(summary = "...", description = "...")` and `@ApiResponse` annotations to every endpoint:
-
-- `ReportController` — all seven CRUD + verify endpoints, with `@RequestBody` schema example for `CreateReportRequest`.
-- `RouteController` — document `POST /api/routes`, annotating the `geometry` field as a GeoJSON `LineString` after the GeoJSON migration.
-- `CommentController` — document the current design gap where `POST /api/comments` accepts a raw entity rather than a DTO.
-- `PublicSseController` — annotate `GET /api/sse/public/subscribe` with `produces = "text/event-stream"` and describe the `PublicSseEvent` fields.
-- `MediaController` — annotate the multipart `POST /api/reports/{id}/media` endpoint.
-- `AuthController` — annotate `POST /auth/register` and `POST /auth/login`, noting which are public.
-
-**DTO classes**
-
-Add `@Schema` annotations to `ReportResponse`, `RampReportResponse`, `RouteResponse`, `CreateReportRequest`, `CreateRampReportRequest`, and `PublicSseEvent`.
-
+- Add proper metadata, descriptions, and schema annotations to all endpoints and DTOs so the mobile team can generate a typed API client and external consumers don't need to reverse-engineer the API
 ---
 
 ## 4. W3C WCAG 2.1
@@ -198,32 +122,7 @@ Mapcess exists specifically to serve users with mobility and accessibility needs
 
 ### How will it be integrated?
 
-**React Frontend — `frontend/src/pages/Home.jsx`**
-
-- Add `aria-label="Accessibility reports map"` to `<MapContainer>`.
-- Add a `title` option to each Leaflet `<Marker>` for screen-reader tooltip text.
-- Associate a visually hidden `<label htmlFor="location-search">` with the location search `<input>` (WCAG 1.3.1, 2.4.6).
-- Add `aria-pressed={userVote === 'agree' || userVote === 'disagree'}` to vote buttons.
-- Link vote error messages to their triggering control via `aria-describedby`.
-
-**React Frontend — `frontend/src/pages/Navbar.jsx`**
-
-- Wrap in `<nav aria-label="Main navigation">`.
-
-**React Frontend — `frontend/src/components/CreateReportPanel.jsx` and `ReportPanel.jsx`**
-
-- Add `aria-checked` / `aria-pressed` to tag-selection buttons.
-- Add `aria-label` to the comment `<textarea>`.
-
-**Flutter — map and report screens**
-
-- Wrap map markers in `Semantics(label: "${tag.label} report, ${status.label}", button: true)`.
-- Add `tooltip:` and `Semantics(label: ...)` to all icon-only `IconButton` widgets.
-- In `make_report_screen.dart`, use `labelText` and `helperText` in `InputDecoration` for all form fields.
-
-**Colour contrast audit**
-
-Verify all text/background colour combinations in `mobile/lib/utils/app_colors.dart` and the Tailwind theme meet the 4.5:1 ratio for normal text and 3:1 for large text (WCAG 1.4.3).
+- Add missing ARIA attributes, semantic HTML, and keyboard support to the React frontend, and add screen reader support (Semantics widgets) to the Flutter app, since the platform's core audience has accessibility needs
 
 ---
 
@@ -241,42 +140,7 @@ Mapcess `Comment` entities are semantically annotations on `Report` entities. Th
 
 ### How will it be integrated?
 
-**Backend — new `AnnotationResponse.java` DTO**
-
-Serialise comments in Annotation model format:
-
-```json
-{
-  "@context": "http://www.w3.org/ns/anno.jsonld",
-  "id": "https://api.mapcess.live/api/comments/55",
-  "type": "Annotation",
-  "motivation": "commenting",
-  "created": "2026-04-15T14:30:00Z",
-  "creator": {
-    "id": "https://api.mapcess.live/api/users/7",
-    "type": "Person",
-    "name": "Username"
-  },
-  "target": {
-    "id": "https://api.mapcess.live/api/reports/42"
-  },
-  "body": {
-    "type": "TextualBody",
-    "value": "This ramp was fixed last week.",
-    "format": "text/plain",
-    "language": "en"
-  }
-}
-```
-
-**Backend — `backend/src/main/java/.../controller/CommentController.java`**
-
-- Replace `@RequestBody Comment comment` in `create()` with a new `CreateAnnotationRequest` DTO containing only `reportId` and `content`. Derive the user identity from the JWT security context — not the request body.
-- Add `GET /api/reports/{id}/annotations` as the canonical URL for a report's comments. Keep `GET /api/comments/report/{reportId}` as a redirect for backward compatibility.
-
-**Frontend — `frontend/src/services/reportService.js`**
-
-Simplify the `createComment()` payload from the current entity-reference structure to `{ reportId, content }`.
+- Restructure comments to follow a standard annotation format, where each comment explicitly links a body (the text) to a target (the report), and fix a security gap where user identity was passed in the request body instead of being derived from the JWT
 
 ---
 
@@ -294,37 +158,7 @@ The current `GET /api/reports` endpoint returns all reports as a flat array with
 
 ### How will it be integrated?
 
-**Backend — new `ReportFeatureController.java`** at path `/ogc/features/reports`:
-
-| Endpoint | Description |
-|---|---|
-| `GET /ogc/features` | API landing page with collection links |
-| `GET /ogc/features/reports` | Collection metadata (count, spatial extent, temporal extent) |
-| `GET /ogc/features/reports/items` | GeoJSON `FeatureCollection` with `bbox`, `limit`, `offset`, `datetime`, `tag` query params |
-| `GET /ogc/features/reports/items/{id}` | Single report as a GeoJSON `Feature` |
-
-**Backend — `backend/src/main/java/.../repository/ReportRepository.java`**
-
-Add a derived query method for bounding-box filtering:
-
-```java
-List<Report> findByLocation_LatitudeBetweenAndLocation_LongitudeBetween(
-    double minLat, double maxLat, double minLon, double maxLon, Pageable pageable
-);
-```
-
-**Backend — `backend/src/main/java/.../service/ReportService.java`**
-
-Add a `queryByBbox(double minLon, double minLat, double maxLon, double maxLat, Pageable pageable)` service method delegating to the repository.
-
-**Frontend — `frontend/src/pages/Home.jsx`**
-
-Replace the full `GET /api/reports` load at startup with a viewport-aware call to `GET /ogc/features/reports/items?bbox={viewBounds}` triggered on the Leaflet `moveend` event (the `MapCenterTracker` component at line 121 already tracks viewport changes).
-
-**Flutter — `mobile/lib/services/api_service.dart`**
-
-Add an optional `bbox` parameter to `getReports()` that constructs the OGC query URL when provided, falling back to the existing endpoint when omitted.
-
+- Replace the current all-at-once reports load with a paginated, bounding-box-filterable endpoint, so only reports within the current map viewport are fetched — making use of the spatial index that already exists in the database
 ---
 
 ## Cross-Cutting Notes
