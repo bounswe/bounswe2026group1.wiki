@@ -97,6 +97,3 @@
 
 # MVP Demo
 * [MVP Demo Plan](https://github.com/bounswe/bounswe2026group1/wiki/MVP-Demo-Plan)
-
-# Lab 8 Deliverables
-* [Project Retrospective](https://github.com/bounswe/bounswe2026group1/wiki/Project-Retrospective)
