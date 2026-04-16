@@ -96,3 +96,6 @@
 
 # MVP Demo
 * [MVP Demo Plan](https://github.com/bounswe/bounswe2026group1/wiki/MVP-Demo-Plan)
+
+# Project Retrospective
+* [Project Retrospective](/wiki/Project-Retrospective)
