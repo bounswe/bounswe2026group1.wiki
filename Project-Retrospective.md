@@ -6,7 +6,7 @@
 - The task distribution was not balanced. Some people had to wait a longer task while the others were working on it.
 - We conducted our meetings online. This lead to some people speaking more and some of us couldn't convey what they want.
 - Because of stress, we had to do overtime and work together before MVP milestone, this caused poor communication with people online and people face to face, making us work on the same task without knowing each other
-- While backend naturally communicated with other subgroups because their tasks were intertwined mobile and web subteams did not communicate enough. 
+- While backend naturally communicated with other subgroups, because their tasks were intertwined, mobile and web subteams did not communicate enough to build together. 
 
 ## What Went Well and We are Proud
 
