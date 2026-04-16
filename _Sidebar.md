@@ -98,4 +98,4 @@
 * [MVP Demo Plan](https://github.com/bounswe/bounswe2026group1/wiki/MVP-Demo-Plan)
 
 # Project Retrospective
-* [Project Retrospective](wiki/Project-Retrospective)
+* [Project Retrospective](https://github.com/bounswe/bounswe2026group1/wiki/Project-Retrospective)
