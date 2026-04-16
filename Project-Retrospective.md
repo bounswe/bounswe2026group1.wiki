@@ -19,4 +19,4 @@
 
 ## Self-Reflection
 
-We have successfully created all necessary features for the MVP and we think we did a really good presentation. We are proud of our current work. While we had issues about communication, we handled it gracefully, and will improve it during our work on the final milestone. 
+We have successfully created all necessary features for the MVP and we think we did a really good presentation. We are proud of our current work. While we had issues about communication, we handled it gracefully, and will improve it during our work on the final milestone. In the upcoming events, we plan to do face-to-face sessions again to improve our efficiency, do group activies to bond more, and divide the tasks more evenly to not block each other during the implementation phases.
