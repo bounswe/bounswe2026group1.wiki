@@ -43,7 +43,7 @@ The team debated how to handle hard-to-measure data, such as the exact angle of 
 Recalling the phrase "Perfection is the enemy of good," Suzan Hoca advised the team to avoid getting bogged down by secondary features like gamification or complex notification systems. The immediate focus must remain on the core features: reporting, filtering, and personalization.
 
 ### Mockups and User Flow
-For the next steps, the focus should be on creating mockups that clearly demonstrate the **logical user flow and screen connections** (e.g., what happens step-by-step when adding a report), rather than focusing on visual perfection.
+For the next steps, the focus should be on creating mockups that clearly demonstrate the logical user flow and screen connections (e.g., what happens step-by-step when adding a report), rather than focusing on visual perfection.
 
 
 
