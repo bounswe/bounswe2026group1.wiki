@@ -56,6 +56,7 @@
 # Other Meetings
 * [Meeting with Arda Arslan (17.02.2026)](https://github.com/bounswe/bounswe2026group1/wiki/Other-Meeting-1)
 * [Meeting with Özlem Belir (25.02.2026)](https://github.com/bounswe/bounswe2026group1/wiki/Meeting-with-Özlem-Hanım)
+* [Meeting with Suzan Üsküdarlı (17.04.2026)](https://github.com/bounswe/bounswe2026group1/wiki/Meeting-with-Suzan-Üsküdarlı)
 
 # Project Documentation
 * [Requirements](https://github.com/bounswe/bounswe2026group1/wiki/Requirements)
