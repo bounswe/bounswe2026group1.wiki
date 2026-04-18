@@ -1,10 +1,10 @@
-# 🗓️ Stakeholder Meeting with Suzan Hoca
+# 🗓️ Meeting with Suzan Üsküdarlı About Accessibility Features
 
 ## Time
-- Time: April 17th, 11:30 AM
+April 17th, 11:30 AM
 
 ## Location
-- AVŞ Seminar Room
+AVŞ Seminar Room
 
 ## Participants
 - Burak Altunay
@@ -13,56 +13,43 @@
 - Mücahit Şimşek
 - Osman Talha Çolakerol
 
+
 ## Objectives / Agenda
-- Reviewing the initial mock-ups for the crowdsourced urban accessibility platform.
-- Clarifying the data structure for reporting accessibility violations, user profiles, and crowd validation mechanics.
+- Review the core functionalities of the accessibility reporting application.
+- Discuss user personalization, reporting mechanisms, and data validation.
+- Prioritize development features and set expectations for upcoming mockups and prototypes.
+
 
 ## Discussion
 
-### 1. User Profiles & Personalization
+### Reporting and Tags
+The team discussed the structure of the report page, emphasizing the use of specific tags (e.g., ramp accessibility, elevator width) to categorize and filter accessibility violations.
 
-**Should we force users to declare their specific disability or needs during onboarding?**
+### Reference Guidelines
+Suzan Hoca stressed the importance of using the accessibility guidelines (previously discussed with Özlem Hoca) as a foundation for defining violation types, severity, and required parameters.
 
-- **No.** While users (e.g., wheelchair users, visually impaired individuals, or someone with a broken leg) have drastically different needs, profile creation should be **optional (skippable)**.
-- The system should allow users to skip the initial questionnaire and perhaps fill it out later if they want a more personalized routing experience.
+### User Personalization
+A major talking point was tailoring the app to individual needs. Instead of showing all reports to everyone, the app should allow users to filter information based on their specific disability (e.g., wheelchair users versus visually impaired users). This could be achieved through onboarding questionnaires or preset user profiles.
 
+### Data Entry & Validation (Crowdsourcing)
+The team debated how to handle hard-to-measure data, such as the exact angle of a ramp. It was established that:
 
-### 2. Reporting & Tagging System
+- Users should not be forced to enter exact numeric values to avoid discouraging them from reporting.
+- The system must still allow users to input precise measurements if they have them.
+- For those without exact measurements, the app should offer flexible, opinion-based categorical descriptions.
+- Community validation (crowdsourcing) will then be used to verify and update report accuracies over time.
 
-**How should users report an accessibility violation on the field?**
+### Feature Prioritization
+Recalling the phrase "Perfection is the enemy of good," Suzan Hoca advised the team to avoid getting bogged down by secondary features like gamification or complex notification systems. The immediate focus must remain on the core features: reporting, filtering, and personalization.
 
-- Relying solely on text is inefficient. The system needs a **rich, predefined tagging structure** (e.g., steep ramp, narrow elevator, blocked sidewalk).
-- Reports must include the **severity/degree** of the problem (e.g., mild, medium, extreme).
-
-**Should we ask users for exact measurements?**
-
-- **Absolutely not.** Asking for precise numerical inputs (e.g., exact ramp angle in degrees or width in centimeters) is impractical and will deter users.
-- Use **categorical, intuition-based options** instead. If a user doesn't know the exact severity, they should have the option to leave it unknown or just provide a photo.
-
-### 3. Crowdsourcing & Data Validation
-
-**How do we handle conflicting reports or dynamic changes (e.g., construction finishing and a road reopening)?**
-
-- The system must rely heavily on **crowdsourcing logic**, similar to Wikipedia.
-- Users should be able to **edit, update, or verify** existing reports.
-- A natural flow must be established so the system doesn't get bottlenecked by incorrect or outdated data — **the community will regulate the map**.
+### Mockups and User Flow
+For the next steps, the focus should be on creating mockups that clearly demonstrate the **logical user flow and screen connections** (e.g., what happens step-by-step when adding a report), rather than focusing on visual perfection.
 
 
-### 4. User Experience & Incentives
-
-**How do we ensure users actually take the time to report issues without getting frustrated?**
-
-- The UI must be **exceptionally fast and practical**. Remember: *"Perfect is the enemy of the good."*
-- Avoid making users fill out long, complex forms while they are out on the street. The flow should be simple:
-
-  > **Select issue → Add Tags/Severity → Add Photo → Submit**
-
-- Do **not** clutter the interface with features that users will rarely use. Focus on the **core use cases**.
 
 ## Action Items
 
 | Action Item | Owner | Due Date | Link |
 |---|---|---|---|
-| Update UI mock-ups to replace manual text/number inputs with predefined tags and severity buttons | Team | TBD | -- |
-| Conduct a practical field test on campus to simulate reporting a real obstacle using the designed screens | Team | TBD | -- |
-| Design the "Edit/Update" user flow for modifying existing crowd reports | Team | TBD | -- |
+| Develop functional low-fidelity mockups focusing on user flow | Everyone | TBD | -- |
+| Implement personalization logic and filtering for user profiles | Everyone | TBD | -- |
