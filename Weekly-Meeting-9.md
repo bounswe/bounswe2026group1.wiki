@@ -8,13 +8,11 @@
 
 ## Participants
 -  Alaaddin Eren Namlı
--  Efe Feyzi Mantaroğlu (**Notetaker**)
+-  Efe Feyzi Mantaroğlu 
 -  Yeldos Urashev
--  Burak Altunay
--  Osman Talha Çolakerol
+-  Burak Altunay (**Notetaker**)
 -  Mert Özüstün
 -  Mustafa Aytekin
--  Mücahit Şimşek
 
 ## Objectives - Agenda
 - Evaluate feedback from Suzan Hoca regarding the project.
