@@ -30,7 +30,6 @@
   - **User Profiles:** Pre-defined accessibility packages (e.g., Wheelchair User, Visually Impaired) that automatically adjust filters and reporting types upon login.
 - **Verification & Data Entry:** Decided to keep numerical inputs optional to prevent users from entering fake data or abandoning the app due to friction.
 - **Technical Details:** Discussed the need for indoor/outdoor separation (adding building polygons) and standardizing error handling (e.g., case sensitivity).
-- **General Chat:** The meeting included conversations about Mert's trip to Düsseldorf/Köln and a brief discussion about the Konyaspor - Fenerbahçe football match.
 
 ## Action Items
 | Action Item | Owner | Due Date | Link |
