@@ -1,7 +1,7 @@
-# 🗓️ Weekly Meeting Report
+# 🗓️ Backend Meeting Report
 
 ## Time
-- Time: April 25th, 2026
+- Time: April 22th, 2026
 
 ## Location
 - Carried out online
@@ -27,8 +27,8 @@
 ## Action Items
 | Action Item | Owner | Due Date | Link |
 |------------|-------|----------|------|
-| Implement location-based feed endpoint | Backend Team | Next Meeting | |
-| Implement in-app notification system (bell icon) | Backend Team | Next Meeting | |
-| Handle report editing and deletion (Admin features) | Efe | This week | |
+| Implement location-based feed endpoint | Burak Altunay | Next Meeting | |
+| Implement in-app notification system (bell icon) | Alaaddin Eren Namlı | Next Meeting | |
+| Handle report editing and deletion (Admin features) | Efe Mantaroğlu| Next Meeting | |
 
 ## Notes
