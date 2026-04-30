@@ -170,6 +170,7 @@ Finally, we will validate the overall dataset by testing complete user flows, fr
 ## 🛠️ Individual Contributions
 - **Burak Altunay**
   - Worked on preparing Project Retrospective page
+  - Added T-205 (Admin Moderates an Inappropriate Report)
 
 - **Mustafa Aytekin**
   - Worked on preparing Project Retrospective page.
