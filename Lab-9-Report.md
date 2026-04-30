@@ -34,6 +34,13 @@ We recognize the risk of time constraints as we approach final delivery. Our str
 Our strategy centers on Validation, ensuring that we have "built the right thing" by meeting the expectations of our users and stakeholders. We will utilize a **Black-box testing** approach, focusing purely on the functional and non-functional behavior of the Neighborhood Accessibility Mapper without examining the internal backend code.
 
 
+### Acceptance testing approach
+
+- *Black-box, stakeholder-driven.* Scripts are executable from the UI and public APIs only; no knowledge of Spring services or React internals is required to run them. This keeps the stakeholder firmly in the role of acceptance authority.
+- *Requirements-based coverage.* Every High-priority requirement in the wiki has at least one matching test case, and every test case lists the requirement IDs it validates. This is the test-design lens recommended in the lecture: "examine each requirement, develop a test (or tests) for each requirement."
+- *Risk-based prioritisation.* Suites covering High-priority requirements (reporting, voting, routing, moderation) get exhaustive scripted coverage. Medium-priority requirements get smoke-level coverage. Low-priority items are exercised only opportunistically during exploratory sessions.
+- *Test policies.*  (i) Every form must be tested with valid input and with at least one invalid input from each of the lecture's data-range categories extreme (long strings, very large numbers), invalid combinations (e.g., ramp report with no nearby stair), (ii) Every authenticated action must be tested once while logged out to verify the auth gate.
+
 ## Data Strategy
 
 Our data strategy is based on combining real-world observations with additional generated data to ensure both realism and sufficient system coverage.
