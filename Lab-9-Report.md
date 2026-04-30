@@ -166,3 +166,4 @@ Finally, we will validate the overall dataset by testing complete user flows, fr
 
 - **Yeldos Urashev**
   - Added T-207 (Ramp Report Rejected When No Stair Is Nearby)
+  - Discussed the Requirements Prioritization
