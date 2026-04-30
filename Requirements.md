@@ -5,7 +5,9 @@
 * **Route:** A calculated path from a starting location to a destination, specifically tailored and filtered for accessibility.
 * **User:** An individual interacting with the system. Different user types and permissions of them can be found in **1.1 User Requirements**.
 * **Pin/Marker:** A visual element on the interactive map indicating an unverified report, a verified obstacle, or a point of interest.
-* **Tag:** A predefined category label attached to a report to describe the type of accessibility issue (e.g., Missing Ramp, Broken Elevator, Narrow Passage, Wet Floor, Construction, Other).
+* **Tag:** A predefined, hierarchical category label attached to a report to describe the specific type of accessibility issue. It consists of a Primary Category (e.g., Ramp, Elevator, Restroom) and a Sub-category (e.g., Missing, Broken, High Incline).
+* **Environment Context:** A specific label attached to a report indicating whether the obstacle is located indoors (Indoor) or outdoors (Outdoor).
+* **Accessibility Profile:** A user-selected or custom-built set of routing rules and tag exclusions. Presets (e.g., Wheelchair User) automatically map to backend logic that avoids certain report categories.
 * **Pending Status:** A report status indicating that the report is newly created or still under community evaluation. Reports in this state have not yet met the required agree or disagree thresholds (both count and ratio) for status transition.
 * **Verified Status:** A report status indicating that the accessibility issue has been confirmed by the community. Reports in this state have met the required minimum number of agree votes and the defined agree ratio threshold. Verified reports represent active and validated accessibility issues.
 * **Fixed Status:** A report status indicating that the reported issue has been resolved through a user-submitted Fixed request that includes mandatory media evidence and satisfies the required agree count and ratio thresholds within a defined timeframe. Fixed reports are considered resolved and are scheduled for automatic deletion after a predefined retention period.
@@ -34,16 +36,16 @@ There are 3 types of users: Guest User, Registered User and Admin User.
 * **1.1.1.1.10** Guest users shall be able to view comments left by other users on crowdsourced reports.
 
 **1.1.1.2 Registered Users**
-* **1.1.1.2.1** Registered users shall be able to submit new accessibility reports with photos, a manually selected or GPS-based location, a tag chosen from predefined categories, and text descriptions.
+* **1.1.1.2.1** Registered users shall be able to submit new accessibility reports with photos, a manually selected or GPS-based location, an Indoor/Outdoor environment context, a hierarchical tag (primary category and sub-category), optional numeric inputs (e.g., incline degree, obstacle height), and text descriptions.
 * **1.1.1.2.2** Registered users shall be able to verify and confirm the validity of a report submitted by other users.
 * **1.1.1.2.3** Registered users shall be able to perform the same actions as guest users except sign-up.
 * **1.1.1.2.4** Registered users shall be able to view a list of their previously created reports.
-* **1.1.1.2.5** Registered users shall be able to edit the description of their own previously submitted reports.
+* **1.1.1.2.5** Registered users shall be able to edit the details (description, tags, sub-categories, environment context, numeric inputs) of any previously submitted report by any user.
 * **1.1.1.2.6** Registered users shall be able to remove their own previously submitted reports.
 * **1.1.1.2.7** Registered users shall be able to replace or update the media attached to their own previously submitted reports.
 * **1.1.1.2.8** Registered users shall be able to view their own profile, displaying their account information.
 * **1.1.1.2.9** Registered users shall be able to manually select or adjust the report location on the map instead of relying solely on their current GPS position.
-* **1.1.1.2.10** Registered users shall be able to assign a tag to their report by selecting from a predefined set of accessibility issue categories.
+* **1.1.1.2.10** Registered users shall be able to assign a hierarchical tag to their report by selecting from a predefined set of primary categories and sub-categories.
 * **1.1.1.2.11** Registered users shall be able to add comments on reports.
 * **1.1.1.2.12** Registered users shall be able to permanently delete their account via the profile settings; upon deletion, the system shall erase their personal data but retain and anonymize their previously submitted reports and validation votes to maintain map integrity.
 * **1.1.1.2.13** Registered users shall be able to view a scrollable list (Feed) of crowdsourced reports as an alternative to the map interface.
@@ -67,7 +69,7 @@ There are 3 types of users: Guest User, Registered User and Admin User.
 * **1.1.2.7** The system shall send a time-limited, single-use password reset link to the provided e-mail address upon a valid reset request.
 
 #### 1.1.3 Profile Preferences
-* **1.1.3.1** Users shall be able to set and save accessibility routing filters based on their physical capacity.
+* **1.1.3.1** Users shall be able to set and save accessibility routing filters by selecting from predefined system profiles (e.g., "Wheelchair User", "Visually Impaired") or by creating a custom Accessibility Profile mapping to specific avoidance tags.
 * **1.1.3.2** Users shall be able to grant or revoke application permissions for device location sharing and media/gallery access.
 * **1.1.3.3** Registered users shall be able to enable or disable push notifications and email notifications independently via the profile settings.
 * **1.1.3.4** Registered users shall be able to opt-out of the public Leaderboard via their profile preferences, which shall hide their points and remove their profile from the public ranking.
@@ -96,11 +98,12 @@ There are 3 types of users: Guest User, Registered User and Admin User.
 * **1.2.2.1** The system shall automatically suggest the user's current GPS location as the report pin, but shall allow the user to manually reposition the pin on the map before submission.
 * **1.2.2.2** The system shall allow users to upload a maximum of 5 media files (photos or videos) from their local device gallery for a single report.
 * **1.2.2.3** The system shall provide a text field with a maximum character limit of 1000 for users to write a description of the reported issue.
-* **1.2.2.4** The system shall process, log, and store report data (media, description, location, tag) into the central crowdsourced database.
+* **1.2.2.4** The system shall process, log, and store report data (media, description, location, primary tag, sub-category, environment context, and any provided numeric inputs) into the central crowdsourced database.
 * **1.2.2.5** The system shall display a success or action confirmation popup upon successful report submission.
-* **1.2.2.6** The system shall provide a tag selection interface presenting a predefined, fixed set of accessibility issue categories (e.g., Missing Ramp, Broken Elevator, Narrow Passage, Wet Floor, Construction, Other) for the user to choose from when creating a report.
-* **1.2.2.7** The system shall store the selected tag alongside the report's media, description, and location data in the central database.
+* **1.2.2.6** The system shall provide a reporting interface presenting an "Indoor/Outdoor" toggle and a hierarchical, predefined set of accessibility issue categories (e.g., Ramp -> Steep Incline, Elevator -> Out of Order, Restroom -> Inaccessible) for the user to choose from.
+* **1.2.2.7** The system shall store the selected hierarchical tag and environment context alongside the report's media, description, and location data in the central database.
 * **1.2.2.8** The system shall display a real-time character count indicator (e.g., "950/1000") within the description text field and prevent further input once the 1000-character limit is reached.
+* **1.2.2.9** The system shall dynamically display contextual numeric input fields (e.g., incline percentage, height in cm) based on the user's selected primary tag; these numeric inputs shall be strictly optional and not required to submit the report successfully.
 
 #### 1.2.3 Validation Module
 * **1.2.3.1** The system shall display a detailed issue panel containing the report description and attached media when a report is clicked.
@@ -120,7 +123,7 @@ There are 3 types of users: Guest User, Registered User and Admin User.
 
 
 #### 1.2.4 Routing & Navigation Engine
-* **1.2.4.1** The system shall geolocate searched destinations and cross-reference geographic data with the user's selected accessibility filters.
+* **1.2.4.1** The system shall geolocate searched destinations and cross-reference geographic data and verified crowdsourced reports against the user's active Accessibility Profile (preset backend rules or custom filters).
 * **1.2.4.2** The system shall utilize a geospatial routing algorithm and existing crowdsourced data to calculate accessible paths.
 * **1.2.4.3** The system shall calculate and display the total distance and estimated time of arrival (ETA) for generated routes.
 * **1.2.4.4** The system shall display a color-coded path on the map preview to indicate accessibility levels (e.g., **Green** = accessible, **Yellow** = manageable, **Red** = avoid).
@@ -140,6 +143,7 @@ There are 3 types of users: Guest User, Registered User and Admin User.
 * **1.2.5.3** The system shall log all received in-app notifications in a dedicated "Notification Center" accessible from the user's dashboard.
 * **1.2.5.4** The system shall send an automated e-mail notification to a registered user if their account status is changed to "banned" by an admin, including a generic reason for the action.
 * **1.2.5.5** The system shall mark in-app notifications as "read" immediately after the user clicks or taps on them.
+* **1.2.5.6** The system shall automatically send an in-app notification to the original report author, as well as to any registered user who has previously cast a validation vote on that specific report, immediately after the report's details are edited by another user.
 
 #### 1.2.6 Gamification & Leaderboard Module
 * **1.2.6.1** The system shall award exactly 10 points to a registered user immediately upon the successful submission of a new report.
