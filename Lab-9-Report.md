@@ -154,12 +154,15 @@ Finally, we will validate the overall dataset by testing complete user flows, fr
 - **Alaaddin Eren Namlı**
   - Authored the Requirements Review section to outline our post-MVP strategy and feature prioritization. 
   - Documented and added the newly established system requirements to the repository wiki.
+  - Added T-201 (Registered User Creates Obstacle Report with Media)
 
 - **Mert Özüstün**
   - Worked on Data Strategy part and wrote it on the report
   - Added T-202 (Community Voting Promotes Report to Verified)
 
 - **Mücahit Şimşek**
-  - Worked on plan revision and forward actions
+  - Added T-203 (Accessible Routing with Color-Coded Alternatives)
+  - Discussed on Acceptance Test Criteria
 
 - **Yeldos Urashev**
+  - Added T-207 (Ramp Report Rejected When No Stair Is Nearby)
