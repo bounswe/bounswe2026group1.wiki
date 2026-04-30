@@ -51,15 +51,15 @@ We mirror the six formal stages defined in the lecture to conduct a rigorous int
 5.  *Reject / accept the system* — the final release decision is made based on the aggregate performance: all High-priority cases must be marked "Pass" and no High-severity defects may remain open.
 
 #### Traceability chain
-To ensure accountability and project quality, every defect discovered is traced through a comprehensive chain: *Requirement ID → Test Case ID → Test Execution ID (session date + tester) → Defect ID (GitHub issue)*[cite: 1]. This mapping allows the team to identify exactly which requirement is threatened by a bug and which specific test will verify the eventual fix[cite: 1].
+To ensure accountability and project quality, every defect discovered is traced through a comprehensive chain: *Requirement ID → Test Case ID → Test Execution ID (session date + tester) → Defect ID (GitHub issue)*. This mapping allows the team to identify exactly which requirement is threatened by a bug and which specific test will verify the eventual fix.
 
 #### Acceptance criteria (when is a requirement "accepted"?)
-A requirement is formally accepted by the team when *all* of the following conditions hold[cite: 1]:
+A requirement is formally accepted by the team when *all* of the following conditions hold:
 
-*   Every individual test step's *Actual Result* matches its *Expected Behavior* (Status = Pass)[cite: 1].
-*   The entire user flow completes without unhandled errors visible to the end-user or recorded in the backend server logs[cite: 1].
-*   The system's non-functional performance (response times and reliability) meets the pre-defined project standards[cite: 1].
-*   No open High-severity defects or blockers currently reference the specific requirement ID[cite: 1].
+*   Every individual test step's *Actual Result* matches its *Expected Behavior* (Status = Pass).
+*   The entire user flow completes without unhandled errors visible to the end-user or recorded in the backend server logs.
+*   The system's non-functional performance (response times and reliability) meets the pre-defined project standards.
+*   No open High-severity defects or blockers currently reference the specific requirement ID.
 
 ## Data Strategy
 
