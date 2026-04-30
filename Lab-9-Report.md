@@ -1,3 +1,31 @@
+# Lab 9 Report
+
+## Requirements Review
+
+**Reassessment and Current Status**
+Following the successful deployment of our MVP, we conducted a comprehensive stakeholder meeting to gather feedback. The core insight from this evaluation was that the true value of our application lies not just in standard accessibility routing, but in establishing a rich, highly granular, and crowdsourced accessibility database. 
+
+Based on this feedback, we reassessed our original requirements and introduced critical new features to our Software Requirements Specification (SRS). To provide a deeper and more personalized context for obstacles, we added hierarchical reporting types (Primary and Sub-categories), Indoor/Outdoor environment contexts, and optional numeric inputs (e.g., incline percentage or step height). Furthermore, we enhanced the community-driven aspect by allowing any registered user to edit existing reports and introduced fully customizable "Accessibility Profiles" to enable personalized routing rules.
+
+**Prioritization and Path to Final Delivery**
+To align our final delivery with the core identity of the app—which is empowering users through precise accessibility data—we have structured our remaining development plan into strict priority phases:
+
+*   **Priority 1: Advanced Reporting & Personalized Profiles (The New Requirements)**
+    Our immediate focus is to fully implement the new requirements gathered post-MVP. This includes building the UI/UX and backend logic for hierarchical tags, indoor/outdoor context, numeric data inputs, and the "Accessibility Profiles" (allowing users to map their physical capacities to specific routing exclusions).
+*   **Priority 2: The Report Feed & Advanced Filtering (Req. 1.2.7)**
+    Equally important to routing is the ability to discover and explore data. We will prioritize the "Report Feed" module, where users can view a scrollable list of all crowdsourced reports and filter them by location, specific features, and status. This guarantees that users can assess the accessibility of a neighborhood even without initiating turn-by-turn navigation.
+*   **Priority 3: The Notification System (Req. 1.2.5)**
+    Because we now allow *any* registered user to edit reports, a robust notification system is crucial. We will implement in-app notifications to alert original authors and voters when a report is modified or its status changes, ensuring data integrity and community trust.
+*   **Priority 4: Gamification & Secondary Features (Req. 1.2.6)**
+    Once the core accessibility ecosystem is fully functional, remaining development time will be allocated to the Gamification module (point allocation, badges, and leaderboards) and the User Search module. 
+
+**Plan to Address Unimplemented Requirements**
+We recognize the risk of time constraints as we approach final delivery. Our strategy to handle requirements that are not yet fully implemented revolves around a modular Agile approach:
+
+1.  **Scope Reduction on Lower Priorities:** If time becomes critical, we will scale back the Gamification module. For example, the backend will still calculate and assign points to maintain fairness, but the complex UI for the global Leaderboard or detailed Badge showcases may be simplified or deferred.
+2.  **Core Viability Over "Nice-to-Haves":** Any non-essential features (such as searching for other users by exact display name) will be deprioritized. Our ultimate metric for success is whether a user with specific physical needs can accurately report an obstacle, define their custom profile, and safely navigate or browse the map. 
+3.  **Architectural Readiness:** For any feature that cannot be 100% completed by the deadline, we will ensure that the database schemas and backend API endpoints are structurally prepared. This ensures the application remains scalable and that these features can be easily activated in future iterations without technical debt.
+
 ## Data Strategy
 
 Our data strategy is based on combining real-world observations with additional generated data to ensure both realism and sufficient system coverage.
