@@ -183,7 +183,8 @@ Finally, we will validate the overall dataset by testing complete user flows, fr
   - Documented and added the newly established system requirements to the repository wiki.
 
 - **Mert Özüstün**
-  - Worked on preparing Use of Standards page
+  - Worked on Data Strategy part and wrote it on the report
+  - Added T-202 (Community Voting Promotes Report to Verified)
 
 - **Mücahit Şimşek**
   - Worked on plan revision and forward actions
