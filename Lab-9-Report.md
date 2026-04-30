@@ -41,6 +41,22 @@ The generated data will be designed to stay consistent with what we observe in t
 
 Finally, we will validate the overall dataset by testing complete user flows, from report creation to moderation, using different roles. This ensures that the data not only looks realistic but also supports meaningful and practical testing of the system.
 
+## Example Acceptance Tests
+
+### T-201: Registered User Creates Obstacle Report with Media
+
+**Stakeholder:** Registered User (end user) | **Priority:** High | **Goal:** Verify a user can file a report with photos, tags, and location, and see it appear on the map.
+
+| T-201 | Step No | Instruction | Expected Behavior | Actual | Result | Note |
+|---|---|---|---|---|---|---|
+| | 1 | Log in as a registered user and tap "Report Obstacle" on the Home map. | Reporting form opens with the GPS pin prefilled at user location. | | | |
+| | 2 | Attach 5 photos of a broken sidewalk. | All 5 thumbnails render; a 6th attempt is rejected with "max 5 files". | | | |
+| | 3 | Select tag "Outdoor → Pavement → Broken" and add description "Cracked tiles near tram stop". | Tag chip appears; description is preserved. | | | |
+| | 4 | Submit the report. | Toast "Report submitted" appears within 2s; modal closes. | | | |
+| | 5 | Pan the map to the report location. | A pin with status "Pending" is visible at the submitted coordinates. | | | |
+
+---
+
 ## 🛠️ Individual Contributions
 - **Burak Altunay**
   - Worked on preparing Project Retrospective page
