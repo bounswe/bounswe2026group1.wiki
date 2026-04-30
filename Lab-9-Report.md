@@ -57,6 +57,20 @@ Finally, we will validate the overall dataset by testing complete user flows, fr
 
 ---
 
+### T-202: Community Voting Promotes Report to Verified
+
+**Stakeholder:** Registered Users (community) | **Priority:** High | **Goal:** Confirm req. 1.2.3.7 — a report reaches Verified at ≥5 agreements with ≥60% ratio.
+
+| T-202 | Step No | Instruction | Expected Behavior | Actual | Result | Note |
+|---|---|---|---|---|---|---|
+| | 1 | Open a Pending report card on the map. | Status badge shows "Pending"; Agree/Disagree buttons are enabled. | | | |
+| | 2 | Cast 4 Agree votes from 4 different test accounts. | Vote counter increments to 4; status remains "Pending". | | | |
+| | 3 | Cast a 5th Agree vote (total 5/5 agree = 100%). | Status badge updates to "Verified" within 30s across all open sessions. | | | |
+| | 4 | Refresh the page as a guest user. | The report still shows "Verified" status. | | | |
+
+---
+
+
 ## 🛠️ Individual Contributions
 - **Burak Altunay**
   - Worked on preparing Project Retrospective page
