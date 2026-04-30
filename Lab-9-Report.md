@@ -29,6 +29,38 @@ We recognize the risk of time constraints as we approach final delivery. Our str
 2.  **Core Viability Over "Nice-to-Haves":** Any non-essential features (such as searching for other users by exact display name) will be deprioritized. Our ultimate metric for success is whether a user with specific physical needs can accurately report an obstacle, define their custom profile, and safely navigate or browse the map. 
 3.  **Architectural Readiness:** For any feature that cannot be 100% completed by the deadline, we will ensure that the database schemas and backend API endpoints are structurally prepared. This ensures the application remains scalable and that these features can be easily activated in future iterations without technical debt.
 
+## Acceptance Testing Strategy
+
+### Structure
+
+Tests are grouped by **stakeholder workflow** (not by module), so each test exercises an end-to-end user journey rather than a single endpoint:
+
+1. Guest discovery & filtering
+2. Registered user reporting
+3. Community validation
+4. Routing & navigation
+5. Admin moderation
+6. Cross-cutting NFRs (performance, security)
+
+Each test follows the lecture template: **Test ID**, **Stakeholder**, **Priority**, **Goal**, then a numbered list of `Instruction → Expected Behavior` rows with `Actual / Result / Note` columns filled in live during the UAT session with Suzan Hoca.
+
+### Strategy
+
+- **Black-box, stakeholder-driven UAT** — scripts are executable manually against a deployed staging instance; no internal API knowledge required.
+- **Risk-based prioritization** — High-priority requirements (reporting, voting, routing) get full UAT coverage; Medium-priority gets smoke coverage.
+- **Traceability** — every test references the requirement IDs it validates so coverage is auditable.
+- **Cross-platform parity** — critical flows (report creation, routing) are run on both Web and Mobile.
+
+### Acceptance criteria (the "right thing")
+
+A requirement is accepted when **all** of the following hold:
+
+- Every step's *Actual* matches *Expected Behavior*.
+- The flow completes without console/server errors visible to the user.
+- Performance budgets from §2.2 are met on a 4G-throttled connection.
+- The stakeholder (Suzan Hoca) signs off the row as **Pass**.
+
+
 ## Data Strategy
 
 Our data strategy is based on combining real-world observations with additional generated data to ensure both realism and sufficient system coverage.
