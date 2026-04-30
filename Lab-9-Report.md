@@ -142,15 +142,14 @@ Finally, we will validate the overall dataset by testing complete user flows, fr
 
 ## 🛠️ Individual Contributions
 - **Burak Altunay**
-  - Worked on preparing Project Retrospective page
   - Added T-205 (Admin Moderates an Inappropriate Report)
 
 - **Mustafa Aytekin**
-  - Worked on preparing Project Retrospective page.
   - Authored T-206 (Password Complexity at Signup); validated all test steps against live deployment at mapcess.live.
 
 - **Efe Feyzi Mantaroğlu**
-  - Worked on preparing Project Retrospective page
+  - Added T-204 (Guest User Filters Reports by Accessibility Tag)
+  - Discussed on Acceptance Test Criteria
 
 - **Alaaddin Eren Namlı**
   - Authored the Requirements Review section to outline our post-MVP strategy and feature prioritization. 
@@ -164,4 +163,3 @@ Finally, we will validate the overall dataset by testing complete user flows, fr
   - Worked on plan revision and forward actions
 
 - **Yeldos Urashev**
-  - Worked on preparing Project Retrospective page
