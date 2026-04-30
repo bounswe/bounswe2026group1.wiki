@@ -59,7 +59,6 @@ A requirement is formally accepted by the team when *all* of the following condi
 *   Every individual test step's *Actual Result* matches its *Expected Behavior* (Status = Pass).
 *   The entire user flow completes without unhandled errors visible to the end-user or recorded in the backend server logs.
 *   The system's non-functional performance (response times and reliability) meets the pre-defined project standards.
-*   No open High-severity defects or blockers currently reference the specific requirement ID.
 
 ## Data Strategy
 
