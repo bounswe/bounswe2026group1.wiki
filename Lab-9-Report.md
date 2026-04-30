@@ -139,13 +139,24 @@ Finally, we will validate the overall dataset by testing complete user flows, fr
 
 ---
 
+### T-206: Password Complexity at Signup (Security NFR 2.3)
+
+**Stakeholder:** New user | **Priority:** High | **Goal:** Verify password rule — ≥8 chars, upper, lower, special.
+
+| T-206 | Step No | Instruction | Expected Behavior | Actual | Result | Note |
+|---|---|---|---|---|---|---|
+| | 1 | Open Signup and enter password "password". | Inline error: "Must contain uppercase letter and special character". Submit disabled. | | | |
+| | 2 | Change password to "Password1". | Inline error: "Must contain a special character". Submit still disabled. | | | |
+| | 3 | Change password to "Password1!". | All complexity hints turn green; Submit becomes enabled. | | | |
+| | 4 | Submit the form. | Account is created; user lands on Home logged in. | | | |
+
 
 ## 🛠️ Individual Contributions
 - **Burak Altunay**
   - Worked on preparing Project Retrospective page
 
 - **Mustafa Aytekin**
-  - Worked on preparing Project Retrospective page
+  - Worked on preparing Project Retrospective page.
 
 - **Efe Feyzi Mantaroğlu**
   - Worked on preparing Project Retrospective page
