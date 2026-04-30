@@ -70,6 +70,19 @@ Finally, we will validate the overall dataset by testing complete user flows, fr
 
 ---
 
+### T-203: Accessible Routing with Color-Coded Alternatives
+
+**Stakeholder:** Registered User with mobility needs | **Priority:** High | **Goal:** Verify req. 1.2.4 — multiple routes are calculated and visually distinguished by accessibility level.
+
+| T-203 | Step No | Instruction | Expected Behavior | Actual | Result | Note |
+|---|---|---|---|---|---|---|
+| | 1 | From Home, choose "Route", set start = current GPS, end = "Boğaziçi Güney Kampüs". | Route panel opens; ≥1 route is computed within 2 seconds. | | | |
+| | 2 | Inspect the rendered routes. | At least 2 alternatives are drawn, each with a distinct color matching an accessibility legend (e.g. green=fully accessible, yellow=partial, red=stairs). | | | |
+| | 3 | Tap the green route. | Turn-by-turn directions list opens with distance and ETA. | | | |
+| | 4 | Toggle "Ramp assisted". | Route is recomputed within 2s; the new route does not cross any obstacle pin tagged such as "Missing Ramp". | | | |
+
+---
+
 
 ## 🛠️ Individual Contributions
 - **Burak Altunay**
