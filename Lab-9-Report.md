@@ -22,6 +22,7 @@ To align our final delivery with the core identity of the app—which is empower
     Once the core accessibility ecosystem is fully functional, remaining development time will be allocated to the Gamification module (point allocation, badges, and leaderboards) and the User Search module. 
 
 **Plan to Address Unimplemented Requirements**
+
 We recognize the risk of time constraints as we approach final delivery. Our strategy to handle requirements that are not yet fully implemented revolves around a modular Agile approach:
 
 1.  **Scope Reduction on Lower Priorities:** If time becomes critical, we will scale back the Gamification module. For example, the backend will still calculate and assign points to maintain fairness, but the complex UI for the global Leaderboard or detailed Badge showcases may be simplified or deferred.
@@ -51,7 +52,8 @@ Finally, we will validate the overall dataset by testing complete user flows, fr
   - Worked on preparing Project Retrospective page
 
 - **Alaaddin Eren Namlı**
-  - Worked on plan revision and forward actions
+  - Authored the Requirements Review section to outline our post-MVP strategy and feature prioritization. 
+  - Documented and added the newly established system requirements to the repository wiki.
 
 - **Mert Özüstün**
   - Worked on preparing Use of Standards page
