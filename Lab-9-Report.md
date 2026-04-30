@@ -173,6 +173,7 @@ Finally, we will validate the overall dataset by testing complete user flows, fr
 
 - **Mustafa Aytekin**
   - Worked on preparing Project Retrospective page.
+  - Authored T-206 (Password Complexity at Signup); validated all test steps against live deployment at mapcess.live.
 
 - **Efe Feyzi Mantaroğlu**
   - Worked on preparing Project Retrospective page
