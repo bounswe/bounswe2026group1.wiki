@@ -42,7 +42,7 @@ Tests are grouped by **stakeholder workflow** (not by module), so each test exer
 5. Admin moderation
 6. Cross-cutting NFRs (performance, security)
 
-Each test follows the lecture template: **Test ID**, **Stakeholder**, **Priority**, **Goal**, then a numbered list of `Instruction → Expected Behavior` rows with `Actual / Result / Note` columns filled in live during the UAT session with Suzan Hoca.
+Each test follows the lecture template: **Test ID**, **Stakeholder**, **Priority**, **Goal**, then a numbered list of `Instruction → Expected Behavior` rows with `Actual / Result / Note TODO.
 
 ### Strategy
 
