@@ -3,11 +3,13 @@
 ## Requirements Review
 
 **Reassessment and Current Status**
+
 Following the successful deployment of our MVP, we conducted a comprehensive stakeholder meeting to gather feedback. The core insight from this evaluation was that the true value of our application lies not just in standard accessibility routing, but in establishing a rich, highly granular, and crowdsourced accessibility database. 
 
 Based on this feedback, we reassessed our original requirements and introduced critical new features to our Software Requirements Specification (SRS). To provide a deeper and more personalized context for obstacles, we added hierarchical reporting types (Primary and Sub-categories), Indoor/Outdoor environment contexts, and optional numeric inputs (e.g., incline percentage or step height). Furthermore, we enhanced the community-driven aspect by allowing any registered user to edit existing reports and introduced fully customizable "Accessibility Profiles" to enable personalized routing rules.
 
 **Prioritization and Path to Final Delivery**
+
 To align our final delivery with the core identity of the app—which is empowering users through precise accessibility data—we have structured our remaining development plan into strict priority phases:
 
 *   **Priority 1: Advanced Reporting & Personalized Profiles (The New Requirements)**
@@ -37,3 +39,25 @@ Alongside this, we will generate additional data to expand the dataset and simul
 The generated data will be designed to stay consistent with what we observe in the real-world data. We will use the campus data as a reference and ensure that locations, report types, and descriptions in the synthetic data follow similar patterns.
 
 Finally, we will validate the overall dataset by testing complete user flows, from report creation to moderation, using different roles. This ensures that the data not only looks realistic but also supports meaningful and practical testing of the system.
+
+## 🛠️ Individual Contributions
+- **Burak Altunay**
+  - Worked on preparing Project Retrospective page
+
+- **Mustafa Aytekin**
+  - Worked on preparing Project Retrospective page
+
+- **Efe Feyzi Mantaroğlu**
+  - Worked on preparing Project Retrospective page
+
+- **Alaaddin Eren Namlı**
+  - Worked on plan revision and forward actions
+
+- **Mert Özüstün**
+  - Worked on preparing Use of Standards page
+
+- **Mücahit Şimşek**
+  - Worked on plan revision and forward actions
+
+- **Yeldos Urashev**
+  - Worked on preparing Project Retrospective page
