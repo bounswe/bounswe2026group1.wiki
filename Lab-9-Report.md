@@ -150,6 +150,22 @@ Finally, we will validate the overall dataset by testing complete user flows, fr
 | | 3 | Change password to "Password1!". | All complexity hints turn green; Submit becomes enabled. | | | |
 | | 4 | Submit the form. | Account is created; user lands on Home logged in. | | | |
 
+---
+
+### T-207: Ramp Report Rejected When No Stair Is Nearby
+
+**Stakeholder:** Registered User | **Priority:** High | **Goal:** Regression for commits `badc533` / `13cc10b` — a ramp report cannot be filed where no stair exists.
+
+| T-207 | Step No | Instruction | Expected Behavior | Actual | Result | Note |
+|---|---|---|---|---|---|---|
+| | 1 | Open "Report Ramp" while standing in an open park (no stairs within ~30m via Overpass). | Form opens with a warning "No stair found near this location". | | | |
+| | 2 | Attempt to submit anyway. | Backend returns HTTP 400 with message "No stair found near this location"; UI shows a clear error toast and does not navigate away. | | | |
+| | 3 | Move to a location next to a known stair and re-open the form. | Warning is gone; submit is enabled. | | | |
+| | 4 | Submit the ramp report. | Backend returns 201; the ramp pin appears on the map within 5s. | | | |
+
+---
+
+
 
 ## 🛠️ Individual Contributions
 - **Burak Altunay**
