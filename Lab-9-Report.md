@@ -31,7 +31,7 @@ We recognize the risk of time constraints as we approach final delivery. Our str
 
 ## Acceptance Testing Strategy
 
-Our strategy centers on *Validation, ensuring that we have "built the right thing" by meeting the expectations of our users and stakeholders. We will utilize a **Black-box testing* approach, focusing purely on the functional and non-functional behavior of the Neighborhood Accessibility Mapper without examining the internal backend code.
+Our strategy centers on Validation, ensuring that we have "built the right thing" by meeting the expectations of our users and stakeholders. We will utilize a **Black-box testing** approach, focusing purely on the functional and non-functional behavior of the Neighborhood Accessibility Mapper without examining the internal backend code.
 
 
 ## Data Strategy
