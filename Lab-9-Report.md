@@ -41,6 +41,26 @@ Our strategy centers on Validation, ensuring that we have "built the right thing
 - *Risk-based prioritisation.* Suites covering High-priority requirements (reporting, voting, routing, moderation) get exhaustive scripted coverage. Medium-priority requirements get smoke-level coverage. Low-priority items are exercised only opportunistically during exploratory sessions.
 - *Test policies.*  (i) Every form must be tested with valid input and with at least one invalid input from each of the lecture's data-range categories extreme (long strings, very large numbers), invalid combinations (e.g., ramp report with no nearby stair), (ii) Every authenticated action must be tested once while logged out to verify the auth gate.
 
+#### Acceptance process — stages we follow
+We mirror the six formal stages defined in the lecture to conduct a rigorous internal validation of the system before release:
+
+1.  *Define acceptance criteria* — established during the initial requirements review; each High-priority requirement has measurable pass conditions (e.g., "report reaches Verified status at ≥5 agreements & ≥60% ratio within 30s").
+2.  *Derive acceptance tests* — author the structured test cases using the "Expected Result" vs. "Actual Result" format; peer-review them against the requirements wiki for coverage gaps before execution.
+3.  *Run acceptance tests* — execute the scripts live within the development environment; a designated internal tester drives the UI while the team documents the results in the standardized test document.
+4.  *Negotiate test results* — for any "Fail" row, the team conducts a post-test review to decide if the deviation is a functional defect (requiring a GitHub issue), a requirement clarification, or an accepted technical limitation.
+5.  *Reject / accept the system* — the final release decision is made based on the aggregate performance: all High-priority cases must be marked "Pass" and no High-severity defects may remain open.
+
+#### Traceability chain
+To ensure accountability and project quality, every defect discovered is traced through a comprehensive chain: *Requirement ID → Test Case ID → Test Execution ID (session date + tester) → Defect ID (GitHub issue)*[cite: 1]. This mapping allows the team to identify exactly which requirement is threatened by a bug and which specific test will verify the eventual fix[cite: 1].
+
+#### Acceptance criteria (when is a requirement "accepted"?)
+A requirement is formally accepted by the team when *all* of the following conditions hold[cite: 1]:
+
+*   Every individual test step's *Actual Result* matches its *Expected Behavior* (Status = Pass)[cite: 1].
+*   The entire user flow completes without unhandled errors visible to the end-user or recorded in the backend server logs[cite: 1].
+*   The system's non-functional performance (response times and reliability) meets the pre-defined project standards[cite: 1].
+*   No open High-severity defects or blockers currently reference the specific requirement ID[cite: 1].
+
 ## Data Strategy
 
 Our data strategy is based on combining real-world observations with additional generated data to ensure both realism and sufficient system coverage.
