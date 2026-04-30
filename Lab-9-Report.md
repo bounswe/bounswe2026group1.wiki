@@ -81,6 +81,30 @@ Finally, we will validate the overall dataset by testing complete user flows, fr
 | | 3 | Tap the green route. | Turn-by-turn directions list opens with distance and ETA. | | | |
 | | 4 | Toggle "Ramp assisted". | Route is recomputed within 2s; the new route does not cross any obstacle pin tagged such as "Missing Ramp". | | | |
 
+### T-204: Guest User Filters Reports by Accessibility Tag
+
+**Stakeholder:** Guest visitor | **Priority:** High | **Goal:** Verify req. 1.1.1.1 — guests can search and filter without authentication.
+
+| T-204 | Step No | Instruction | Expected Behavior | Actual | Result | Note |
+|---|---|---|---|---|---|---|
+| | 1 | Open the web app in a private browser window (no session). | Map loads centered on user GPS in ≤5s. | | | |
+| | 2 | Open the filter panel and enable "Missing Ramp". | Pins not matching the tag are hidden; matching pins remain. | | | |
+| | 3 | Tap a pin. | Report detail drawer opens; existing comments are visible to the guest, but the comment input is replaced with a "Log in to leave a comment" message linking to `/login`. | | | |
+| | 4 | Tap the "Agree" (vote) button. | The app redirects to the Login page. | | | |
+
+---
+
+### T-205: Admin Moderates an Inappropriate Report
+
+**Stakeholder:** Admin | **Priority:** High | **Goal:** Verify req. 1.1.1.3 — admin can review and remove reports via dashboard.
+
+| T-205 | Step No | Instruction | Expected Behavior | Actual | Result | Note |
+|---|---|---|---|---|---|---|
+| | 1 | Log in as admin and open `/admin`. | Dashboard lists reports sorted by recency. | | | |
+| | 2 | Open a report flagged by ≥3 users. | Detail view shows reporter, photos, vote breakdown, and "Remove" / "Approve" buttons. | | | |
+| | 3 | Click "Remove". | Report is deleted. | | | |
+| | 4 | Refresh the public map. | The removed report's pin is gone. | | | |
+
 ---
 
 
