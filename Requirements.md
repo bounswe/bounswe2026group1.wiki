@@ -58,6 +58,9 @@ There are 3 types of users: Guest User, Registered User and Admin User.
 * **1.1.1.3.4** Admin users shall access a dedicated, secure web-based dashboard (Admin Panel) separated from the public map interface.
 * **1.1.1.3.5** Admin users shall be able to view a tabular list of all registered users, including their registration dates and current account statuses, within the Admin Panel.
 * **1.1.1.3.6** Admin users shall be able to filter, search, and review all submitted crowdsourced reports globally via a dedicated moderation feed in the Admin Panel.
+* **1.1.1.3.7** Admin users shall be able to create new registered user accounts with REGISTERED USER or ADMIN roles.
+* **1.1.1.3.8** Admin users shall be able to delete any registered user account; upon deletion, personal data shall be erased and all submitted content (reports, comments, validation votes) shall be anonymized and retained to maintain map integrity.
+* **1.1.1.3.9** Admin users shall be able to promote or demote any registered user's role between REGISTERED USER and ADMIN, except their own account.
 
 #### 1.1.2 Sign up & Login
 * **1.1.2.1** Users shall provide their real names, e-mail addresses, and passwords to sign up.
