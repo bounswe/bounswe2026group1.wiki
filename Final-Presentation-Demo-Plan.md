@@ -47,7 +47,7 @@
 ## 4. Roles
 
 *   **Burak Altunay** - Timer
-*   **Mert Özüstün** - Instructor Note Taker 
+*   **Mert Özüstün** - Driver
 *   **Yeldos Urashev** - Instructor Note Taker 
 *   **Mustafa Aytekin** - Note Taker
 *   **Mücahit Şimşek** - Presenter #1 (Mehmet - Profile & Routing)
