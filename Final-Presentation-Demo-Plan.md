@@ -7,7 +7,7 @@
 **User Scenarios:**
 *   **User 1 Scenario (Onboarding & Personalization - Mobile/Web):** Mehmet, a wheelchair user, logs into the app for the first time. He completes the quick interactive tutorial, navigates to his Profile to configure his specific routing needs (enabling "Wheelchair User" and setting custom report filters to avoid physical obstacles but ignore acoustic warnings), and generates a personalized route.
 *   **User 2 Scenario (Report Management & Fixing - Web):** Ahmet Bey, a local municipality representative (or Muhtar), logs into the web dashboard. He uses the new "Report Feed" feature to filter and search for community-reported obstacles in his district. He identifies a verified "Blocked" report that municipal workers recently repaired and submits a "Fix Request" to clear it from the map.
-*   **User 3 Scenario (Notification & Closing the Loop - Mobile):** Hasan, the student who originally reported the pothole weeks ago, receives a real-time push notification thanking her for her contribution and informing her that the issue has been fixed. The map updates dynamically to remove the obstacle.
+*   **User 3 Scenario (Notification & Closing the Loop - Mobile):** Hasan, the student who originally reported the road blockage weeks ago, receives a real-time push notification thanking her for her contribution and informing her that the issue has been fixed. The map updates dynamically to remove the obstacle.
 
 ---
 
@@ -16,14 +16,14 @@
 *   **0:00 - 1:15 (Efe):** **Introduction.** Welcome the audience to the final product demo. Briefly recap the core routing/reporting from the MVP, and introduce today's focus: completing the accessibility loop through Personalization, Administrative Tools, and Community Feedback (Notifications).
 *   **1:15 - 3:00 (Mücahit):** **Tutorial, Profile & Personalized Routing.** Authenticated as 'Mehmet' (a new wheelchair user). 
     *   Quickly click through the new **Tutorial** overlays explaining the map interface. 
-    *   Navigate to the **Profile** section. Demonstrate toggling the "Wheelchair Mode" and configuring **Custom Report Filters** (e.g., selecting to route around "Stairs" and "Potholes").
+    *   Navigate to the **Profile** section. Demonstrate toggling the "Wheelchair Mode" and configuring **Custom Report Filters** (e.g., selecting to route around "Stairs" and "Blocked Paths").
     *   Generate a route to show how the system respects these new profile filters, providing a seamless path.
 *   **3:00 - 4:45 (Osman):** **The Report Feed & Fix Mechanism.** Switch the screen to the Web App, logged in as 'Ahmet Bey' (Local Authority). 
     *   Navigate to the new **Report Feed** page. 
     *   Demonstrate the search and filtering capabilities by filtering for "Unresolved Issues" in the "North Campus" area. 
-    *   Locate a specific report titled "Deep Pothole on Pedestrian Path". Explain that the municipality repaired this yesterday. Click the **"Mark as Fixed"** button to initiate the resolution mechanism.
-*   **4:45 - 5:45 (Alaaddin):** **Notifications & Resolution.** Switch to a mobile screen mirror for 'Hasan', the original author of the pothole report. 
-    *   Show the mobile device receiving a live **Push Notification**: *"Good news! The 'Pothole' you reported has been fixed by the community/authorities."* 
+    *   Locate a specific report titled "Block on Pedestrian Path". Explain that the municipality repaired this yesterday. Click the **"Mark as Fixed"** button to initiate the resolution mechanism.
+*   **4:45 - 5:45 (Alaaddin):** **Notifications & Resolution.** Switch to a mobile screen mirror for 'Hasan', the original author of the road blocked report. 
+    *   Show the mobile device receiving a live **Push Notification**: *"Good news! The 'Block' you reported has been fixed by the community/authorities."* 
     *   Open the app from the notification, showing Hasan's report history where the status has changed from "Verified" to "Resolved/Fixed". Show the map to prove the obstacle is cleared.
 *   **5:45 - 6:30 (Efe):** **Wrap-up.** Summarize how the platform now connects all stakeholders: users report issues, authorities or community members fix them, and the original reporters are notified, creating a sustainable crowdsourced ecosystem. 
 *   **6:30 - 8:00+ (Efe / All):** **Q&A.** Open the floor for audience questions.
@@ -38,8 +38,8 @@
     *   'Hasan' (Standard user who previously submitted a negative report).
 *   **Pre-populated State:** 
     *   Mehmet's account must be in a "first login" state to trigger the tutorial.
-    *   The database must contain several dummy reports across different locations to demonstrate the Report Feed's filtering/search capabilities effectively.
-    *   Crucially, there must be a specific "Pothole" report authored by Hasan sitting in the "Verified" state, ready for Ahmet Bey to fix.
+    *   The database must contain several reports across different locations on Hisarüstü to demonstrate the Report Feed's filtering/search capabilities effectively.
+    *   Crucially, there must be a specific "Road blocked" report authored by Hasan sitting in the "Verified" state, ready for Ahmet Bey to fix.
 *   **System Configuration:** Push notifications must be properly configured and tested to ensure Hasan's device receives the alert instantly when Ahmet Bey clicks "Mark as Fixed".
 
 ---
