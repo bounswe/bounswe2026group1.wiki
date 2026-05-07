@@ -102,3 +102,6 @@
 
 # MVP Demo
 * [MVP Demo Plan](https://github.com/bounswe/bounswe2026group1/wiki/MVP-Demo-Plan)
+
+# Final Demo
+* [Final Demo Plan](https://github.com/bounswe/bounswe2026group1/wiki/Final-Presentation-Demo-Plan)
