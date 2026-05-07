@@ -3,7 +3,7 @@
 Discussed minor implementation details & decided on Final Demo flow.
 
 ## Final Demo Plan
-Link to Final Demo Plan Wiki Page [here](https://github.com/bounswe/bounswe2026group1/wiki/Final-Demo-Plan).
+Link to Final Demo Plan Wiki Page [here](https://github.com/bounswe/bounswe2026group1/wiki/Final-Representation-Demo-Plan).
 
 
 ## 🛠️ Individual Contributions
