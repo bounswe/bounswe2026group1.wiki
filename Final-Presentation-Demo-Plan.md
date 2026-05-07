@@ -6,7 +6,7 @@
 
 **User Scenarios:**
 *   **User 1 Scenario (Onboarding & Personalization - Mobile/Web):** Mehmet, a wheelchair user, logs into the app for the first time. He completes the quick interactive tutorial, navigates to his Profile to configure his specific routing needs (enabling "Wheelchair User" and setting custom report filters to avoid physical obstacles but ignore acoustic warnings), and generates a personalized route.
-*   **User 2 Scenario (Report Management & Fixing - Web):** Ahmet Bey, a local municipality representative (or Muhtar), logs into the web dashboard. He uses the new "Report Feed" feature to filter and search for community-reported obstacles in his district. He identifies a verified "Pothole" report that municipal workers recently repaired and submits a "Fix Request" to clear it from the map.
+*   **User 2 Scenario (Report Management & Fixing - Web):** Ahmet Bey, a local municipality representative (or Muhtar), logs into the web dashboard. He uses the new "Report Feed" feature to filter and search for community-reported obstacles in his district. He identifies a verified "Blocked" report that municipal workers recently repaired and submits a "Fix Request" to clear it from the map.
 *   **User 3 Scenario (Notification & Closing the Loop - Mobile):** Hasan, the student who originally reported the pothole weeks ago, receives a real-time push notification thanking her for her contribution and informing her that the issue has been fixed. The map updates dynamically to remove the obstacle.
 
 ---
