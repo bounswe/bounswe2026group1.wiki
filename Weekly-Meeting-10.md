@@ -33,9 +33,21 @@
 ## Action Items
 | Action Item | Owner | Due Date | Link |
 |------------|-------|----------|------|
-| Refactor backend category structure into a hierarchical system | Backend Team | Final Milestone | |
-| Standardize error handling and add indoor/outdoor polygon support | Backend Team | Final Milestone | |
-| Implement numerical input fields (optional) and Tutorial flow | Frontend Team | Final Milestone | |
-| Develop Feed/Notification screen and Customizable User Profiles | Frontend Team | Final Milestone | |
+| Web notifications | Yeldos Urashev | 08/05/2026 | [#410](https://github.com/bounswe/bounswe2026group1/issues/410) |
+| Web feed | Burak Altunay | 08/05/2026 | [#320](https://github.com/bounswe/bounswe2026group1/issues/320) |
+| Backend & web multiple media support | Mücahit Şimşek | 08/05/2026 | [#174](https://github.com/bounswe/bounswe2026group1/issues/174) |
+| Web video support | Mücahit Şimşek | 08/05/2026 | [#239](https://github.com/bounswe/bounswe2026group1/issues/239) |
+| Tutorial flow | Mücahit Şimşek | 08/05/2026 | [#372](https://github.com/bounswe/bounswe2026group1/issues/372) · [#373](https://github.com/bounswe/bounswe2026group1/issues/373) · [#374](https://github.com/bounswe/bounswe2026group1/issues/374) |
+| Web user preference selection (stair/tactile) | Alaaddin Eren Namlı | 08/05/2026 | [#366](https://github.com/bounswe/bounswe2026group1/issues/366) |
+| Indoor/outdoor polygon issue | Alaaddin Eren Namlı | 08/05/2026 | _no issue yet_ |
+| Backend report validator | Alaaddin Eren Namlı | 08/05/2026 | _no issue yet_ |
+| Dark mode | Alaaddin Eren Namlı | 08/05/2026 | [#278](https://github.com/bounswe/bounswe2026group1/issues/278) · [#284](https://github.com/bounswe/bounswe2026group1/issues/284) |
+| Report icons | Alaaddin Eren Namlı | 08/05/2026 | [#362](https://github.com/bounswe/bounswe2026group1/issues/362) |
+| Web report edit | Efe Feyzi Mantaroğlu | 08/05/2026 | _no issue yet_ |
+| Mobile feed | Efe Feyzi Mantaroğlu | 08/05/2026 | [#321](https://github.com/bounswe/bounswe2026group1/issues/321) |
+| Mobile fix section | Mert Özüstün | 08/05/2026 | [#402](https://github.com/bounswe/bounswe2026group1/issues/402) |
+| Mobile profile page | Osman Talha / Mert Özüstün | 08/05/2026 | [#300](https://github.com/bounswe/bounswe2026group1/issues/300) |
+| Update outstanding PRs | Mustafa | 08/05/2026 | — |
+| Web follow updates | Mustafa | 08/05/2026 | _no issue yet_ |
 
 ## Notes
