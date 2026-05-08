@@ -46,7 +46,7 @@
 | Web report edit | Efe Feyzi Mantaroğlu | 08/05/2026 | _no issue yet_ |
 | Mobile feed | Efe Feyzi Mantaroğlu | 08/05/2026 | [#321](https://github.com/bounswe/bounswe2026group1/issues/321) |
 | Mobile fix section | Mert Özüstün | 08/05/2026 | [#402](https://github.com/bounswe/bounswe2026group1/issues/402) |
-| Mobile profile page | Osman Talha / Mert Özüstün | 08/05/2026 | [#300](https://github.com/bounswe/bounswe2026group1/issues/300) |
+| Mobile profile page | Osman Talha | 08/05/2026 | [#300](https://github.com/bounswe/bounswe2026group1/issues/300) |
 | Update outstanding PRs | Mustafa | 08/05/2026 | — |
 | Web follow updates | Mustafa | 08/05/2026 | _no issue yet_ |
 
