@@ -21,7 +21,7 @@
 
 ## Discussion
 - We talked about what need to do, and where are we currently
-- We are currently behind on many features, but we will persevere and handle it like our number. As the group **1**
+- We are currently behind on many features, but we will persevere and handle it like our group number. **We are group number 1**.
 - Things we lack and are necessary
   - Notification on mobile/web
   - Selecting user preferences on mobile/web
