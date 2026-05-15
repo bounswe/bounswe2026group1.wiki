@@ -17,6 +17,9 @@
 
 </details>
 
+# Final Milestone Deliverables
+* [Final Milestone Deliverables](https://github.com/bounswe/bounswe2026group1/wiki/Final-Milestone-Deliverables)
+
 # MVP Deliverables
 * [Deliverables D1-D5](wiki/Deliverables-D1‐D5)
 * [Deliverables D6-D7](wiki/Deliverables-D6‐D7)
