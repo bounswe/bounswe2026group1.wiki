@@ -1133,6 +1133,115 @@ The test suite demonstrates release readiness across all three application tiers
    - Sole author of both CI workflows ([#131](https://github.com/bounswe/bounswe2026group1/pull/131), [#132](https://github.com/bounswe/bounswe2026group1/pull/132)), which prevented broken code from merging into `main` throughout the project.
    - Responded to a live supply-chain security incident during the course (axios malware) by immediately shipping a protective npm policy ([#138](https://github.com/bounswe/bounswe2026group1/pull/138)).
 
+### Mustafa Aytekin (Frontend / Backend)
+
+**Responsibilities:** On the React (Vite) web client, primary owner of the design system (M3 tokens, three-mode theme, the dark-mode polish PRs) and full-stack feature delivery this milestone: User search, self-delete + anonymization, location-label reverse geocoding, MP4/MOV video uploads, EN/TR i18n consolidation, voice-command accessibility mode, advanced map filter sidebar, close-button standardization across 8+ surfaces. Also reviewed teammates' web pull requests. Introduced the `feature/language` long-running integration-branch pattern to consolidate the ten-PR i18n stack into one PR.
+
+**Main Contributions:** Three-mode dark/light theme system (#285) and the dark-mode polish PRs that followed (#615 + 8 follow-up PRs); account self-delete with full backend anonymization; location-label reverse geocoding via Nominatim with graceful degradation; user-search by name or email mounted as a navbar dropdown; MP4/MOV video uploads in CreateReportPanel; advanced map filter sidebar with nested category and issue toggles; close-button red-tint standardization across 8+ surfaces. Voice-command accessibility mode and the EN/TR i18n consolidation were also implemented end-to-end and are open at submission as PRs #617 and #583. **48 merged PRs, 2 open, ~13 PR reviews this milestone.**
+
+**Significant Issues (Top 3 per category):**
+
+**Code-Related:**
+- [#612](https://github.com/bounswe/bounswe2026group1/issues/612): Card elevation broken in dark mode — `surface-container-lowest` was darker than `background`, inverting the M3 hierarchy across Leaderboard, Profile, UserProfile, UserSearch, Feed, MyReports, RoutingPrefs, and Notifications. Resolved in [PR #615](https://github.com/bounswe/bounswe2026group1/pull/615) by elevating callers one step. The elevation hierarchy (`background → surface-container-lowest → low → container → high → highest`) was written into the PR description so the follow-up polish PRs (#587, #620, #627, #629, #637) could point to the same rule.
+- [#594](https://github.com/bounswe/bounswe2026group1/issues/594) (Req 1.1.1.2.12): Account self-delete with anonymization — backend `DELETE /api/users/me` scrubs name / email / password / bio in place and bans the row while preserving attached reports / comments / votes; frontend Danger Zone with confirmation modal. The anonymization helper was designed to be reusable by admin-delete. Resolved in [PR #598](https://github.com/bounswe/bounswe2026group1/pull/598) (backend), [#610](https://github.com/bounswe/bounswe2026group1/pull/610) (bio + avatar clear), and [#608](https://github.com/bounswe/bounswe2026group1/pull/608) (web Danger Zone).
+- [#621 / #622](https://github.com/bounswe/bounswe2026group1/issues/621): Reports displayed raw `41.0825, 29.0420` coordinates instead of human-readable place names. Resolved in [PR #623](https://github.com/bounswe/bounswe2026group1/pull/623) by integrating Nominatim reverse geocoding at create time with the required User-Agent and a 3s timeout fallback, persisting a `locationLabel` column; frontend `mapReport` prefers the persisted label and falls back to rounded coords on legacy rows.
+
+**Non-Code-Related:**
+- [#624](https://github.com/bounswe/bounswe2026group1/issues/624): Dark-mode design audit on Profile edit controls and Create-custom-preset modal — identified that #612's elevation bump left input boxes invisible against their new parent surface, and that `CustomPresetEditorModal.jsx:155` still hardcoded `bg-white`. Combined into one issue with file:line refs; resolved in [PR #627](https://github.com/bounswe/bounswe2026group1/pull/627).
+- [#636]: Dark-mode polish for My Reports row cards + detail-modal chip elevation, following the broader dark-mode pass. Resolved in [PR #637](https://github.com/bounswe/bounswe2026group1/pull/637).
+- [#628](https://github.com/bounswe/bounswe2026group1/issues/628): Onboarding bullets visual inconsistency — bullets rendered without their parent card surface, breaking the tutorial's elevation hierarchy. Resolved in [PR #629](https://github.com/bounswe/bounswe2026group1/pull/629).
+
+**Pull Requests:** (50 total — 48 merged, 2 open at submission)
+
+**Open at submission:**
+- [#583](https://github.com/bounswe/bounswe2026group1/pull/583) **(open)**: `[Web][Backend]` EN/TR i18n (consolidated) — backend language-preference column + `MessageSource`-based localized error responses; full web translation sweep across every page and component. Consolidates ten contributing PRs (#533, #534, #547, #549, #551, #556, #558, #561, #563, #575).
+  - **Conflict resolution:** every parent rebase cascaded conflicts up the stack. Resolved by introducing the `feature/language` long-running integration branch, rebasing each leaf onto the new tip, and retargeting all PRs to that branch — converted ~30 pairwise rebases into one consolidated review surface.
+- [#617](https://github.com/bounswe/bounswe2026group1/pull/617) **(open)**: `[Web][Backend]` Voice command accessibility mode (closes #287, #286) — Web Speech API integration, deterministic command parser, navbar mic toggle with ARIA live region, backend `voiceCommandsEnabled` preference + `PATCH /api/users/me/voice-commands` endpoint, opt-in toggle on `/profile`.
+  - **Conflict resolution:** rebased on `main` after #615's dark-mode polish landed; kept the bumped elevation tokens and re-applied the Accessibility section on top.
+
+**Dark / light theme system + systemic dark-mode polish (10 PRs):**
+- [#285](https://github.com/bounswe/bounswe2026group1/pull/285): Dark/Light Mode With Theme Toggle — foundational three-mode (system/light/dark) theme aligned with mobile, dark map tiles wired through MapTiler. The base layer every subsequent dark-mode polish PR sat on top of.
+- [#615](https://github.com/bounswe/bounswe2026group1/pull/615): Dark-mode polish — elevate cards, fix medal chips, rank banner, feed chips across 8 surfaces (closes #612).
+- [#477](https://github.com/bounswe/bounswe2026group1/pull/477): Theme `/profile` and My Reports for Dark Mode.
+- [#479](https://github.com/bounswe/bounswe2026group1/pull/479): Theme Notification Dropdown for Dark Mode.
+- [#507](https://github.com/bounswe/bounswe2026group1/pull/507): Fix routing preferences cards in dark mode.
+- [#587](https://github.com/bounswe/bounswe2026group1/pull/587): Theme polish — UserProfile cards + notification dropdown surface consistency.
+- [#620](https://github.com/bounswe/bounswe2026group1/pull/620): CreateReportPanel — replace inline hex colors with theme tokens (closes #619).
+- [#627](https://github.com/bounswe/bounswe2026group1/pull/627): Dark-mode polish — About edit boxes + Create-custom-preset modal panel (closes #624).
+- [#629](https://github.com/bounswe/bounswe2026group1/pull/629): Onboarding bullets — wrap in elevated card (closes #628).
+- [#637](https://github.com/bounswe/bounswe2026group1/pull/637): Dark-mode polish — My Reports row cards + detail-modal chip elevation (closes #636).
+
+**Full-stack features (6 PRs):**
+- [#623](https://github.com/bounswe/bounswe2026group1/pull/623): `[Web][Backend]` Reverse-geocode + persist `locationLabel` on reports — Nominatim integration with User-Agent + 3s timeout + best-effort failure mode (Nominatim outage → label stays null → report still creates); web Feed cards and ReportPanel show place names instead of coordinates.
+- [#504](https://github.com/bounswe/bounswe2026group1/pull/504): `[Web][Backend]` User search by name or email (closes #307, #501) — backend pagination + search service, web `UserSearchPanel` mounted as navbar dropdown so search is one click away from anywhere.
+- [#500](https://github.com/bounswe/bounswe2026group1/pull/500): `[Web][Backend]` MP4/MOV video uploads in CreateReportPanel — backend content-type validation + S3 path, web preview and validation.
+- [#598](https://github.com/bounswe/bounswe2026group1/pull/598) + [#610](https://github.com/bounswe/bounswe2026group1/pull/610) + [#608](https://github.com/bounswe/bounswe2026group1/pull/608): Account self-delete + anonymization (Req 1.1.1.2.12) — backend `DELETE /api/users/me` with in-place PII scrub, bio + avatar S3 clear with failure tolerance, web Danger Zone with confirmation flow. Anonymization helper designed to be reusable by admin-delete.
+
+**i18n stack (10 contributing PRs, consolidated into #583):**
+- [#533](https://github.com/bounswe/bounswe2026group1/pull/533): `[Backend]` User language preference endpoint (closes #505).
+- [#534](https://github.com/bounswe/bounswe2026group1/pull/534): `[Web]` Language switcher (EN/TR) + react-i18next infrastructure (closes #292).
+- [#547](https://github.com/bounswe/bounswe2026group1/pull/547): Translate password rule labels on signup (closes #546).
+- [#549](https://github.com/bounswe/bounswe2026group1/pull/549): Translate FeedLocationPickerModal (closes #548).
+- [#551](https://github.com/bounswe/bounswe2026group1/pull/551): Translate CreateFixRequestPanel (closes #550).
+- [#556](https://github.com/bounswe/bounswe2026group1/pull/556): Translate measurement descriptions in ObjectTutorialModal (closes #553).
+- [#558](https://github.com/bounswe/bounswe2026group1/pull/558): Translate last hardcoded toast message (closes #557).
+- [#561](https://github.com/bounswe/bounswe2026group1/pull/561): `[Backend]` Localize validation + error messages (EN/TR) (closes #560).
+- [#563](https://github.com/bounswe/bounswe2026group1/pull/563): Send Accept-Language header so backend can localize errors (closes #562).
+- [#575](https://github.com/bounswe/bounswe2026group1/pull/575): Translate remaining hardcoded strings — Route, Report, CreateFix, Preset editor, Routing prefs, Avatar (closes #574).
+
+**Reports, map, create flow (10 PRs):**
+- [#473](https://github.com/bounswe/bounswe2026group1/pull/473): Map filter sidebar with nested category and issue toggles.
+- [#484](https://github.com/bounswe/bounswe2026group1/pull/484): Contextual "How to Measure" tutorial modal in CreateReportPanel (closes #483).
+- [#493](https://github.com/bounswe/bounswe2026group1/pull/493): Colour map markers by report type, fade unverified.
+- [#498](https://github.com/bounswe/bounswe2026group1/pull/498): Show place name in CreateReportPanel after dropping a pin.
+- [#467](https://github.com/bounswe/bounswe2026group1/pull/467): Delete from ReportPanel + Admin Edit/Delete gating (closes #431).
+- [#466](https://github.com/bounswe/bounswe2026group1/pull/466): Profile "routes planned" counter never incremented (closes #462) — diagnosed compound bug (`Home.jsx`'s `fetchRoutes()` missing the `Authorization` header, plus no TanStack Query invalidation of `currentUserKey`); 237/237 frontend tests passing on fix branch.
+- [#470](https://github.com/bounswe/bounswe2026group1/pull/470): Make toasts more visible.
+- [#523](https://github.com/bounswe/bounswe2026group1/pull/523): Show error toast when report submission fails (closes #522).
+- [#567](https://github.com/bounswe/bounswe2026group1/pull/567): My-location button always pan and surface geolocation errors (closes #566).
+- [#565](https://github.com/bounswe/bounswe2026group1/pull/565): Close (X) buttons high-contrast and consistent across 8+ surfaces (closes #564) — `bg-error/10 text-error hover:bg-error/20` standardized as the destructive-action affordance.
+
+**Auth, signup, login polish (6 PRs):**
+- [#378](https://github.com/bounswe/bounswe2026group1/pull/378): Implement descriptive password validation error messages (closes #377).
+- [#486](https://github.com/bounswe/bounswe2026group1/pull/486): Sign Up pill contrast and Log In spacing.
+- [#490](https://github.com/bounswe/bounswe2026group1/pull/490): Don't flash signup password rules red on first keystroke.
+- [#519](https://github.com/bounswe/bounswe2026group1/pull/519): Sign-up password warnings only turn red on submit attempt (closes #518).
+- [#521](https://github.com/bounswe/bounswe2026group1/pull/521): Stabilise hero image and spacing across login/signup transition (closes #520).
+- [#517](https://github.com/bounswe/bounswe2026group1/pull/517): Fix Filter button flicker on second click (closes #516).
+
+**Onboarding, chrome, responsive, infra (6 PRs):**
+- [#361](https://github.com/bounswe/bounswe2026group1/pull/361): Implement Mobile Bottom Sheet for Viewing Report Panel.
+- [#379](https://github.com/bounswe/bounswe2026group1/pull/379): Implement Responsive Design for Mobile Browsers.
+- [#348](https://github.com/bounswe/bounswe2026group1/pull/348): Optimize Logo and Optical Alignment.
+- [#475](https://github.com/bounswe/bounswe2026group1/pull/475): Make Navbar Logo a Home Link.
+- [#578](https://github.com/bounswe/bounswe2026group1/pull/578): Align onboarding tutorial close button with unified panel style (closes #576).
+- [#460](https://github.com/bounswe/bounswe2026group1/pull/460): Pass MapTiler key to frontend build — production tiles loaded with key, no more 401 on `mapcess.live`.
+
+**AI Transparency & Documentation:**
+
+Tool summary: Claude Code (Anthropic CLI, model Claude Opus, max mode): Code generation (component scaffolding, hooks, services, controllers), debugging (Spring Boot 4 / Jackson 3 regressions, Mockito injection issues, Docker port collisions, the `401 WWW-Authenticate: Basic` port-hijack diagnosis), independent UI / code auditing (the dark-mode + hardcoded-color sweeps that became #612 and #624), git-workflow planning (the `feature/language` integration-branch strategy), conflict resolution and PR / issue body drafting against the team template. Claude Code had read-write access to the local working tree; every change it produced was reviewed locally and validated via `npm run test:run` / `./mvnw test` before commit, and issue / PR bodies were copy-pasted into GitHub by hand. 
+
+Prompts: [Mustafa Aytekin — AI Usage](https://github.com/bounswe/bounswe2026group1/wiki/Mustafa-Aytekin-AI-Usage)
+
+**Individual Testing Efforts:**(Nominatim outage → label stays null → report still creates).
+- `ReportServiceTest` mock NominatimReverseGeocoder, commit `8d3338b`: covers the new reverse-geocoding dependency injected into `ReportService` after #623. Mockito's default null is exactly what the service is designed to tolerate (Nominatim outage → label stays null → report still creates).
+- `RegisteredUserServiceTest` anonymization paths, commit `2b6e35e`: bio + avatar URL clear, the no-avatar skip path, and S3 deletion-failure tolerance during anonymization (#609).
+- `RegisteredUserServiceTest` / controller self-delete, commit `73dbcac`: self-delete service paths and controller integration for `DELETE /api/users/me` (#594).
+- `CreateReportPanel.test.jsx` error toast, commit `c7d20c9`: `onError` invocation when report submission fails (#522).
+- `ReportPanel.test.jsx` media rendering, commit `895064c`: image vs. video rendering paths after MP4/MOV support (#239).
+- `Signup.test.jsx` password validation, commit `0c64220`: field-switch behavior and submit-attempt validation paths (#518).
+- `useUserSearch.test.jsx`, commit `03d4687`: debounce timing and authentication gating on the user-search hook (#307).
+- `userService.test.js` searchUsers URL composition, commit `de56cec`: query parameter encoding and URL construction (#307).
+- `RegisteredUserServiceTest` searchUsers, commit `6956002`: searchUsers service-layer paths and pagination (#501).
+- `S3MediaServiceTest` MOV upload, commit `fa2f7ae`: MOV content-type upload path after #500.
+- `Signup.test.jsx` neutral-then-red, commit `3ccbfab`: asserts neutral state while typing, red state after blur, for the password-rule indicators.
+
+**Additional Information:**
+- The UI / design issues I opened this milestone followed the team template strictly — file:line refs, scope, acceptance criteria, test plan — which kept the resulting PRs small and same-day mergeable.
+- Introduced the `feature/language` long-running integration-branch pattern for the i18n rollout. Converted a cascading ten-PR rebase chain into one PR (#583).
+- Documented the M3 elevation hierarchy (`background → surface-container-lowest → low → container → high → highest`) inside PR descriptions during the dark-mode polish pass, so each follow-up PR could point to the same written rule when bumping a surface.
+
+
 
 ---
 
