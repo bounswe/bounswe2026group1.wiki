@@ -41,6 +41,13 @@
   - [Onboarding Tutorial](https://github.com/user-attachments/assets/f505e3e4-f2f6-4953-a30d-dbdb2f6f981b) — New six-slide first-visit tutorial guiding new users through the app's
   core features, shown automatically on first login. ([`frontend/src/components/OnboardingTutorial.jsx`](https://github.com/bounswe/bounswe2026group1/blob/main/frontend/src/components/OnboardingTutorial.jsx))
   
+  - [Admin Dashboard](https://github.com/user-attachments/assets/20a778ca-5bcd-4946-8e7c-1e4e4631ef4f) — Role-gated admin
+  panel with a live stats overview (total/active/banned users, pending/verified reports, total comments) and
+  quick-link navigation to four management sections: [Users](https://github.com/user-attachments/assets/ccabc120-9fbf-429d-88ea-68a12dc81256) (ban/unban, role promotion, delete, paginated table),
+   [Reports](https://github.com/user-attachments/assets/a568986f-f644-4878-9d58-f15e2d6a72f6) (status change, multi-filter by type/environment/date, delete), [Comments](https://github.com/user-attachments/assets/363bd775-4bf4-4960-bdb7-33155c0c8a04), and [Validations](https://github.com/user-attachments/assets/4bf71d2e-bf49-44c6-b684-2048fd7b6747).
+  ([`frontend/src/pages/admin/AdminDashboardPage.jsx`](https://github.com/bounswe/bounswe2026group1/blob/main/frontend/src/pages/admin/AdminDashboardPage.jsx), [`frontend/src/pages/admin/AdminUsersPage.jsx`](https://github.com/bounswe/bounswe2026group1/blob/main/frontend/src/pages/admin/AdminUsersPage.jsx),
+  [`frontend/src/pages/admin/AdminReportsPage.jsx`](https://github.com/bounswe/bounswe2026group1/blob/main/frontend/src/pages/admin/AdminReportsPage.jsx))
+
   **Mobile:**
 
   - [Community Feed Screen](https://github.com/user-attachments/assets/f1309d14-3dbc-4aa6-9d62-96294f3b56c7) — New screen (formerly the stub Reports tab) with a paginated,
