@@ -384,7 +384,7 @@
 
 **API Documentation**
 
-- [Link to your live API documentation]
+- [https://api.mapcess.live/swagger-ui/index.html](https://api.mapcess.live/swagger-ui/index.html)
 
 **Sample Usage Scenarios**
 
