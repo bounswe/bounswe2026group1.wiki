@@ -978,7 +978,7 @@ The test suite demonstrates release readiness across all three application tiers
       1. **Gemini** — used for issue writing and milestone planning. It helped draft and refine the wording of GitHub issues, break larger features into clear and actionable sub-tasks, and reason about the scope and sequencing of work before implementation began.
       2. **Claude** — used through a dedicated Claude Project for design, planning, and technical guidance. It supported planning the design of new subsystems (gamification, leaderboard, and custom routing profiles) before coding, answering technical questions across the stack (Spring Boot, Docker, React, Flutter), brainstorming the hierarchical report category model, and reviewing pull requests.
       3. **Claude Code** — used for the hands-on implementation work: turning the designs and plans into backend, web, and mobile code, refactoring existing code, and writing and expanding unit tests.
-   2. **Prompts:** A comprehensive log of the prompts used is maintained in a separate document. [Link to prompts](https://github.com/bounswe/bounswe2026group1/wiki/Alaaddin-Eren-Naml%C4%B1-AI-Usage)
+   2. **Prompts:** A set of representative example prompts, organized by tool and chat, is provided in a separate document. [Link to prompts](https://github.com/bounswe/bounswe2026group1/wiki/Alaaddin-Eren-Naml%C4%B1-AI-Usage)
 
 6. **Individual Testing Efforts:**
    1. *Delete report endpoint tests* (commit `e13e3b3`): unit tests for the delete-report endpoint.
