@@ -111,7 +111,6 @@
 | Mert Özüstün | Led the full mobile feature set for the final milestone: new report model and taxonomy, profile/user pages, notifications, dark mode, pin-based routing, multiple media upload, user search, accessibility preferences, advanced feed and map filters, fix requests with media, GeoJSON adoption, and missing measurements contribution flow (including a backend endpoint). Owned the complete mobile-side API integration lifecycle from model updates through to UX polish and last-minute bug fixes. | PRs: [#428](https://github.com/bounswe/bounswe2026group1/pull/428), [#572](https://github.com/bounswe/bounswe2026group1/pull/572), [#614](https://github.com/bounswe/bounswe2026group1/pull/614) — Issues: [#611](https://github.com/bounswe/bounswe2026group1/issues/611), [#571](https://github.com/bounswe/bounswe2026group1/issues/571),[#440](https://github.com/bounswe/bounswe2026group1/issues/440) |
 | Mücahit Şimşek | - | - |
 | Yeldos Urashev | - | - |
-| [Name]      | [Summary]               | [Link [#1 (closed)]], [Link [#2 (closed)]] |
 
 ### 4.2 Status of Requirements
 
