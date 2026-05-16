@@ -1397,7 +1397,7 @@ Contributed across backend, web frontend, and mobile — covering both core feat
    1. **Tool summary:**
       1. **Google Gemini:** Used for researching API documentation (AWS S3 SDK, OpenRouteService), understanding framework patterns (Spring Boot JPA, React hooks lifecycle), and brainstorming design alternatives for backward-compatible API changes.
       2. **Antigravity:** Used as an AI coding assistant for code scaffolding, debugging complex algorithms (especially routing logic), writing unit tests, and reviewing code for potential issues such as memory leaks and authorization gaps.
-   2. **Prompts:** [https://github.com/bounswe/bounswe2026group1/wiki/M%C3%BCcahit-%C5%9Eim%C5%9Fek-AI-Usage]
+   2. **Prompts:** [AI-Usage](https://github.com/bounswe/bounswe2026group1/wiki/M%C3%BCcahit-%C5%9Eim%C5%9Fek-AI-Usage)
 
 6. **Individual Testing Efforts:**
    1. **`MediaControllerTest` updates, (PR #436):** Added assertions for the multi-file upload path, including verification of the dual `mediaUrl` / `mediaUrls` response shape and the rollback behavior when one of N files fails mid-upload.
