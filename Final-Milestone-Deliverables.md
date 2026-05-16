@@ -388,80 +388,489 @@
 
 **Sample Usage Scenarios**
 
-**Scenario 1: [Name of Scenario]**
-
-- **Endpoint:** `[METHOD] /api/path`
-
-- **Scenario Description:** [Description]
-
-- **The Request:**
-
-  ```bash
-  curl -X POST "https://api.example.com/path" \
-    -H "Authorization: Bearer token" \
-    -H "Content-Type: application/json" \
-    -d '{
-      "field": "value"
-    }'
-  ```
-
-- **The Response:**
-
-  ```json
+**Scenario 1: Plan an Accessible Route for a Wheelchair User**
+* **Endpoint:** `POST /api/routes`
+* **Scenario Description:** A wheelchair user requests a route that cross-references verified crowdsourced obstacle reports against their accessibility profile to calculate multiple safe paths.
+* **The Request:**
+```bash
+curl -X 'POST' \
+  'https://api.mapcess.live/api/routes' \
+  -H 'accept: */*' \
+  -H 'Content-Type: application/json' \
+  -d '{
+  "start": {
+    "type": "Point",
+    "coordinates": [
+      29.04746532440186,
+      41.08788273100824
+    ]
+  },
+  "end": {
+    "type": "Point",
+    "coordinates": [
+      29.048012495040897,
+      41.08578093006705
+    ]
+  },
+  "mode": "WALKING"
+}'
+```
+* **The Response:**
+```json
+[
   {
-    "field": "value"
-  }
-  ```
-
-**Scenario 2: [Name of Scenario]**
-
-- **Endpoint:** `[METHOD] /api/path`
-
-- **Scenario Description:** [Description]
-
-- **The Request:**
-
-  ```bash
-  curl -X POST "https://api.example.com/path" \
-    -H "Authorization: Bearer token" \
-    -H "Content-Type: application/json" \
-    -d '{
-      "field": "value"
-    }'
-  ```
-
-- **The Response:**
-
-  ```json
+    "routeLabel": "Fastest Route",
+    "distanceMeters": 242.9,
+    "durationSeconds": 174.9,
+    "mode": "WALKING",
+    "geometry": "i~wyF}ihpDZGx@GhACrB[p@Q^I`A]?B",
+    "geoJsonGeometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          29.04751,
+          41.08789
+        ],
+        [
+          29.04755,
+          41.08775
+        ],
+        [
+          29.04759,
+          41.08746
+        ],
+        [
+          29.04761,
+          41.08709
+        ],
+        [
+          29.04775,
+          41.08651
+        ],
+        [
+          29.04784,
+          41.08626
+        ],
+        [
+          29.04789,
+          41.0861
+        ],
+        [
+          29.04804,
+          41.08577
+        ],
+        [
+          29.04802,
+          41.08577
+        ]
+      ]
+    },
+    "steps": [
+      {
+        "instruction": "Head south on 5. Sokak",
+        "maneuverType": ""
+      },
+      {
+        "instruction": "Turn right onto Hisarüstü Nispetiye Caddesi",
+        "maneuverType": ""
+      },
+      {
+        "instruction": "Arrive at Hisarüstü Nispetiye Caddesi, on the right",
+        "maneuverType": ""
+      }
+    ],
+    "hasObstacles": true,
+    "nodeCoordinates": null,
+    "preferred": false
+  },
   {
-    "field": "value"
-  }
-  ```
-
-**Scenario 3: [Name of Scenario]**
-
-- **Endpoint:** `[METHOD] /api/path`
-
-- **Scenario Description:** [Description]
-
-- **The Request:**
-
-  ```bash
-  curl -X POST "https://api.example.com/path" \
-    -H "Authorization: Bearer token" \
-    -H "Content-Type: application/json" \
-    -d '{
-      "field": "value"
-    }'
-  ```
-
-- **The Response:**
-
-  ```json
+    "routeLabel": "Accessible Route",
+    "distanceMeters": 391.6,
+    "durationSeconds": 281.9,
+    "mode": "WALKING",
+    "geometry": "i~wyF}ihpDG@qAK?YPi@r@{@`CeAzATf@HVP`@n@JDND\\T`A]?B",
+    "geoJsonGeometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          29.04751,
+          41.08789
+        ],
+        [
+          29.0475,
+          41.08793
+        ],
+        [
+          29.04756,
+          41.08834
+        ],
+        [
+          29.04769,
+          41.08834
+        ],
+        [
+          29.0479,
+          41.08825
+        ],
+        [
+          29.0482,
+          41.08799
+        ],
+        [
+          29.04855,
+          41.08734
+        ],
+        [
+          29.04844,
+          41.08688
+        ],
+        [
+          29.04839,
+          41.08668
+        ],
+        [
+          29.0483,
+          41.08656
+        ],
+        [
+          29.04806,
+          41.08639
+        ],
+        [
+          29.04803,
+          41.08633
+        ],
+        [
+          29.048,
+          41.08625
+        ],
+        [
+          29.04789,
+          41.0861
+        ],
+        [
+          29.04804,
+          41.08577
+        ],
+        [
+          29.04802,
+          41.08577
+        ]
+      ]
+    },
+    "steps": [
+      {
+        "instruction": "Head north on 5. Sokak",
+        "maneuverType": ""
+      },
+      {
+        "instruction": "Turn right onto Gül Sokağı",
+        "maneuverType": ""
+      },
+      {
+        "instruction": "Turn slight right onto 4. Sokağı",
+        "maneuverType": ""
+      },
+      {
+        "instruction": "Turn left onto 5. Sokak",
+        "maneuverType": ""
+      },
+      {
+        "instruction": "Turn right onto Hisarüstü Nispetiye Caddesi",
+        "maneuverType": ""
+      },
+      {
+        "instruction": "Arrive at Hisarüstü Nispetiye Caddesi, on the right",
+        "maneuverType": ""
+      }
+    ],
+    "hasObstacles": false,
+    "nodeCoordinates": null,
+    "preferred": false
+  },
   {
-    "field": "value"
+    "routeLabel": "Wheelchair Route",
+    "distanceMeters": 391.6,
+    "durationSeconds": 282.7,
+    "mode": "WHEELCHAIR",
+    "geometry": "i~wyF}ihpDG@qAK?YPi@r@{@`CeAzATf@HVP`@n@JDND\\T`A]?B",
+    "geoJsonGeometry": {
+      "type": "LineString",
+      "coordinates": [
+        [
+          29.04751,
+          41.08789
+        ],
+        [
+          29.0475,
+          41.08793
+        ],
+        [
+          29.04756,
+          41.08834
+        ],
+        [
+          29.04769,
+          41.08834
+        ],
+        [
+          29.0479,
+          41.08825
+        ],
+        [
+          29.0482,
+          41.08799
+        ],
+        [
+          29.04855,
+          41.08734
+        ],
+        [
+          29.04844,
+          41.08688
+        ],
+        [
+          29.04839,
+          41.08668
+        ],
+        [
+          29.0483,
+          41.08656
+        ],
+        [
+          29.04806,
+          41.08639
+        ],
+        [
+          29.04803,
+          41.08633
+        ],
+        [
+          29.048,
+          41.08625
+        ],
+        [
+          29.04789,
+          41.0861
+        ],
+        [
+          29.04804,
+          41.08577
+        ],
+        [
+          29.04802,
+          41.08577
+        ]
+      ]
+    },
+    "steps": [
+      {
+        "instruction": "Head north on 5. Sokak",
+        "maneuverType": ""
+      },
+      {
+        "instruction": "Turn right onto Gül Sokağı",
+        "maneuverType": ""
+      },
+      {
+        "instruction": "Turn slight right onto 4. Sokağı",
+        "maneuverType": ""
+      },
+      {
+        "instruction": "Turn left onto 5. Sokak",
+        "maneuverType": ""
+      },
+      {
+        "instruction": "Turn right onto Hisarüstü Nispetiye Caddesi",
+        "maneuverType": ""
+      },
+      {
+        "instruction": "Arrive at Hisarüstü Nispetiye Caddesi, on the right",
+        "maneuverType": ""
+      }
+    ],
+    "hasObstacles": false,
+    "nodeCoordinates": null,
+    "preferred": false
   }
-  ```
+]
+```
+
+
+**Scenario 2: Verify a Report (Triggering Gamification & Status Transition)**
+* **Endpoint:** `POST /api/reports/{id}/verify`
+* **Scenario Description:** A registered user casts an "agree" vote on a pending report. The system awards 5 gamification points, updates vote tallies, and — if this vote meets the 5-vote / 60%-agree threshold — automatically transitions the report to VERIFIED status, awarding a 20-point bonus to the author and 15-point bonuses to aligned voters.
+* **The Request:**
+```bash
+curl -X 'POST' \
+  'https://api.mapcess.live/api/reports/13/verify' \
+  -H 'accept: */*' \
+  -H 'Authorization: Bearer eyJhbGciOiJIUzUxMiJ9...<truncated>' \
+  -d ''
+```
+* **The Response:**
+```json
+{
+  "reportId": 13,
+  "userId": 2,
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      29.035341739654545,
+      41.08836158269339
+    ]
+  },
+  "latitude": 41.08836158269339,
+  "longitude": 29.035341739654545,
+  "description": "There is no ramp!",
+  "reportType": "OBSTACLE",
+  "environment": "OUTDOOR",
+  "status": "VERIFIED",
+  "agrees": 5,
+  "disagrees": 0,
+  "publishDate": "2026-05-16T16:32:52.444607Z",
+  "fixedAt": null,
+  "mediaIds": [],
+  "mediaUrls": [],
+  "userVote": "AGREE",
+  "activeFixRequest": null,
+  "objects": [
+    {
+      "id": 43,
+      "objectType": "RAMP",
+      "issues": [
+        "MISSING"
+      ],
+      "measurements": "{}",
+      "warnings": []
+    }
+  ],
+  "entryGeometry": null,
+  "exitGeometry": null,
+  "entryLatitude": null,
+  "entryLongitude": null,
+  "exitLatitude": null,
+  "exitLongitude": null,
+  "lastEditedByUserId": null,
+  "authorTopBadge": "TOP_10",
+  "locationLabel": "Cengiz Topel Caddesi, Etiler Mahallesi"
+}
+```
+
+**Scenario 3: Submit a Fix Request with Evidence Photos**
+* **Endpoint:** `POST /api/reports/{reportId}/fix-requests`
+* **Scenario Description:** A registered user reports that a previously verified obstacle has been fixed by uploading photographic evidence. This creates a new fix request that other users can vote on. Once it reaches 5 agree votes at 60% ratio, the parent report automatically transitions to FIXED status.
+* **The Request:**
+```bash
+curl -X 'POST' \
+  'https://api.mapcess.live/api/reports/13/fix-requests?files=string&description=It%20is%20fixed.' \
+  -H 'accept: */*' \
+  -H 'Authorization: Bearer eyJhbGciOiJIUzUxMiJ9...<truncated>' \
+  -H 'Content-Type: multipart/form-data' \
+  -F 'files=@"Ekran görüntüsü 2026-05-16 191012.png";type=image/png' \
+  -F 'description=string'
+```
+* **The Response:**
+```json
+{
+  "id": 1,
+  "reportId": 13,
+  "submittedByUserId": 2,
+  "submittedByName": "Alice Example",
+  "description": "string,It is fixed.",
+  "state": "OPEN",
+  "agrees": 0,
+  "disagrees": 0,
+  "createdAt": "2026-05-16T16:42:02.789630500Z",
+  "resolvedAt": null,
+  "mediaUrls": [
+    "https://bounswe2026-group1.s3.amazonaws.com/d7290801-be94-46ce-b632-d4909a70c11e_Ekran görüntüsü 2026-05-16 191012.png"
+  ],
+  "userVote": null
+}
+```
+
+**Scenario 4: Contribute Measurements to a Report Object**
+* **Endpoint:** `PATCH /api/reports/{id}/objects/{objectId}/measurements`
+* **Scenario Description:** A registered user contributes the missing exact width and slope measurements of a ramp for an existing accessibility report. Any signed-in user can fill in measurement gaps — not only the report's author — enabling collaborative crowdsourced data enrichment.
+* **The Request:**
+```bash
+curl -X 'PATCH' \
+  'https://api.mapcess.live/api/reports/13/objects/44/measurements' \
+  -H 'accept: */*' \
+  -H 'Authorization: Bearer eyJhbGciOiJIUzUxMiJ9...<truncated>' \
+  -H 'Content-Type: application/json' \
+  -d '{
+  "values": {
+    "width_cm": 120,
+    "slope_percent": 9
+  }
+}'
+```
+* **The Response:**
+```json
+{
+  "reportId": 13,
+  "userId": 2,
+  "geometry": {
+    "type": "Point",
+    "coordinates": [
+      29.035341739654545,
+      41.08836158269339
+    ]
+  },
+  "latitude": 41.08836158269339,
+  "longitude": 29.035341739654545,
+  "description": "There is no ramp!",
+  "reportType": "OBSTACLE",
+  "environment": "OUTDOOR",
+  "status": "VERIFIED",
+  "agrees": 5,
+  "disagrees": 0,
+  "publishDate": "2026-05-16T16:32:52.444607Z",
+  "fixedAt": null,
+  "mediaIds": [],
+  "mediaUrls": [],
+  "userVote": null,
+  "activeFixRequest": {
+    "id": 1,
+    "reportId": 13,
+    "submittedByUserId": 2,
+    "submittedByName": "Alice Example",
+    "description": "string,It is fixed.",
+    "state": "OPEN",
+    "agrees": 0,
+    "disagrees": 0,
+    "createdAt": "2026-05-16T16:42:02.789631Z",
+    "resolvedAt": null,
+    "mediaUrls": [
+      "https://bounswe2026-group1.s3.amazonaws.com/d7290801-be94-46ce-b632-d4909a70c11e_Ekran görüntüsü 2026-05-16 191012.png"
+    ],
+    "userVote": null
+  },
+  "objects": [
+    {
+      "id": 44,
+      "objectType": "RAMP",
+      "issues": [
+        "TOO_STEEP"
+      ],
+      "measurements": "{\"width_cm\":120,\"slope_percent\":9}",
+      "warnings": []
+    }
+  ],
+  "entryGeometry": null,
+  "exitGeometry": null,
+  "entryLatitude": null,
+  "entryLongitude": null,
+  "exitLatitude": null,
+  "exitLongitude": null,
+  "lastEditedByUserId": 3,
+  "authorTopBadge": "TOP_10",
+  "locationLabel": "Cengiz Topel Caddesi, Etiler Mahallesi"
+}
+```
+
 
 ### 4.4 User Interface / User Experience
 
