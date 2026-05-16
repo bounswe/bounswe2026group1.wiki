@@ -1818,7 +1818,7 @@ Prompts: [Mustafa Aytekin — AI Usage](https://github.com/bounswe/bounswe2026gr
 ## 6. Final Software Release & Setup
 
 - **Release Tag:** `final-milestone`
-- **Live Deployment:** [URL]
-- **README Instructions:** [Link to README.md]
-- **Docker Setup:** [Link to docker-compose.yml]
-- **Mobile APK:** [Link to release asset]
+- **Live Deployment:** www.mapcess.live
+- **README Instructions:** https://github.com/bounswe/bounswe2026group1/blob/main/README.md
+- **Docker Setup:** https://github.com/bounswe/bounswe2026group1/blob/main/docker-compose.local.yml
+- **Mobile APK:** https://github.com/bounswe/bounswe2026group1/releases/tag/final-milestone
