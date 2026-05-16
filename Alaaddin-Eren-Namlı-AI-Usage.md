@@ -1,8 +1,9 @@
 # AI Prompt Log — Alaaddin Eren Namlı (Backend)
 
-This document is the comprehensive log of the AI prompts I used during the final
-milestone of the CMPE 354 Spring 2026 project (Mapcess). It accompanies the
-**AI Transparency & Documentation** section of my individual contribution report.
+This document collects representative example prompts I used during the final
+milestone of the CMPE 354 Spring 2026 project (Mapcess), organized by tool and by
+chat. It accompanies the **AI Transparency & Documentation** section of my
+individual contribution report.
 
 ## Workflow & Methodology
 
