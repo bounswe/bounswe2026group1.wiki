@@ -1226,7 +1226,7 @@ The test suite demonstrates release readiness across all three application tiers
    3. ...
    4. [Test n Name, Commit #ID]: [Brief explanation]
 7. **Additional Information:**
-### Burak Altunay (Backend)
+### Burak Altunay (Backend / Frontend)
 
 1. **Responsibilities:** Backend feed infrastructure, spatial query optimization, and routing logic correctness — designing and implementing the paginated reports feed endpoint, integrating PostGIS/Hibernate Spatial for proximity-based discovery, and fixing the obstacle-routing fallback for authenticated users with default preferences. Also responsible for cross-platform test coverage improvements (backend unit/integration tests, web frontend Jest/RTL tests, mobile Flutter tests) and UI cleanup across web and mobile.
 
@@ -1267,6 +1267,7 @@ The test suite demonstrates release readiness across all three application tiers
    5. **Mobile widget & unit tests, PR [#573](https://github.com/bounswe/bounswe2026group1/pull/573):** Flutter unit tests for data parsing and state management; widget tests confirming core screens render without overflow; mock services simulating network responses. `flutter test` passes with zero failures.
 
 7. **Additional Information:** 
+Contributed across backend, web frontend, and mobile — covering both core feature work (spatial feed, routing fix) and quality improvements (test coverage, UI cleanup). The PostGIS integration replaced a geometrically inaccurate in-memory approach and laid scalable groundwork for location-based features. Attended all weekly team meetings and contributed to milestone planning and coordination throughout the final milestone.
 ### Efe Mantaroğlu (Backend)
 
 1. **Responsibilities:** Primary owner of the Spring Boot backend — domain
