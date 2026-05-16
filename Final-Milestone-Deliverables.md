@@ -1576,6 +1576,49 @@ Contributed across backend, web frontend, and mobile — covering both core feat
 
    - Of the 172 pull requests opened this milestone, I authored 31 (~18.0%) and reviewed 27 (~15.7%), pulling and testing the reviewed PRs locally to make sure the app worked correctly before merge.
 
+### Mücahit Şimşek (Backend)
+
+1. **Responsibilities:**
+   - Designing and implementing backend API endpoints for the media management subsystem (upload, edit, delete) on Spring Boot.
+   - Maintaining AWS S3 integration for media storage with atomic upload guarantees.
+   - Owning the wheelchair-accessible routing pipeline: debugging direction-detection logic and refining accessibility hazard constraints.
+   - Coordinating with the Web subgroup to keep the JSON contract consistent across multi-file workflows.
+   - Writing and updating unit tests for newly added service- and controller-layer logic.
+
+2. **Main Contributions:**
+   - **End-to-end "Multiple Media" feature.** Drove the full migration from single-file to multi-file uploads. On the backend, refactored `POST /api/reports/{id}/media` to accept `MultipartFile[]`, introduced an *all-or-nothing* atomic upload strategy against S3 with automatic rollback on partial failures, and evolved the response contract from a single `mediaUrl` to a `[{id, url}]` array so the frontend can manage individual media items. Extended the same capabilities to the report **edit** flow, including `mediaIdsToRemove` for targeted deletion of orphaned S3 files. Also delivered the corresponding frontend pieces — drag-and-drop in `CreateReportPanel`, thumbnail previews, client-side validation (max 5 files / 15 MB / JPG-PNG), and multi-file support in the Fix Request panel.
+   - **Authorization hardening.** Discovered and patched a security loophole where any authenticated user could edit any report or upload media to it. Added ownership checks in both `ReportService` and `MediaController`, restricting modification rights to the report's original author or an admin.
+   - **Wheelchair routing fix.** Diagnosed and resolved a critical routing failure on curved campus paths where the algorithm used haversine distance to pick ramp entry points — causing ramps to be entered in reverse and OpenRouteService to return `null`. Replaced the heuristic with polyline-index-based chronological ordering and added a bounding-box fallback when `fastestResult` is unavailable.
+   - **Routing constraint refinement.** Expanded the `RoutingConstraint` hazard catalog (insufficient landing areas, low handrails, uneven sidewalks, unramped level differences, irregular steps, missing nosing strips, unguided pedestrian crossings) and strictly validated mappings against the core `IssueType` catalog to prevent dead polygon generation across all travel presets.
+
+3. **Significant Issues (Top 3 per category):**
+   - **Code-Related:**
+     - **Issue [#559](https://github.com/bounswe/bounswe2026group1/issues/559) — Multiple Media Editing & Authorization:** Extended the report update lifecycle to support adding/removing multiple media files and exposed `mediaIds` on `ReportResponse`. Closed a critical security gap by introducing ownership-based access control on every modification path.
+     - **Issue [#625](https://github.com/bounswe/bounswe2026group1/issues/625) — Wheelchair Routing Direction Bug:** Fixed massive-detour failures caused by ramp entry/exit points being resolved by straight-line distance on curved paths; replaced with polyline-index ordering and a safe fallback.
+     - **Issue [#434](https://github.com/bounswe/bounswe2026group1/issues/434) — Multi-File Media Upload (Backend):** Refactored the media upload endpoint to support multiple files with atomic S3 semantics and proper Swagger compatibility (`MULTIPART_FORM_DATA_VALUE`), while preserving the legacy `mediaUrl` field for backward compatibility.
+   - **Non-Code-Related:**
+4. **Pull Requests:**
+   - **[#436](https://github.com/bounswe/bounswe2026group1/pull/436) — [Backend] Refactor Media Upload to Support Multiple File:** Refactored `POST /api/reports/{id}/media` from `MultipartFile` to `MultipartFile[]`, implemented an all-or-nothing S3 upload with rollback on failure, and added a backward-compatible response carrying both `mediaUrl` and `mediaUrls`.
+   - **[#450](https://github.com/bounswe/bounswe2026group1/pull/450) — [Backend] Return Media IDs in the Upload Response:** Modified `ReportService.addMediaToReportBatch` to return saved `Media` entities and rebuilt the controller response into a `[{id, url}]` array so the frontend can target specific media items.
+   - **[#509](https://github.com/bounswe/bounswe2026group1/pull/509) — [Web] Implement Uploading Multiple Media Files:** Added drag-and-drop and a multi-file picker to `CreateReportPanel` with client-side validations (max 5 files, 15 MB cap, JPG/PNG only), thumbnail previews, and `FormData`-based fetch logic parsing the new `[{id, url}]` payload.
+     - *Dependency coordination:* This PR was explicitly blocked on #450 — the new UI required the updated JSON contract to be on `main` first. I flagged this in the PR description and coordinated the merge order with reviewers to avoid breaking the frontend build.
+   - **[#569](https://github.com/bounswe/bounswe2026group1/pull/569) — [Backend] Implement Multiple Media Files when Editing Reports:** Closed an authorization loophole, wired `mediaIdsToRemove` through to `S3MediaService` to delete orphaned files on report edits, and exposed `mediaIds` on `ReportResponse` for frontend mapping.
+   - **[#582](https://github.com/bounswe/bounswe2026group1/pull/582) — [Web] Implement Multiple Media for Fix Request:** Extended `CreateFixRequestPanel` to support up to 5 photos with per-thumbnail removal and a capacity indicator; reused `ImageCarousel` (with a new optional `className` prop) on `ReportPanel` for the evidence section. Also fixed a `useEffect` cleanup bug that was revoking blob URLs immediately after creation.
+   - **[#626](https://github.com/bounswe/bounswe2026group1/pull/626) — [Backend] Fix Wheelchair Routing for Ramp Reports:** Added a `findMinIndex` helper and rewrote the "Candidate B" ramp-direction logic to use polyline-index chronological ordering instead of haversine distance, with a bounding-box fallback when `fastestResult` is unavailable.
+   - **[#639](https://github.com/bounswe/bounswe2026group1/pull/639) — [Backend] Refine Routing Constraints:** Expanded `RoutingConstraint` to include the *insufficient landing area* hazard so the routing engine can avoid the affected ramp/sidewalk segments. (Small scope — no separate issue opened, flagged transparently in the PR description.)
+   - **[#653](https://github.com/bounswe/bounswe2026group1/pull/653) — [Backend] Fix Routing Presets and Profiles:** Updated constraint mappings across all travel profiles to cover low handrails, damaged sidewalks, unramped level differences, irregular steps, missing nosing strips, and unguided pedestrian crossings; strictly validated mappings against the `IssueType` catalog to prevent dead polygon generation. (Small scope — no separate issue opened.)
+
+5. **AI Transparency & Documentation:**
+   1. **Tool summary:**
+      1. **Google Gemini:** Used for researching API documentation (AWS S3 SDK, OpenRouteService), understanding framework patterns (Spring Boot JPA, React hooks lifecycle), and brainstorming design alternatives for backward-compatible API changes.
+      2. **Antigravity:** Used as an AI coding assistant for code scaffolding, debugging complex algorithms (especially routing logic), writing unit tests, and reviewing code for potential issues such as memory leaks and authorization gaps.
+   2. **Prompts:** [Link to prompts stored in the GitHub Wiki of the repository]
+
+6. **Individual Testing Efforts:**
+   1. **`MediaControllerTest` updates, (PR #436):** Added assertions for the multi-file upload path, including verification of the dual `mediaUrl` / `mediaUrls` response shape and the rollback behavior when one of N files fails mid-upload.
+   2. **`MediaControllerTest` updates, (PR #450):** Updated assertions to verify the new `[{id, url}]` JSON array response structure for batch uploads.
+   3. **`ReportServiceTest` and `MediaControllerTest` updates, (PR #569):** Added coverage for the new method signatures and verified `403 Forbidden` is returned when a non-author / non-admin attempts to edit a report or upload media to it.
+
 
 ### Mert Özüstün (Mobile)
 
