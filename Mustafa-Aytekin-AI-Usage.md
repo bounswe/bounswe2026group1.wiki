@@ -270,7 +270,7 @@ Claude Code had read-write access to the local working tree. Every code change i
 
 **My prompts:**
 
-> what issues can i open now for remaining en-tr work?
+> what issue remains for en-tr work?
 >
 > *[…later, after the stack grew:]* we need to go step by step. give the first issue title and body.
 
@@ -288,7 +288,7 @@ Claude Code had read-write access to the local working tree. Every code change i
 >
 > *[Later, when the stack outgrew the sequence:]* Introduce the `feature/language` long-running integration branch, rebase each leaf PR onto the new tip, retarget all PRs to the branch, then open one consolidated PR into main.
 
-Claude Code then drafted the consolidated PR body (structured backend / web sections, closes-issues list, test plan). I asked for it more concise and to drop a "team asked" phrasing — both requests were honored.
+Claude Code then drafted the consolidated PR body (structured backend / web sections, closes-issues list, test plan). I asked for it more concise framing.
 
 **Outcome:** Strategy executed exactly as outlined. [PR #583](https://github.com/bounswe/bounswe2026group1/pull/583) opened with the cleaner body. 474/474 frontend tests passing on the consolidated branch.
 
