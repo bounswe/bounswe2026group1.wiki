@@ -88,13 +88,13 @@
 
 # Use Case Diagram (Final)
 * [Use Case Diagram (Final)](https://github.com/bounswe/bounswe2026group1/wiki/Use-Case-Diagram-(Final))
-* [Use Case Diagram (Final)](https://github.com/bounswe/bounswe2026group1/wiki/Use-Case-Diagram-(Final-Milestone))
 
 # Class Diagram (Final)
 * [Class Diagram (Final)](https://github.com/bounswe/bounswe2026group1/wiki/Class-Diagram-(Final))
 
 # Sequence Diagram (Final)
 * [Sequence Diagram (Final)](https://github.com/bounswe/bounswe2026group1/wiki/Sequence-Diagram-(Final))
+* [Sequence Diagram (Final)](https://github.com/bounswe/bounswe2026group1/wiki/Sequence-Diagram-(Final-Milestone))
 
 # Standards & Conventions
 * [Git & Workflow Conventions](https://github.com/bounswe/bounswe2026group1/wiki/Git-&-Workflow-Conventions)
