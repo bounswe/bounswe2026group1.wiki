@@ -4,7 +4,7 @@ This page documents representative instances of how AI tooling was used in my co
 
 ## Tool
 
-Claude Code (Anthropic CLI) — model Claude Opus, max mode.
+Claude Code (Anthropic CLI) — model Claude Opus 4.7 + Sonnet 4.6.
 
 ## Functional Roles
 
