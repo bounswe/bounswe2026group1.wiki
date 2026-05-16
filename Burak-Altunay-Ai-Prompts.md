@@ -78,11 +78,11 @@ This was the biggest frontend task I've done. The feed had a "Coming Soon" place
 
 ---
 
-### Session 7 — Pushing Web Coverage from 75% to 91%
+### Session 7 — Pushing Web Coverage from 65% to 91%
 **Tool:** Claude (claude.ai)
 **Related Issues/PRs:** #147, #568, #648, #654
 
-Coverage was at 75% and we needed 85%. I used Claude to figure out where the gaps were and to write the tests I was missing, especially for utils, custom hooks, and the OverpassApiClient which was sitting at 5.8%.
+Coverage was at 65% and we needed 85%. I used Claude to figure out where the gaps were and to write the tests I was missing, especially for utils, custom hooks, and the OverpassApiClient which was sitting at 5.8%.
 
 1. My Jest/Istanbul report shows utils at 20%, custom hooks at 1%, OverpassApiClient at 5.8%. In what order should I tackle these to get to 85% fastest?
 2. How do I write unit tests for custom React hooks using React Testing Library's `renderHook`?
