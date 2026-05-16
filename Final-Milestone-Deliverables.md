@@ -839,6 +839,60 @@
    pulling and testing them locally to make sure the app worked correctly
    before merge.
 
+### Alaaddin Eren Namlı (Backend)
+
+1. **Responsibilities:**
+
+   As a member of the Backend subgroup, I was responsible for the server-side design and implementation of the gamification, leaderboard, and custom routing-preferences subsystems — including their database schema (Flyway migrations), service-layer logic, and REST endpoints. I was also responsible for extending the report feed with advanced filtering and sorting and for raising backend test coverage. Beyond the backend, I took cross-layer ownership of these features by implementing their web and mobile client integrations as well.
+
+2. **Main Contributions:**
+
+   - **Gamification & Leaderboard (backend):** Implemented the full points-and-badges system — a `PointEvent` ledger, the `Badge` enum and `UserBadge` entity, `GamificationService` (points and milestone badges), and `LeaderboardService` (top-N ranking, caller rank, and TOP_10 badge churn). Wired gamification into `ReportService` and `FixRequestService`, exposed leaderboard / badges / points-history / visibility REST endpoints, and added `BADGE_AWARDED` notifications.
+   - **Live points broadcast:** Broadcast point changes over the public SSE stream and invalidated the leaderboard cache on vote and report-submit events, deferring the broadcast until after transaction commit.
+   - **Leaderboard & gamification UI (web & mobile):** Built the web `/leaderboard` page, `BadgeIcon`/`BadgeList` components, and points/rank/badges on profile pages; on mobile, built the `LeaderboardScreen`, `Badge`/`LeaderboardEntry` models, `BadgeChip` widget, and profile badge/opt-out surfaces.
+   - **Advanced Report Feed:** Added a `FeedSort` enum and advanced filter fields to the feed query, a Flyway V6 index migration, web filter & sort controls, a live result count, scoped objectType/objectIssue pair filtering (web + mobile), and reverse-geocoded place names on feed cards via a new Nominatim service.
+   - **User Search:** Extended user search to include admins and exclude banned accounts.
+   - **Custom Routing Profiles:** Implemented the `CustomRoutingProfile` entity (up to 5 named bundles per user), its CRUD service and controller, and the web routing-preferences profile section.
+   - **Backend test coverage:** Significantly raised backend unit test coverage across services, controllers, utilities, and DTOs.
+
+3. **Significant Issues (Top 3 per category):**
+   - **Code-Related:**
+     - [#264](https://github.com/bounswe/bounswe2026group1/issues/264) — *[Backend][Frontend][Mobile] Implement Gamification & Leaderboard Module*: Implemented the full gamification and leaderboard module across all three layers — the backend points ledger, badge entities and services, the web leaderboard page and badge UI, and the mobile leaderboard screen and profile badge surfaces.
+     - [#591](https://github.com/bounswe/bounswe2026group1/issues/591) — *[Backend] Improve unit test coverage across util, repository, services, and controllers*: Raised backend unit test coverage by adding tests for utility classes, the custom report repository, multiple services, and controller handler paths.
+     - [#366](https://github.com/bounswe/bounswe2026group1/issues/366) — *[Web] Unified Accessibility Filters: Profile Settings and Map Routing Integration*: Integrated accessibility routing filters into the web profile settings, unifying a user's saved routing preferences with map routing.
+   - **Non-Code-Related:** *(No separate GitHub issues were opened for these contributions.)*
+     - *Final Milestone Demo script:* Prepared the large majority of the demo script, structuring the order and flow of the features presented during the demo.
+     - *Project planning & task distribution:* Took a guiding role in project planning, helping break down the milestone scope and distribute work across the backend, web, and mobile subgroups.
+
+4. **Pull Requests:**
+   - [#530](https://github.com/bounswe/bounswe2026group1/pull/530): Gamification, Leaderboard & Badges — implemented the end-to-end gamification system across all three layers (backend points ledger and services, badge-award notifications, the web leaderboard page, and the mobile leaderboard screen and profile badge surfaces). *Conflict resolution:* a Flyway migration version collision with `main` was resolved by renumbering the gamification migrations to V4/V5.
+   - [#593](https://github.com/bounswe/bounswe2026group1/pull/593): Backend Test Coverage — expanded backend unit tests covering utility classes, DTOs, exceptions, enums, the custom report repository, controller handler paths, and several services (lifecycle scheduler, SSE broadcasts, ORS routing client, Overpass service).
+   - [#472](https://github.com/bounswe/bounswe2026group1/pull/472): Web Routing Preferences Profile — added a routing-preferences section to the web profile page with preset cards and modals, backed by a routing-preferences service and React Query hooks.
+
+5. **AI Transparency & Documentation:**
+   1. **Tool summary:**
+      1. **Gemini** — used for issue writing and milestone planning. It helped draft and refine the wording of GitHub issues, break larger features into clear and actionable sub-tasks, and reason about the scope and sequencing of work before implementation began.
+      2. **Claude** — used through a dedicated Claude Project for design, planning, and technical guidance. It supported planning the design of new subsystems (gamification, leaderboard, and custom routing profiles) before coding, answering technical questions across the stack (Spring Boot, Docker, React, Flutter), brainstorming the hierarchical report category model, and reviewing pull requests.
+      3. **Claude Code** — used for the hands-on implementation work: turning the designs and plans into backend, web, and mobile code, refactoring existing code, and writing and expanding unit tests.
+   2. **Prompts:** A comprehensive log of the prompts used is maintained in a separate document. [Link to prompts]
+
+6. **Individual Testing Efforts:**
+   1. *Delete report endpoint tests* (commit `e13e3b3`): unit tests for the delete-report endpoint.
+   2. *Update report endpoint tests* (commit `69464b8`): unit tests for the update-report endpoint.
+   3. *Report redesign test updates* (commit `40b70af`): updated existing tests to match the redesigned report model.
+   4. *Category schema inheritance tests* (commit `64f8a28`): tests for the hierarchical category schema inheritance.
+   5. *Admin feature tests* (commit `2ba4d69`): tests for admin features, plus updates to existing tests after model changes.
+   6. *New admin endpoint tests* (commit `a827d12`): tests for the newly added admin endpoints.
+   7. *LeaderboardService tests* (commit `02fc6ff`): rank computation, leaderboard opt-out, and TOP_10 badge churn.
+   8. *Gamification tests in ReportService* (commit `aff0aaa`): verify points are awarded and deducted on report and validation events.
+   9. *Custom routing profile endpoint tests* (commit `04cf1f6`): routing-profile CRUD endpoints (Flyway disabled in tests).
+   10. *Web routing preferences tests* (commit `24f6601`): profile routing-preferences section flows.
+   11. *Backend coverage suite* (PR [#593](https://github.com/bounswe/bounswe2026group1/pull/593), commits `c15a18e`, `7b5ab3c`, `7003276`, `8c4f41c`, `bf52e6b`): util classes and the custom report repository, DTOs/exceptions/enums, `BackendApplication` bootstrap, controller handler paths, and service-layer coverage (lifecycle scheduler, SSE broadcasts, ORS routing client, Overpass service).
+   12. *Advanced feed filter test* (commit `5d6f3e5`): aligned the advanced filter assertion with the objectIssue pair shape.
+
+7. **Additional Information:**
+
+   - Of the 172 pull requests opened this milestone, I authored 31 (~18.0%) and reviewed 27 (~15.7%), pulling and testing the reviewed PRs locally to make sure the app worked correctly before merge.
 
 ---
 
