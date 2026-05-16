@@ -30,7 +30,7 @@
 
 ## 2. Project Documentation
 
-- **Final SRS:** [Link to SRS]
+- **Final SRS:** [Requirements](https://github.com/bounswe/bounswe2026group1/wiki/Requirements)
 - **Final Design:** [Link to UML Diagrams]
 - **Deployed Web App:** [Link]
 - **Mobile Release:** [Link to GitHub Release with .apk]
