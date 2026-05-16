@@ -88,6 +88,7 @@
 
 # Use Case Diagram (Final)
 * [Use Case Diagram (Final)](https://github.com/bounswe/bounswe2026group1/wiki/Use-Case-Diagram-(Final))
+* [Use Case Diagram (Final)](https://github.com/bounswe/bounswe2026group1/wiki/Use-Case-Diagram-(Final-Milestone))
 
 # Class Diagram (Final)
 * [Class Diagram (Final)](https://github.com/bounswe/bounswe2026group1/wiki/Class-Diagram-(Final))
