@@ -781,11 +781,11 @@ The test suite demonstrates release readiness across all three application tiers
 
 **Notes Taken During the Demo**
 
-[link to wiki page containing notes]
+[link to wiki page containing notes](https://github.com/bounswe/bounswe2026group1/wiki/Notes-Taken-During-the-Demo)
 
 **Reflections**
 
-[link to wiki page containing reflections]
+[link to wiki page containing reflections](https://github.com/bounswe/bounswe2026group1/wiki/Final-Reflections)
 
 ---
 
