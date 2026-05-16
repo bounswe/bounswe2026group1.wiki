@@ -108,9 +108,277 @@
 
 ### 4.2 Status of Requirements
 
-- **Completed:** [List Requirement IDs]
-- **In Progress:** [List Requirement IDs]
-- **Not Started:** [List Requirement IDs]
+#### 1. Functional Requirements
+
+##### 1.1 User Requirements
+
+###### 1.1.1.1 Guest Users
+| Requirement ID | Description | Status |
+|----------------|-------------|--------|
+| **1.1.1.1.1** | Guest users shall be able to search for specific destinations using the search bar. | ✅ Completed |
+| **1.1.1.1.2** | Guest users shall be able to start turn-by-turn navigation to a selected destination. | 🟡 Partial |
+| **1.1.1.1.3** | Guest users shall be able to select and apply physical capacity filters for routing (e.g., wheelchair accessible, no stairs). | 🟡 Partial |
+| **1.1.1.1.4** | Guest users shall be able to view crowdsourced reports on the map. | ✅ Completed |
+| **1.1.1.1.5** | Guest users shall be able to open detailed issue panels to view reports. | ✅ Completed |
+| **1.1.1.1.6** | Guest users shall be able to play or view media (photos/videos) attached to the reports. | ✅ Completed |
+| **1.1.1.1.7** | Guest users shall be able to filter reports by criteria such as status (verified/unverified) or date. | ✅ Completed |
+| **1.1.1.1.8** | Guest users shall be able to view profile pages of registered users by interacting with submitted reports. | 🟡 Partial |
+| **1.1.1.1.9** | Guest users shall be able to sign-up to create an account. | ✅ Completed |
+| **1.1.1.1.10** | Guest users shall be able to view comments left by other users on crowdsourced reports. | ✅ Completed |
+
+*Notes: 1.1.1.1.2 / 1.1.1.1.3 — route planning and accessibility filters are implemented on the backend and web, but turn-by-turn navigation with live GPS tracking is not yet available. 1.1.1.1.8 — profile viewing works on web; mobile deep-linking is partial.*
+
+
+###### 1.1.1.2 Registered Users
+| Requirement ID | Description | Status |
+|----------------|-------------|--------|
+| **1.1.1.2.1** | Registered users shall be able to submit new accessibility reports with photos, a manually selected or GPS-based location, an Indoor/Outdoor environment context, a hierarchical tag, optional numeric inputs, and text descriptions. | ✅ Completed |
+| **1.1.1.2.2** | Registered users shall be able to verify and confirm the validity of a report submitted by other users. | ✅ Completed |
+| **1.1.1.2.3** | Registered users shall be able to perform the same actions as guest users except sign-up. | ✅ Completed |
+| **1.1.1.2.4** | Registered users shall be able to view a list of their previously created reports. | ✅ Completed |
+| **1.1.1.2.5** | Registered users shall be able to edit details of any previously submitted report. | ✅ Completed |
+| **1.1.1.2.6** | Registered users shall be able to remove their own previously submitted reports. | ✅ Completed |
+| **1.1.1.2.7** | Registered users shall be able to replace or update media on their own reports. | ✅ Completed |
+| **1.1.1.2.8** | Registered users shall be able to view their own profile. | ✅ Completed |
+| **1.1.1.2.9** | Registered users shall be able to manually select or adjust report location on the map. | ✅ Completed |
+| **1.1.1.2.10** | Registered users shall be able to assign hierarchical tags to reports. | ✅ Completed |
+| **1.1.1.2.11** | Registered users shall be able to add comments on reports. | ✅ Completed |
+| **1.1.1.2.12** | Registered users shall be able to permanently delete their account with data anonymization. | ✅ Completed |
+| **1.1.1.2.13** | Registered users shall be able to view a scrollable list (Feed) of reports. | ✅ Completed |
+| **1.1.1.2.14** | Registered users shall be able to search for other registered users. | ✅ Completed |
+
+###### 1.1.1.3 Admin Users
+| Requirement ID | Description | Status |
+|----------------|-------------|--------|
+| **1.1.1.3.1** | Admin users shall be able to change user status to banned or unbanned. | ✅ Completed |
+| **1.1.1.3.2** | Admin users shall be able to delete any report. | ✅ Completed |
+| **1.1.1.3.3** | Admin users shall be able to edit any report by hiding/removing verifications or comments. | ✅ Completed |
+| **1.1.1.3.4** | Admin users shall access a dedicated, secure web-based dashboard (Admin Panel). | ✅ Completed |
+| **1.1.1.3.5** | Admin users shall be able to view a tabular list of all registered users in the Admin Panel. | ✅ Completed |
+| **1.1.1.3.6** | Admin users shall be able to review all submitted reports via a moderation feed. | ✅ Completed |
+| **1.1.1.3.7** | Admin users shall be able to create new user accounts with REGISTERED USER or ADMIN roles. | ✅ Completed |
+| **1.1.1.3.8** | Admin users shall be able to delete any registered user account with anonymization. | ✅ Completed |
+| **1.1.1.3.9** | Admin users shall be able to promote or demote registered user roles. | ✅ Completed |
+
+###### 1.1.2 Sign up & Login
+| Requirement ID | Description | Status |
+|----------------|-------------|--------|
+| **1.1.2.1** | Users shall provide real names, e-mail, and passwords to sign up. | ✅ Completed |
+| **1.1.2.2** | E-mail addresses shall be unique. | ✅ Completed |
+| **1.1.2.3** | User passwords shall meet strength requirements (8+ chars, case mix, special char). | ✅ Completed |
+| **1.1.2.4** | E-mail addresses shall be confirmed via verification link. | ⚪ Not Started |
+| **1.1.2.5** | Restricted access to registered features until e-mail verification. | ⚪ Not Started |
+| **1.1.2.6** | Users shall be able to request a password reset via e-mail. | ⚪ Not Started |
+| **1.1.2.7** | System shall send a single-use password reset link. | ⚪ Not Started |
+
+*Notes: 1.1.2.4–1.1.2.7 — e-mail verification and password reset flows require an SMTP integration that has not been configured.*
+
+###### 1.1.3 Profile Preferences
+| Requirement ID | Description | Status |
+|----------------|-------------|--------|
+| **1.1.3.1** | Users shall be able to set and save accessibility routing filters/profiles. | ✅ Completed |
+| **1.1.3.2** | Users shall be able to grant or revoke app permissions. | ✅ Completed |
+| **1.1.3.3** | Registered users shall be able to enable or disable push/email notifications. | 🟡 Partial |
+| **1.1.3.4** | Registered users shall be able to opt-out of the public Leaderboard. | 🟡 Partial |
+| **1.1.3.5** | Users shall be able to change interface language (English/Turkish). | ⚪ Not Started |
+| **1.1.3.6** | Users shall be able to toggle visual theme (Light/Dark/System). | ✅ Completed |
+| **1.1.3.7** | Users shall be able to activate a "High Contrast" visual mode. | ⚪ Not Started |
+| **1.1.3.8** | Users should be able to activate a "Voice Command" accessibility mode. | ⚪ Not Started |
+
+*Notes: 1.1.3.3 / 1.1.3.4 — leaderboard opt-out is implemented on backend; frontend toggle exists on web but not mobile. 1.1.3.5 / 1.1.3.7 / 1.1.3.8 — no i18n framework, high-contrast mode, or voice command infrastructure exists.*
+
+###### 1.1.4 Session Management
+| Requirement ID | Description | Status |
+|----------------|-------------|--------|
+| **1.1.4.1** | System shall present login interface for restricted actions initiated by guests. | ✅ Completed |
+| **1.1.4.2** | System shall execute paused actions immediately after authentication. | ⚪ Not Started |
+| **1.1.4.3** | System shall display authenticated user's profile info in the header. | ✅ Completed |
+| **1.1.4.4** | Authenticated users shall be able to securely log out. | ✅ Completed |
+
+*Notes: 1.1.4.2 — the login prompt is shown but the paused action is not automatically re-executed after authentication.*
+
+##### 1.2 System Requirements
+
+###### 1.2.1 Map Interface
+| Requirement ID | Description | Status |
+|----------------|-------------|--------|
+| **1.2.1.1** | System shall load interactive map centered on current GPS location. | ✅ Completed |
+| **1.2.1.2** | System shall display pending, unverified reports using specific indicators. | ✅ Completed |
+| **1.2.1.3** | System shall dynamically update map when a report is verified (e.g., pin color change). | ✅ Completed |
+
+###### 1.2.2 Reporting Module
+| Requirement ID | Description | Status |
+|----------------|-------------|--------|
+| **1.2.2.1** | System shall suggest current GPS location for report pin, allowing manual adjust. | 🟡 Partial |
+| **1.2.2.2** | System shall allow maximum of 5 media files per report. | ✅ Completed |
+| **1.2.2.3** | System shall provide text field (1000 char max) for report descriptions. | ✅ Completed |
+| **1.2.2.4** | System shall store comprehensive report data into central database. | ✅ Completed |
+| **1.2.2.5** | System shall display action confirmation popup upon successful submission. | ✅ Completed |
+| **1.2.2.6** | System shall provide hierarchical, predefined accessibility issue categories. | ✅ Completed |
+| **1.2.2.7** | System shall store tags and environment context alongside report data. | ✅ Completed |
+| **1.2.2.8** | System shall display real-time character count and prevent overflow input. | ✅ Completed |
+| **1.2.2.9** | System shall dynamically display contextual numeric input fields. | ✅ Completed |
+
+*Notes: 1.2.2.1 — GPS auto-suggestion works on web; mobile implementation uses manual pin placement only.*
+
+###### 1.2.3 Validation Module
+| Requirement ID | Description | Status |
+|----------------|-------------|--------|
+| **1.2.3.1** | System shall display detailed issue panel when a report is clicked. | ✅ Completed |
+| **1.2.3.2** | System shall provide integrated media player for report media. | ✅ Completed |
+| **1.2.3.3** | System shall update database and log events upon verification. | ✅ Completed |
+| **1.2.3.4** | System shall track agreement and disagreement counts for each report. | ✅ Completed |
+| **1.2.3.5** | System shall define Pending, Verified, Fixed, and Rejected statuses. | ✅ Completed |
+| **1.2.3.6** | System shall assign Pending status to new reports until thresholds met. | ✅ Completed |
+| **1.2.3.7** | System shall auto-transition to Verified (5+ votes, 60% agree). | ✅ Completed |
+| **1.2.3.8** | System shall auto-transition from Verified to Unverified if ratio drops. | ✅ Completed |
+| **1.2.3.9** | System shall auto-transition to Rejected (5+ votes, 60% disagree). | 🟡 Partial |
+| **1.2.3.10** | System shall prevent users from voting on their own reports. | ⚪ Not Started |
+| **1.2.3.11** | System shall allow users to modify or withdraw validation votes. | ✅ Completed |
+| **1.2.3.12** | System shall allow "Fixed" requests with mandatory media upload. | ✅ Completed |
+| **1.2.3.13** | Fixed requests shall collect validation votes independently. | ✅ Completed |
+| **1.2.3.14** | System shall transition to Fixed status upon threshold meeting. | ✅ Completed |
+
+*Notes: 1.2.3.9 — rejection logic is implemented in the backend but rejected reports are not yet hidden from the public map. 1.2.3.10 — self-vote prevention is not enforced.*
+
+###### 1.2.4 Routing & Navigation Engine
+| Requirement ID | Description | Status |
+|----------------|-------------|--------|
+| **1.2.4.1** | Geolocate destinations and cross-reference against Accessibility Profiles. | ✅ Completed |
+| **1.2.4.2** | Utilize geospatial routing and crowdsourced data for path calculation. | ✅ Completed |
+| **1.2.4.3** | Calculate and display total distance and ETA for generated routes. | ✅ Completed |
+| **1.2.4.4** | Display color-coded paths on map preview indicating accessibility level. | ✅ Completed |
+| **1.2.4.5** | Offer multiple route options for review. | ✅ Completed |
+| **1.2.4.6** | Provide turn-by-turn navigation with audio cues. | ⚪ Not Started |
+| **1.2.4.7** | Provide high-contrast visual cues during navigation. | ⚪ Not Started |
+| **1.2.4.8** | Track user's live location via GPS during active navigation. | ⚪ Not Started |
+| **1.2.4.9** | Display "Trip Complete" summary upon destination arrival. | ⚪ Not Started |
+| **1.2.4.10** | Routing algorithm shall prioritize verified data for user safety. | ✅ Completed |
+| **1.2.4.11** | Auto-recalculate route if user deviates more than 15 meters. | ⚪ Not Started |
+| **1.2.4.12** | Provide audible/visual notification for route recalculation. | ⚪ Not Started |
+| **1.2.4.13** | Display warning prompt if only unverified routes are available. | ⚪ Not Started |
+
+*Notes: 1.2.4.6–1.2.4.9, 1.2.4.11–1.2.4.13 — all require live GPS tracking and turn-by-turn navigation, which depend on significant mobile client development not yet started.*
+
+###### 1.2.5 Notification System
+| Requirement ID | Description | Status |
+|----------------|-------------|--------|
+| **1.2.5.1** | Send in-app notification upon status change to Verified or Rejected. | ✅ Completed |
+| **1.2.5.2** | Send in-app notification upon new comment on author's report. | ✅ Completed |
+| **1.2.5.3** | Log notifications in a dedicated "Notification Center". | ✅ Completed |
+| **1.2.5.4** | Send automated e-mail notification for account bans. | ⚪ Not Started |
+| **1.2.5.5** | Mark in-app notifications as "read" upon interaction. | ✅ Completed |
+| **1.2.5.6** | Notify author and voters immediately when report details are edited. | ✅ Completed |
+
+*Notes: 1.2.5.4 — requires SMTP integration for outbound e-mail delivery, which has not been configured.*
+
+###### 1.2.6 Gamification & Leaderboard Module
+| Requirement ID | Description | Status |
+|----------------|-------------|--------|
+| **1.2.6.1** | Award 10 points for a successful report submission. | ✅ Completed |
+| **1.2.6.2** | Award 5 points for casting a validation vote. | ✅ Completed |
+| **1.2.6.3** | Award 20 point bonus when report becomes Verified. | ✅ Completed |
+| **1.2.6.4** | Deduct 15 points if report becomes Rejected. | ✅ Completed |
+| **1.2.6.5** | Award 15 point bonus for votes aligning with final status. | ✅ Completed |
+| **1.2.6.6** | Deduct 5 points for votes opposing final status. | ✅ Completed |
+| **1.2.6.7** | Total points shall not drop below 0. | ✅ Completed |
+| **1.2.6.8** | Display descending Leaderboard interface based on points. | ✅ Completed |
+| **1.2.6.9** | Leaderboard shall display top 100 users. | ✅ Completed |
+| **1.2.6.10** | Display authenticated user's rank/points prominently on Leaderboard. | ✅ Completed |
+| **1.2.6.11** | Display points/rank on public profile page (with opt-out). | ✅ Completed |
+| **1.2.6.12** | Auto-award "Trusted Reporter" badge at 10 verified reports. | ✅ Completed |
+| **1.2.6.13** | Auto-award "Expert Mapper" badge at 50 verified reports. | ✅ Completed |
+| **1.2.6.14** | Dynamically award "Top 10" badge to current top-ranked users. | ✅ Completed |
+| **1.2.6.15** | Auto-revoke "Top 10" badge if rank drops below 10. | ✅ Completed |
+| **1.2.6.16** | Display permanent milestone badges on public profile. | ✅ Completed |
+| **1.2.6.17** | Display highest-tier badge icon next to username in issue panels. | ✅ Completed |
+| **1.2.6.18** | Send in-app notification when a new badge is awarded. | ✅ Completed |
+| **1.2.6.19** | Deduct 5 points if a validation vote is withdrawn. | ✅ Completed |
+| **1.2.6.20** | Prevent duplicate validation points for vote modification. | ✅ Completed |
+
+###### 1.2.7 Report Feed & User Search Module
+| Requirement ID | Description | Status |
+|----------------|-------------|--------|
+| **1.2.7.1** | Provide dedicated "Feed" interface for registered users. | 🟡 Partial |
+| **1.2.7.2** | Allow users to sort Feed by Recent, Distance, and Voted. | 🟡 Partial |
+| **1.2.7.3** | Display media, snippet, distance, and votes on Feed item cards. | ✅ Completed |
+| **1.2.7.4** | Provide dedicated User Search interface with text input. | ✅ Completed |
+| **1.2.7.5** | Return matching user profiles within 2 seconds. | ✅ Completed |
+| **1.2.7.6** | Navigate to public profile page upon clicking search result. | ✅ Completed |
+
+*Notes: 1.2.7.1 — the Feed page is currently accessible to guest users (should be restricted to registered users). 1.2.7.2 — sort-by-distance UI control is not exposed in the frontend.*
+
+###### 1.2.8 Accessibility Features
+| Requirement ID | Description | Status |
+|----------------|-------------|--------|
+| **1.2.8.1** | Execute core actions using voice recognition in Voice Command mode. | ⚪ Not Started |
+| **1.2.8.2** | Provide audible feedback for voice command recognition. | ⚪ Not Started |
+
+###### 1.2.9 Report Lifecycle & Retention Policy
+| Requirement ID | Description | Status |
+|----------------|-------------|--------|
+| **1.2.9.1** | Automatically delete Fixed reports after 7 days. | ✅ Completed |
+| **1.2.9.2** | Automatically delete Rejected reports after 7 days. | ⚪ Not Started |
+| **1.2.9.3** | Persist Pending and Verified reports indefinitely. | ✅ Completed |
+
+*Notes: 1.2.9.2 — the `ReportLifecycleScheduler` only handles FIXED reports; no equivalent scheduled cleanup exists for REJECTED reports.*
+
+#### 2. Non-functional Requirements
+
+###### 2.1 Availability & Offline Capabilities
+| Requirement ID | Description | Status |
+|----------------|-------------|--------|
+| **2.1.1** | Cache map data up to 5 km radius and store active route locally. | ⚪ Not Started |
+| **2.1.2** | Disable submissions and show "No Internet" UI when latency high/disconnected. | ⚪ Not Started |
+
+###### 2.2 Performance
+| Requirement ID | Description | Status |
+|----------------|-------------|--------|
+| **2.2.1** | Reflect status updates across active sessions within 30 seconds. | ✅ Completed |
+| **2.2.2** | Load map and GPS location within 5 seconds on standard 4G. | ✅ Completed |
+| **2.2.3** | Routing engine returns sub-50km routes within 2 seconds. | ✅ Completed |
+| **2.2.4** | Deliver in-app notifications within 5 seconds of event. | ✅ Completed |
+| **2.2.5** | Deliver routing push notifications (safety alerts) within 2 seconds. | ⚪ Not Started |
+| **2.2.6** | Update user total point score in database within 2 seconds. | ✅ Completed |
+| **2.2.7** | Update global Leaderboard rankings every 5 minutes. | ✅ Completed |
+
+*Notes: 2.2.5 — requires active navigation sessions and push notification infrastructure, neither of which is implemented.*
+
+###### 2.3 Privacy & Security
+| Requirement ID | Description | Status |
+|----------------|-------------|--------|
+| **2.3.1** | Display native permission dialog for GPS access. | ✅ Completed |
+| **2.3.2** | Display native permission dialog for file/gallery access. | ✅ Completed |
+| **2.3.3** | Encrypt passwords (BCrypt) and data (TLS 1.3) in transit. | 🟡 Partial |
+
+*Notes: 2.3.3 — passwords are hashed with BCrypt; TLS 1.3 is enforced at the infrastructure/reverse-proxy level, not in application code.*
+
+###### 2.4 Reliability
+| Requirement ID | Description | Status |
+|----------------|-------------|--------|
+| **2.4.1** | Maintain 99.9% operational uptime rolling 30-day period. | 🟡 Partial |
+
+*Notes: 2.4.1 — uptime target relies on DigitalOcean Droplet availability; no application-level health checks or auto-recovery mechanism is implemented.*
+
+###### 2.5 Portability & Compatibility
+| Requirement ID | Description | Status |
+|----------------|-------------|--------|
+| **2.5.1** | Web application functional on major modern browsers. | ✅ Completed |
+| **2.5.2** | Mobile application functional on iOS 15.0+ and Android 10.0+. | ✅ Completed |
+
+###### 2.6 Capacity & Scalability
+| Requirement ID | Description | Status |
+|----------------|-------------|--------|
+| **2.6.1** | Strictly reject media file uploads exceeding 15.0 MB. | ✅ Completed |
+| **2.6.2** | Display specific UI error message for size limit rejection. | ✅ Completed |
+| **2.6.3** | Support response times < 2s for 10,000 concurrent users. | 🟡 Partial |
+
+###### 2.7 Localization & Internationalization
+| Requirement ID | Description | Status |
+|----------------|-------------|--------|
+| **2.7.1** | Dynamically switch UI language without application restart. | 🟡 Partial |
+
+*Notes: 2.7.1 — no i18n framework (react-i18next or Flutter intl) has been integrated; all UI strings are hardcoded in English.*
 
 ### 4.3 API Endpoints
 
