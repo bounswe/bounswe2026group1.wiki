@@ -1061,8 +1061,6 @@ The test suite demonstrates release readiness across all three application tiers
 
 ### Yeldos Urashev (Frontend / DevOps)
 
-**GitHub:** [@delos0](https://github.com/delos0)
-
 1. **Responsibilities:**
    - Frontend web development (React + Vite): auth flows, map integration, report panel, user profiles, real-time UI
    - DevOps: GitHub Actions CI for web and mobile; npm supply-chain security; backend startup fixes
