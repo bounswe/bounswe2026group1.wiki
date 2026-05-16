@@ -863,7 +863,7 @@ curl -X 'PATCH' \
 
 ## New Test Evidence
 
-Compared to the MVP milestone (D6–D7), the test suite has grown substantially across all three components. The backend went from ~40 test files to **75**, the frontend from 9 to **28** test files, and the mobile app from 16 tests to **39 test files** spanning screens, widgets, models, and services.
+Compared to the MVP milestone (D6–D7), the test suite has grown substantially across all three components. The backend went from ~40 test files to **75**, the frontend from 9 to **68** test files, and the mobile app from 16 tests to **39 test files** spanning screens, widgets, models, and services.
 
 ### Integration Tests
 
@@ -951,7 +951,7 @@ New hooks added since MVP and covered by dedicated test files:
 | Component | Unit Tests | Integration Tests | Total Test Files | Key Areas Added Since MVP |
 |-----------|-----------|-------------------|-----------------|--------------------------|
 | **Backend** | 67 files (controllers, services, models, DTOs, utils) | 8 files (full Spring context + real PostGIS via Testcontainers) | **75** | Gamification, leaderboard, fix requests, notifications, admin panel, SSE, routing preferences & profiles, obstacle spatial filtering |
-| **Web App** | 28 files (hooks + services + app) | — (service calls mocked via `vi.fn()`) | **28** | Admin hooks, gamification, notifications, notification SSE, routing preferences, user search, user profile, per-user reports |
+| **Web App** | 68 files (hooks + services + app) | — (service calls mocked via `vi.fn()`) | **28** | Admin hooks, gamification, notifications, notification SSE, routing preferences, user search, user profile, per-user reports |
 | **Mobile** | 39 files (screens, widgets, models, services, utils) | — (HTTP layer mocked via `mocktail`) | **39** | 14 screen tests, 7 widget tests, 6 model tests, fix requests, leaderboard, routing preferences, badge display |
 
 All three suites pass with zero test failures in the release candidate build.
