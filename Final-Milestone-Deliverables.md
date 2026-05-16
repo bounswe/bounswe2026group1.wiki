@@ -1059,6 +1059,81 @@ The test suite demonstrates release readiness across all three application tiers
 
 7. **Additional Information:** As Mobile Team Member, coordinated API contract discussions with the backend team across the milestone to ensure mobile-side models stayed in sync with evolving DTOs (e.g., GeoJSON geometry changes, expanded report taxonomy, new measurement endpoints).
 
+### Yeldos Urashev (Frontend / DevOps)
+
+**GitHub:** [@delos0](https://github.com/delos0)
+
+1. **Responsibilities:**
+   - Frontend web development (React + Vite): auth flows, map integration, report panel, user profiles, real-time UI
+   - DevOps: GitHub Actions CI for web and mobile; npm supply-chain security; backend startup fixes
+   - SSE (Server-Sent Events) integration on the web client for live report and notification updates
+   - Frontend test infrastructure setup and ongoing test coverage across components, hooks, and services
+
+2. **Main Contributions:**
+   1. **Frontend project bootstrap** – Set up the React/Vite project, routing, API service layer, and initial auth screens (Login, Signup) with form validation and full unit/integration test coverage (PRs [#99](https://github.com/bounswe/bounswe2026group1/pull/99), [#117](https://github.com/bounswe/bounswe2026group1/pull/117)).
+   2. **CI/CD pipelines** – Authored GitHub Actions workflows for web (React) and mobile (Flutter) on every pull request to `main` (PRs [#131](https://github.com/bounswe/bounswe2026group1/pull/131), [#132](https://github.com/bounswe/bounswe2026group1/pull/132)); also fixed the backend datasource initialization failure blocking local setup ([#121](https://github.com/bounswe/bounswe2026group1/pull/121)).
+   3. **Map + Navbar integration** – Integrated Leaflet/OpenStreetMap, custom report markers, and a sticky Navbar into the Home screen (PR [#159](https://github.com/bounswe/bounswe2026group1/pull/159)).
+   4. **Real-time SSE system** – Built the SSE client with exponential-backoff reconnect, TanStack Query cache sync for live report updates (PR [#275](https://github.com/bounswe/bounswe2026group1/pull/275)), and the full notification center (bell badge, dropdown, mark-as-read, follow-updates button) (PR [#451](https://github.com/bounswe/bounswe2026group1/pull/451)).
+   5. **Report panel features** – Fix Flow UI ([#426](https://github.com/bounswe/bounswe2026group1/pull/426)), voting state bug fix ([#197](https://github.com/bounswe/bounswe2026group1/pull/197), [#340](https://github.com/bounswe/bounswe2026group1/pull/340)), collaborative measurement editing for all authenticated users ([#596](https://github.com/bounswe/bounswe2026group1/pull/596)).
+   6. **User profiles** – Own profile, other-users' read-only public profile at `/profile/:userId`, and report-panel username links ([#465](https://github.com/bounswe/bounswe2026group1/pull/465)).
+   7. **Supply-chain security** – Implemented proactive npm dependency protection (`min-release-age=7`, locked semver ranges) in response to the `axios` malware incident ([#138](https://github.com/bounswe/bounswe2026group1/pull/138)).
+
+3. **Significant Issues (Top 3 per category):**
+   - **Code-Related:**
+     - [#116](https://github.com/bounswe/bounswe2026group1/issues/116): **[Web] Visual Map Integration** – Drove the implementation of the interactive OpenStreetMap home screen with Leaflet, custom report-type markers, and the top navigation bar; this became the core UI shell for the whole web app.
+     - [#252](https://github.com/bounswe/bounswe2026group1/issues/252): **[Web] SSE Listener and TanStack Query Cache Sync for Live Updates** – Designed and built the SSE client architecture (auto-reconnect, context provider, five event types) enabling the real-time map and notification experience.
+     - [#595](https://github.com/bounswe/bounswe2026group1/issues/595): **[Web] Allow Authenticated Users to Edit Measurements on Any Report** – Extended the report-editing model so any logged-in user can fix numeric measurement data without overwriting owner-only fields; introduced `measurementsOnly` mode to `CreateReportPanel`.
+   - **Non-Code-Related:**
+     - [#126](https://github.com/bounswe/bounswe2026group1/issues/126): **[DevOps] Set Up CI Workflow for Web (React)** – Defined the automated test-gate that blocks merges when frontend tests fail, establishing the quality bar for all subsequent web PRs.
+     - [#125](https://github.com/bounswe/bounswe2026group1/issues/125): **[DevOps] Set Up CI Workflow for Mobile (Flutter)** – Extended CI coverage to the Flutter app, ensuring mobile tests run on every PR to `main`.
+     - [#137](https://github.com/bounswe/bounswe2026group1/issues/137): **[DevOps] Implement Proactive Dependency Protection Strategy** – Documented and enforced an npm policy (release-age gating + locked ranges) to prevent supply-chain attacks; directly motivated by the live `axios` malware event during the course.
+
+4. **Pull Requests:**
+   - [#596](https://github.com/bounswe/bounswe2026group1/pull/596): **[Web]** Collaborative measurement editing – `measurementsOnly` mode; any auth'd user can correct slope/width/height
+   - [#584](https://github.com/bounswe/bounswe2026group1/pull/584): **[Web]** Auth panel redesign, location button fix, navbar cleanup, measurement stepper polish - Fixes #585, #566
+   - [#532](https://github.com/bounswe/bounswe2026group1/pull/532): **[Web]** Add password toggle and email validation to Login/Signup - Fixes #531
+   - [#481](https://github.com/bounswe/bounswe2026group1/pull/481): **[Web]** Persist map center + zoom in `sessionStorage`; restore on back-navigation - Fixes #480
+   - [#465](https://github.com/bounswe/bounswe2026group1/pull/465): **[Web]** Read-only public profile page at `/profile/:userId` + username display fix in report panel - Fixes #463
+   - [#451](https://github.com/bounswe/bounswe2026group1/pull/451): **[Web]** Real-time notification system: SSE, bell badge, dropdown, mark-as-read, follow-updates button - Closes #259
+   - [#426](https://github.com/bounswe/bounswe2026group1/pull/426): **[Web]** Fix Flow UI in Report Detail Panel
+   - [#340](https://github.com/bounswe/bounswe2026group1/pull/340): **[Web]** Fix non-functional Disagree button; standardize Community Consensus component - Fixes #338
+   - [#336](https://github.com/bounswe/bounswe2026group1/pull/336): **[Frontend]** Replace "Other" report tag with "Ramp Available" (new icon + green color) - Fixes #337
+   - [#275](https://github.com/bounswe/bounswe2026group1/pull/275): **[Web]** SSE client with exponential-backoff reconnect + TanStack Query cache sync for live updates - Fixes #252
+   - [#263](https://github.com/bounswe/bounswe2026group1/pull/263): **[Web]** Mirror mobile report-tag icon/color system (`reportTagConfig.js`) across markers, ReportPanel, CreateReportPanel - Fixes #261
+   - [#197](https://github.com/bounswe/bounswe2026group1/pull/197): **[Web]** Fix vote button cross-report state leak and inverted toggle - Fixes #196
+   - [#159](https://github.com/bounswe/bounswe2026group1/pull/159): **[Web]** Navbar + Leaflet/OpenStreetMap integration; custom markers by report type - Fixes #116
+   - [#138](https://github.com/bounswe/bounswe2026group1/pull/138): **[DevOps]** Proactive npm dependency protection (`min-release-age=7`, locked semver) - Closes #137
+   - [#134](https://github.com/bounswe/bounswe2026group1/pull/134): **[Web]** Comment out stale Google/Apple auth tests failing CI - Fixes #133
+   - [#132](https://github.com/bounswe/bounswe2026group1/pull/132): **[DevOps]** Mobile (Flutter) CI workflow for PRs - Fixes #125
+   - [#131](https://github.com/bounswe/bounswe2026group1/pull/131): **[DevOps]** Web (React) CI workflow for PRs - Fixes #126
+   - [#121](https://github.com/bounswe/bounswe2026group1/pull/121): **[DevOps]** Fix datasource initialization order (`relation "registered_users" does not exist`) - Fixes #120
+   - [#117](https://github.com/bounswe/bounswe2026group1/pull/117): **[Web]** Connect Login/Signup to backend API; AuthContext, authService, comprehensive auth tests - Fixes #106
+   - [#99](https://github.com/bounswe/bounswe2026group1/pull/99): **[Frontend]** Implement authentication screens (Login, Signup) with Vitest + Testing Library setup - Fixes #88
+
+5. **AI Transparency & Documentation:**
+   1. **Tool summary:**
+      1. **Claude Code** – PR Reviews (~40% of sessions): The most frequent use — reviewing 20+ team pull requests, identifying bugs, suggesting manual test flows, and deciding merge order for chained PRs.
+      2. **Claude Code** – Feature Implementation (~25%): Implementing new frontend features end-to-end: notification system, view-other-user's-profile, full report editing (owner vs. non-owner flows), password toggle/email validation on auth pages, and auth page visual redesign.
+      3. **Claude Code** – Bug Fixing & Debugging (~15%): Docker/backend startup failures, admin delete endpoint errors, map location button, git merge conflicts, failing CI tests, and backend log analysis.
+      4. **Claude Code** – Test Coverage (~10%): Setting up coverage tooling, writing critical tests, and driving frontend coverage from ~75% toward the 85% target.
+      5. **Claude Code** – Git & GitHub Workflow (~5%): Opening GitHub issues using templates, creating PRs, and resolving merge conflicts.
+      6. **Claude Code** – Final Deliverables (~5%): Generating test reports (HTML/XML) for all three platforms, writing individual contributions section of the final milestone document.
+   2. **Prompts:** [prompt log](https://github.com/bounswe/bounswe2026group1/wiki/Yeldos-Urashev-%E2%80%90-AI-Logs)
+
+6. **Individual Testing Efforts:**
+   1. Vitest + Testing Library setup; Login/Signup component tests, [`270e6ff`](https://github.com/bounswe/bounswe2026group1/commit/270e6ff): Bootstrapped the entire frontend test infrastructure; first test suite covering Login and Signup render + interaction
+   2. Auth service unit tests and Login/Signup integration tests, [`52119b7`](https://github.com/bounswe/bounswe2026group1/commit/52119b7): Unit tests for `authService` API calls; integration tests for loading states using never-resolving promises
+   3. SSE sync, routing preferences, and admin page tests, [`47e9046`](https://github.com/bounswe/bounswe2026group1/commit/47e9046): Covered `useSseSync` hook, routing-preferences section, and Admin dashboard pages (Comments, Reports, Users)
+   4. Comprehensive component test suite (8 components), [`41d694c`](https://github.com/bounswe/bounswe2026group1/commit/41d694c): Added tests for `AvatarUploader`, `CreateFixRequestPanel`, `MapSearchBar`, `NotificationDropdown`, `Feed`, `AdminCommentsPage`, `AdminReportsPage`, `AdminUsersPage`
+   5. File upload edge-case tests, [`9db7f81`](https://github.com/bounswe/bounswe2026group1/commit/9db7f81): Tests for invalid file types and file-size-limit-exceeded scenarios in the upload component
+   6. ContributeMeasurementsPanel tests, [`d0af244`](https://github.com/bounswe/bounswe2026group1/commit/d0af244): Tests for the new panel that lets users submit missing accessibility measurements
+
+7. **Additional Information:**
+   - Initiated the project's frontend from scratch (PR [#99](https://github.com/bounswe/bounswe2026group1/pull/99)), establishing the folder structure, routing conventions, and test setup that all subsequent frontend contributors built on.
+   - Sole author of both CI workflows ([#131](https://github.com/bounswe/bounswe2026group1/pull/131), [#132](https://github.com/bounswe/bounswe2026group1/pull/132)), which prevented broken code from merging into `main` throughout the project.
+   - Responded to a live supply-chain security incident during the course (axios malware) by immediately shipping a protective npm policy ([#138](https://github.com/bounswe/bounswe2026group1/pull/138)).
+
+
 ---
 
 ## 6. Final Software Release & Setup
