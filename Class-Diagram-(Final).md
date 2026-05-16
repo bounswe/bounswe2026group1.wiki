@@ -1,3 +1,1 @@
-![Class Diagram](https://github.com/user-attachments/assets/73501b35-2bba-4435-a486-8291817cf3e5)
-
-Link to the old version is [here](https://github.com/bounswe/bounswe2026group1/wiki/Class-Diagram).
+<img width="3448" height="1898" alt="Mapcess-Class-Diagram-Arrows-Flat" src="https://github.com/user-attachments/assets/dd348d27-be1e-4efc-a680-9c8aa0d9a05e" />
