@@ -423,6 +423,134 @@
    4. [Test n Name, Commit #ID]: [Brief explanation]
 7. **Additional Information:**
 
+### Efe Mantaroğlu (Backend)
+
+1. **Responsibilities:** Primary owner of the Spring Boot backend — domain
+   model design, the accessibility-routing engine, report verification /
+   lifecycle logic, the notification subsystem, and the public API contract
+   (Swagger / OpenAPI). Also responsible for keeping the backend deployable
+   and for reviewing teammates' backend pull requests.
+
+2. **Main Contributions:** Multi-object report model, the
+   accessibility-routing engine, the Fixed-status independent validation
+   flow, the in-app notification subsystem, and report status automation
+   (ratio-based verification, auto-rejection, revert-to-pending). Hardened
+   the API contract with full OpenAPI docs, GeoJSON RFC 7946 coordinates,
+   and W3C Web Annotation comments. 40 merged PRs and 81 PR reviews this
+   milestone.
+
+3. **Significant Issues (Top 3 per category):**
+   - **Code-Related:**
+     - [#413](https://github.com/bounswe/bounswe2026group1/issues/413):
+       Redesigned the report domain model — replaced the legacy `Tag` enum +
+       single-table `Report`/`RampReport` inheritance with a composable
+       `ReportObject` × `ObjectType` × `IssueType` model. The structural
+       backbone the rest of the milestone built on.
+     - [#365](https://github.com/bounswe/bounswe2026group1/issues/365):
+       Built the accessibility-routing engine — routing presets
+       (Wheelchair / Blind-or-low-vision / Mobility-limited / Custom),
+       constraint-to-hazard expansion, and ORS `avoid_features` wiring so
+       routes route around verified obstacles.
+     - [#400](https://github.com/bounswe/bounswe2026group1/issues/400):
+       Implemented the Fixed-status flow — `FixRequest` as an independent
+       validation entity with its own media + voting and an hourly
+       lifecycle scheduler.
+   - **Non-Code-Related:**
+     - [#432](https://github.com/bounswe/bounswe2026group1/issues/432):
+       Overhauled backend Swagger / OpenAPI documentation across every
+       controller so the API contract is self-documenting for the web and
+       mobile teams.
+     - [#535](https://github.com/bounswe/bounswe2026group1/issues/535):
+       Added OpenAPI annotations to the remaining routing controllers,
+       completing the documented API surface.
+     - [#381](https://github.com/bounswe/bounswe2026group1/issues/381):
+       DevOps — added a restart policy to the backend container so the
+       production deployment auto-recovers after a crash.
+
+4. **Pull Requests:** *(the 10 pull requests that required the biggest effort)*
+   - [#414](https://github.com/bounswe/bounswe2026group1/pull/414):
+     Redesign report model (multi-object, multi-issue, enum object types).
+     - *Conflict resolution:* a ~560-line change across 37 files that
+     overlapped concurrent web/mobile work; resolved by merging `main` into
+     the branch frequently to keep each conflict small and re-running
+     `./mvnw clean verify` after every merge.
+   - [#423](https://github.com/bounswe/bounswe2026group1/pull/423):
+     Accessibility profiles and constraint-based routing.
+   - [#403](https://github.com/bounswe/bounswe2026group1/pull/403):
+     Fixed status with independent validation flow for resolved reports.
+   - [#391](https://github.com/bounswe/bounswe2026group1/pull/391):
+     Notification entity, repository, and in-app SSE triggers.
+   - [#385](https://github.com/bounswe/bounswe2026group1/pull/385):
+     Improve pathfinding — multi-ramp evaluation and real ramp routing.
+   - [#389](https://github.com/bounswe/bounswe2026group1/pull/389):
+     Backend user profile endpoints.
+   - [#597](https://github.com/bounswe/bounswe2026group1/pull/597):
+     First-visit onboarding tutorial with accessibility-standard diagrams
+     (web).
+   - [#607](https://github.com/bounswe/bounswe2026group1/pull/607):
+     First-visit onboarding tutorial for mobile (Flutter port of #597).
+   - [#543](https://github.com/bounswe/bounswe2026group1/pull/543):
+     Implement the mobile Feed screen for reports.
+   - [#545](https://github.com/bounswe/bounswe2026group1/pull/545):
+     Fix routing UX — "No Preference" preset avoiding all obstacles.
+     - *Conflict resolution:* coordinated merge order with concurrent
+     routing-constraint PRs to avoid clobbering shared routing logic.
+
+5. **AI Transparency & Documentation:**
+   1. **Tool summary:**
+      1. **Claude Code (Anthropic CLI, model Claude Opus):** code generation
+         (scaffolding entities / repositories / services / controllers),
+         debugging (Spring Boot 4 / Jackson 3 regressions, SSE race
+         conditions, Docker startup failures), refactoring (the report-model
+         redesign, `LocalDateTime` → `Instant` migration), documentation
+         (drafting OpenAPI annotations and PR/issue bodies), PlantUML
+         class/use-case diagram generation, and code-review assistance
+         (summarising teammate PRs before review).
+   2. **Prompts:** [Efe Mantaroğlu ‐ AI Logs (repository wiki)](https://github.com/bounswe/bounswe2026group1/wiki/Efe-Mantaro%C4%9Flu-%E2%80%90-AI-Logs)
+
+6. **Individual Testing Efforts:**
+   1. **`ObstacleServiceTest` + `RouteServiceTest`, commit `89f3266`:**
+      cover obstacle-buffer detection and ramp-assisted / accessible route
+      selection in the pathfinding logic.
+   2. **`RegisteredUserControllerTest`, commit `e5d24aa`:** cover the user
+      profile endpoints and the profile embedded in the login response.
+   3. **`RouteControllerTest`, commit `6c37fe2`:** cover
+      `GET /api/routes/user/{userId}` and the underlying repository query.
+   4. **`NotificationServiceTest`, `NotificationControllerTest`,
+      `NotificationRepositoryTest`, `NotificationSseServiceTest`,
+      commit `ace4780`:** cover the notification service, controller, repo
+      query, and SSE delivery end-to-end.
+   5. **`ReportSubscriptionServiceTest`, `ReportSubscriptionControllerTest`,
+      `ReportSubscriptionRepositoryTest`, commit `6e99db5`:** cover the
+      report subscribe / unsubscribe flow.
+   6. **`JwtAuthFilterTest` + `SseTokenControllerTest`, commit `a4aec2c`:**
+      cover JWT filter behaviour and short-lived SSE cookie minting.
+   7. **`FixRequestServiceTest`, commit `ff78e2b`:** cover fix-request
+      service behaviour and `ReportResponse` hydration.
+   8. **`ObjectTypeServiceTest`, commit `44462e4`:** cover the object/issue
+      validity matrix after the multi-object model redesign.
+   9. **`RoutingPreferencesServiceTest`, `RoutingPreferencesIntegrationTest`,
+      `RoutingPreferencesRouteIntegrationTest`, `RoutingConstraintTest`,
+      `RoutingPresetTest`, `ObstacleServiceConstraintIntegrationTest`,
+      commit `70683d3`:** cover routing preferences end-to-end — unit tests
+      for constraint/preset enums plus integration tests through the routing
+      pipeline.
+   10. **`CommentControllerTest`, commit `2b78b5b`:** cover
+       `POST /api/comments` wire shape and validation.
+   11. **`OpenApiSpecIntegrationTest`, commit `13ebb2c`:** integration test
+       that pins the generated OpenAPI spec contract.
+   12. **Frontend tests authored while wiring cross-team PRs** —
+       `ProfilePage`, `Navbar`, `RequireAuth`, `RequireAdmin`,
+       `OnboardingTutorial`, `adminService`, `reportService`, `schemaOrg`
+       (commits `99507cc`, `f72f192`, `2212735`, `6001c28`, `def07f6`,
+       `ac86e62`, `cb70180`, `90a8181`).
+
+7. **Additional Information:** Acted as a reviewer for the project and
+   reviewed **81 of the 172 pull requests** opened this milestone (~47%),
+   pulling and testing them locally to make sure the app worked correctly
+   before merge.
+
+
 ---
 
 ## 6. Final Software Release & Setup
