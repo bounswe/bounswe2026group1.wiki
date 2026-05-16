@@ -1257,7 +1257,7 @@ The test suite demonstrates release readiness across all three application tiers
 5. **AI Transparency & Documentation:**
    1. **Tool summary:**
       1. **Claude (Anthropic, claude.ai):** Used for drafting issue/PR descriptions, generating boilerplate Spring Boot code (service/repository/controller stubs), debugging PostGIS query syntax and Hibernate Spatial configuration, and writing initial test skeletons for JUnit 5 and Jest/RTL test suites.
-   2. **Prompts:** [Burak Altunay — AI Logs (repository wiki)](https://github.com/bounswe/bounswe2026group1/wiki) *(link to be updated)*
+   2. **Prompts:** [Burak Altunay — AI Logs (repository wiki)](https://github.com/bounswe/bounswe2026group1/wiki/Burak-Altunay-Ai-Prompts)
 
 6. **Individual Testing Efforts:**
    1. **Backend unit & integration tests, PR [#570](https://github.com/bounswe/bounswe2026group1/pull/570):** Unit tests for all major service classes (JUnit 5 + Mockito), integration tests for core controller endpoints via MockMvc, and repository tests against H2 (`@DataJpaTest`). `./mvnw test` passes with zero failures.
