@@ -4,7 +4,27 @@
 
 ## 1. Meeting Notes
 
-- **Meeting Notes:** [Link to meeting notes]
+# Weekly Meetings
+* [Weekly Meeting 1 (17.02.2026)](https://github.com/bounswe/bounswe2026group1/wiki/Weekly-Meeting-1)
+* [Weekly Meeting 2 (26.02.2026)](https://github.com/bounswe/bounswe2026group1/wiki/Weekly-Meeting-2)
+* [Weekly Meeting 3 (08.03.2026)](https://github.com/bounswe/bounswe2026group1/wiki/Weekly-Meeting-3)
+* [Weekly Meeting 4 (12.03.2026)](https://github.com/bounswe/bounswe2026group1/wiki/Weekly-Meeting-4)
+* [Weekly Meeting 4 'Extra' (14.03.2026)](https://github.com/bounswe/bounswe2026group1/wiki/Weekly-Meeting-4-(Extra)-Report)
+* [Weekly Meeting 5 (22.03.2026)](https://github.com/bounswe/bounswe2026group1/wiki/Weekly-Meeting-5)
+* [Weekly Meeting 6 (28.03.2026)](https://github.com/bounswe/bounswe2026group1/wiki/Weekly-Meeting-6)
+* [Weekly Meeting 7 (03.04.2026)](https://github.com/bounswe/bounswe2026group1/wiki/Weekly-Meeting-7)
+* [Weekly Meeting 8 (14.04.2026)](https://github.com/bounswe/bounswe2026group1/wiki/Weekly-Meeting-8)
+* [Weekly Meeting 9 (22.04.2026)](https://github.com/bounswe/bounswe2026group1/wiki/Weekly-Meeting-9)
+* [Weekly Meeting 10 (08.05.2026)](https://github.com/bounswe/bounswe2026group1/wiki/Weekly-Meeting-10)
+
+# Sub-Group Meetings
+* [Frontend Meeting 1 (22.03.2026)](https://github.com/bounswe/bounswe2026group1/wiki/Frontend-Meeting-1)
+* [Backend Meeting 1 (22.03.2026)](https://github.com/bounswe/bounswe2026group1/wiki/Backend-Meeting-Report-1)
+* [Frontend Meeting 2 (28.03.2026)](https://github.com/bounswe/bounswe2026group1/wiki/Frontend-Meeting-2)
+* [Backend Meeting 2 (28.03.2026)](https://github.com/bounswe/bounswe2026group1/wiki/Backend-Meeting-Report-2)
+* [Frontend Meeting 3 (03.04.2026)](https://github.com/bounswe/bounswe2026group1/wiki/Frontend-Meeting-3)
+* [Backend Meeting 3 (03.04.2026)](https://github.com/bounswe/bounswe2026group1/wiki/Backend-Meeting-3)
+* [Backend Meeting 4 (22.04.2026)](https://github.com/bounswe/bounswe2026group1/wiki/Backend-Meeting-4)
 
 ---
 
