@@ -659,19 +659,123 @@
 - **Mobile App:** [index.html](https://github.com/user-attachments/files/27855432/test-report.html) |  [junit.xml](https://github.com/user-attachments/files/27855435/junit.xml)
 
 
-**New Test Evidence**
+## New Test Evidence
 
-- **Integration Tests:** [Link to source code]
-- **End-to-end (E2E) Tests:** [Link to source code]
-- **UI/UX Tests:** [Link to source code]
+Compared to the MVP milestone (D6–D7), the test suite has grown substantially across all three components. The backend went from ~40 test files to **75**, the frontend from 9 to **28** test files, and the mobile app from 16 tests to **39 test files** spanning screens, widgets, models, and services.
 
-**Impact Analysis**
+### Integration Tests
 
-- **Coverage:**
-- **Bug Detection:**
-  1.
-  2.
-- **Readiness:**
+Backend integration tests boot the real Spring application context and exercise the full persistence stack, including a Dockerized PostGIS database via Testcontainers.
+
+| Test Class | What It Covers |
+|-----------|----------------|
+| [`ObstacleServiceConstraintIntegrationTest`](https://github.com/bounswe/bounswe2026group1/blob/main/backend/src/test/java/com/bounswe2026group1/backend/service/ObstacleServiceConstraintIntegrationTest.java) | Spatial obstacle/hazard filtering against a real PostGIS container — proves the constraint→hazard mapping flows through the full persistence layer |
+| [`RoutingPreferencesIntegrationTest`](https://github.com/bounswe/bounswe2026group1/blob/main/backend/src/test/java/com/bounswe2026group1/backend/controller/RoutingPreferencesIntegrationTest.java) | Full-stack CRUD for routing preferences: persists a real user, round-trips preferences through the API, and asserts DB state |
+| [`RoutingPreferencesRouteIntegrationTest`](https://github.com/bounswe/bounswe2026group1/blob/main/backend/src/test/java/com/bounswe2026group1/backend/controller/RoutingPreferencesRouteIntegrationTest.java) | Verifies that saved routing preferences are correctly applied when a route is subsequently requested |
+| [`CustomRoutingProfileIntegrationTest`](https://github.com/bounswe/bounswe2026group1/blob/main/backend/src/test/java/com/bounswe2026group1/backend/controller/CustomRoutingProfileIntegrationTest.java) | CRUD lifecycle for per-user custom routing profiles via the real Spring container |
+| [`AdminSecurityIntegrationTest`](https://github.com/bounswe/bounswe2026group1/blob/main/backend/src/test/java/com/bounswe2026group1/backend/controller/AdminSecurityIntegrationTest.java) | Verifies Spring Security enforcement: unauthenticated requests return 401, non-admin users receive 403 on all admin endpoints |
+| [`RouteServiceLiveOrsIntegrationTest`](https://github.com/bounswe/bounswe2026group1/blob/main/backend/src/test/java/com/bounswe2026group1/backend/service/RouteServiceLiveOrsIntegrationTest.java) | Live smoke test against the OpenRouteService API (conditionally skipped in CI when the API key is absent) |
+
+All PostGIS integration tests extend [`AbstractPostgisIntegrationTest`](https://github.com/bounswe/bounswe2026group1/blob/main/backend/src/test/java/com/bounswe2026group1/backend/support/AbstractPostgisIntegrationTest.java), which starts a singleton `postgis/postgis` Testcontainer and registers datasource properties dynamically, so the tests run against a real `GEOMETRY(Point,4326)` column rather than an H2 stub.
+
+### End-to-End (E2E) Tests
+
+Mobile E2E-style widget tests render full screens against a mocked HTTP client and assert complete user flows end-to-end within the Flutter widget tree.
+
+| Test File | What It Covers |
+|-----------|----------------|
+| [`reports_screen_test.dart`](https://github.com/bounswe/bounswe2026group1/blob/main/mobile/test/widgets/reports_screen_test.dart) | Loads the reports feed from a mocked API, asserts cards are displayed, and verifies that scrolling to the bottom triggers a second paginated fetch |
+| [`home_screen_test.dart`](https://github.com/bounswe/bounswe2026group1/blob/main/mobile/test/screens/home_screen_test.dart) | Mocks the SSE stream and API layer; verifies the map screen renders, report overlays are placed, and SSE-pushed report updates are reflected in the UI |
+| [`leaderboard_screen_test.dart`](https://github.com/bounswe/bounswe2026group1/blob/main/mobile/test/screens/leaderboard_screen_test.dart) | Loads the leaderboard, switches between global and weekly scopes, and confirms that caller-rank and top-entries are rendered correctly |
+| [`report_detail_screen_test.dart`](https://github.com/bounswe/bounswe2026group1/blob/main/mobile/test/screens/report_detail_screen_test.dart) | Opens a report detail, submits an agree/disagree vote, and asserts the vote count and button state update in place |
+| [`make_report_screen_test.dart`](https://github.com/bounswe/bounswe2026group1/blob/main/mobile/test/screens/make_report_screen_test.dart) | Walks through the report creation form: picks a location, selects object type and issues, submits, and verifies the success state |
+| [`create_fix_request_screen_test.dart`](https://github.com/bounswe/bounswe2026group1/blob/main/mobile/test/screens/create_fix_request_screen_test.dart) | Submits a fix request against a mocked API and verifies navigation to the success screen |
+
+### UI/UX Tests
+
+Tests that validate rendering, accessibility props, and interactive behaviour of individual UI components.
+
+**Mobile — Screen-level widget tests** ([`mobile/test/screens/`](https://github.com/bounswe/bounswe2026group1/tree/main/mobile/test/screens))
+
+| Test File | Component |
+|-----------|-----------|
+| `login_screen_test.dart` | Login form rendering, field validation, sign-in tap |
+| `register_screen_test.dart` | Registration form fields and submission |
+| `profile_screen_test.dart` | Profile page layout, avatar display |
+| `user_profile_screen_test.dart` | Public user profile view |
+| `user_search_screen_test.dart` | Search input, results list, admin inclusion |
+| `edit_report_screen_test.dart` | Report edit form pre-fill and update submission |
+| `location_picker_screen_test.dart` | Map-based location picker interaction |
+| `report_location_picker_screen_test.dart` | Location picker embedded in report creation flow |
+| `avatar_crop_screen_test.dart` | Avatar cropping UI rendering |
+
+**Mobile — Widget-level tests** ([`mobile/test/widgets/`](https://github.com/bounswe/bounswe2026group1/tree/main/mobile/test/widgets))
+
+| Test File | Component |
+|-----------|-----------|
+| `report_card_test.dart` | Report card renders headline, body, and propagates tap events |
+| `badge_chip_test.dart` | Badge chip renders icon and label correctly |
+| `objects_section_test.dart` | Object type and issue list section |
+| `onboarding_tutorial_screen_test.dart` | Onboarding slide rendering and navigation |
+| `routing_preferences_screen_test.dart` | Routing preferences form fields and save flow |
+| `report_success_screen_test.dart` | Success screen after report submission |
+
+**Frontend — Hook and service tests** ([`frontend/src/hooks/`](https://github.com/bounswe/bounswe2026group1/tree/main/frontend/src/hooks), [`frontend/src/services/`](https://github.com/bounswe/bounswe2026group1/tree/main/frontend/src/services))
+
+New hooks added since MVP and covered by dedicated test files:
+
+| Test File | Hook / Feature |
+|-----------|----------------|
+| `useAdmin.test.jsx` | Admin user/report/comment management queries |
+| `useGamification.test.jsx` | Points, badges, and leaderboard data fetching |
+| `useLeaderboard.test.jsx` | Leaderboard query + scope toggling |
+| `useNotifications.test.jsx` | Notification list fetching and mark-as-read mutation |
+| `useNotificationSseSync.test.jsx` | SSE-driven notification cache invalidation |
+| `useRoutingPreferences.test.jsx` | Routing preferences read/write mutations |
+| `useUserSearch.test.jsx` | Debounced user search query hook |
+| `useUserProfile.test.jsx` | Public user profile data fetching |
+| `useUserReports.test.jsx` | Per-user report list pagination |
+| `useSseSync.hooks.test.jsx` | SSE connection lifecycle and reconnect logic |
+| `useSseSync.points.test.jsx` | Point-event SSE push updating the gamification cache |
+| `notificationSseClient.test.js` | Notification SSE client connection and event parsing |
+| `routingPreferencesService.test.js` | Routing preferences API calls and response mapping |
+
+---
+
+## Impact Analysis
+
+### Coverage
+
+| Component | Unit Tests | Integration Tests | Total Test Files | Key Areas Added Since MVP |
+|-----------|-----------|-------------------|-----------------|--------------------------|
+| **Backend** | 67 files (controllers, services, models, DTOs, utils) | 8 files (full Spring context + real PostGIS via Testcontainers) | **75** | Gamification, leaderboard, fix requests, notifications, admin panel, SSE, routing preferences & profiles, obstacle spatial filtering |
+| **Web App** | 28 files (hooks + services + app) | — (service calls mocked via `vi.fn()`) | **28** | Admin hooks, gamification, notifications, notification SSE, routing preferences, user search, user profile, per-user reports |
+| **Mobile** | 39 files (screens, widgets, models, services, utils) | — (HTTP layer mocked via `mocktail`) | **39** | 14 screen tests, 7 widget tests, 6 model tests, fix requests, leaderboard, routing preferences, badge display |
+
+All three suites pass with zero test failures in the release candidate build.
+
+### Bug Detection
+
+The following defects were caught by automated tests before reaching production during the final milestone period:
+
+1. **ORS `avoid_features` wiring mismatch** — `OrsRoutingClientTest` and `RoutingPreferencesRouteIntegrationTest` caught a discrepancy between the constraint catalog and the values actually sent to ORS. The fix unified constraint constants across the service layer (commit `bb529bc`, issue surfaced via `fix: resolve routing constraint catalog consistency and update tests`).
+
+2. **REQUIRE\_RAMPS not triggering Accessible Route** — `RoutingPreferencesRouteIntegrationTest` revealed that users with `REQUIRE_RAMPS` in their preferences were not receiving the ramp-assisted accessible routing path, only those with `AVOID_STAIRS`. The routing service was updated to treat both constraints equivalently (commit `9341a99`).
+
+3. **Blind preset missing `HANDRAIL_TOO_LOW` hazard** — Updating the blind-preset integration test expectations exposed that the `HANDRAIL_TOO_LOW` issue type on stairways was not mapped to a routing hazard for mobility-limited profiles. The `ObstacleService` constraint map was extended accordingly (commit `68a9ff9`).
+
+4. **Report subscription cascade-delete failure** — `ReportSubscriptionServiceTest` caught that deleting a report left orphaned subscription rows, causing foreign-key violations on subsequent operations. A cascade delete was added to the `report_subscriptions` table (commit `a5829d7`).
+
+5. **SSE point-event cache invalidation not firing** — `useSseSync.points.test.jsx` verified that gamification cache entries were not being invalidated when a point-event arrived over SSE, meaning the leaderboard and points display stayed stale. The SSE sync hook was updated to invalidate the correct query keys on `POINTS_UPDATE` events.
+
+### Readiness
+
+The test suite demonstrates release readiness across all three application tiers:
+
+- **Backend**: The combination of Mockito unit tests (business logic in isolation) and Testcontainers integration tests (real PostGIS geometry queries, full Spring Security enforcement, transactional round-trips) provides high confidence in both correctness and deployment-time behaviour. No mocking of the database layer occurs in integration tests.
+- **Web App**: All 28 hook and service tests pass against a jsdom environment with mocked network calls. SSE-driven cache invalidation, admin operations, gamification updates, and routing preferences are covered end-to-end through the React Query layer.
+- **Mobile**: The 39-file Flutter test suite covers the application's full screen inventory. Critical flows — report creation, fix request submission, leaderboard display, routing preference saving — are exercised against a mocked HTTP layer at realistic phone-screen viewport sizes (420×720 dp). All widget tests call `pumpAndSettle` and assert `tester.takeException() == null`, guarding against uncaught async errors.
+
 
 ### 4.7 Demo Reflections & Notes
 
