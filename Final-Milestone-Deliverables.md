@@ -394,9 +394,9 @@
 
 **Sample Usage Scenarios**
 
-**Scenario 1: Plan an Accessible Route for a Wheelchair User**
+**Scenario 1: Plan an Accessible Route for a Guest User**
 * **Endpoint:** `POST /api/routes`
-* **Scenario Description:** A wheelchair user requests a route that cross-references verified crowdsourced obstacle reports against their accessibility profile to calculate multiple safe paths.
+* **Scenario Description:** A guest user requests a route that cross-references verified crowdsourced obstacle reports against their accessibility profile to calculate multiple safe paths.
 * **The Request:**
 ```bash
 curl -X 'POST' \
