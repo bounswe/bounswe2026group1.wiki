@@ -93,7 +93,6 @@
 * [Class Diagram (Final)](https://github.com/bounswe/bounswe2026group1/wiki/Class-Diagram-(Final))
 
 # Sequence Diagram (Final)
-* [Sequence Diagram (Final)](https://github.com/bounswe/bounswe2026group1/wiki/Sequence-Diagram-(Final))
 * [Sequence Diagram (Final)](https://github.com/bounswe/bounswe2026group1/wiki/Sequence-Diagram-(Final-Milestone))
 
 # Standards & Conventions
