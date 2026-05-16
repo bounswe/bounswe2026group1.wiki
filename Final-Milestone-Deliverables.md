@@ -1395,6 +1395,80 @@ Contributed across backend, web frontend, and mobile — covering both core feat
    pulling and testing them locally to make sure the app worked correctly
    before merge.
 
+
+## Osman Talha Çolakerol (Mobile)
+
+### Responsibilities
+As a member of the Mobile subgroup, in the Final Milestone I took primary ownership of two areas: (1) **the mobile profile experience** — redesigning the profile view with avatar/bio/stats, adding an inline edit flow over the new backend profile endpoints, and wiring accessibility (Semantics) coverage into the profile and navigation surfaces; and (2) **mobile test coverage** — roughly doubling unit-test coverage so the mobile app could be released with confidence. I also finalized the project's individual sequence diagrams on the wiki to reflect the latest mobile flows. Earlier in the project, I built the mobile authentication screens, the initial profile screen, and the guest user mode, and resolved a `dart:io` / `kIsWeb` cross-platform issue that was blocking the Flutter web build.
+
+### Main Contributions
+
+**Profile Redesign & Inline Edit (mobile — Final Milestone, PR #453, issue #300):** Extended the profile screen with the redesigned user-info view — surfacing `avatarUrl`, `bio`, and a `routesPlanned` stat — and wired the existing Edit Profile button to an inline edit mode with display-name and bio fields and a gallery-backed avatar picker. Integrated the new `PUT /api/users/{id}/profile` and `POST/DELETE /api/users/{id}/profile/avatar` endpoints in the API service layer.
+
+**Profile & Navigation Accessibility (mobile — Final Milestone, issue #367):** As part of the integrated accessibility controls for profile and navigation, added `Semantics` wrappers across the avatar, name, email, bio, and form fields on the profile screen so the redesigned profile surface is fully usable with TalkBack/VoiceOver screen readers.
+
+**Mobile Test Coverage (Final Milestone, PR #665):** Led the effort to raise mobile unit-test coverage from ~35% to ~67%, adding ~4.6k lines of tests across 17 test files — covering the API service layer, app entrypoint, screens (profile, user profile, home, report detail, edit report, make report, create fix request, avatar crop, location picker, report location picker), widgets (reports, routing preferences, objects section, onboarding tutorial), and the theme color tokens. Resolved an `api_service_test.dart` merge conflict against main, and repaired tests broken by upstream PR #664 (FeedPage `totalElements` required field and a notifications-sheet refresh-tap finder collision).
+
+**Tutorial Replay Contribution (Final Milestone, issue #373):** Contributed to the tutorial replay feature so users can re-watch the onboarding tour after first launch, satisfying the "users can re-watch the tutorial from settings/help" acceptance criterion on the mobile side.
+
+**Sequence Diagrams Finalization (Final Milestone, issue #667):** Updated and finalized the individual sequence diagrams on the project wiki to reflect the latest mobile flows, so the wiki diagrams stayed consistent with the shipped app at the end of the milestone.
+
+*Earlier milestone work (for context):* mobile authentication screens (login/register), the initial profile screen with authenticated and guest views, guest user mode with restricted UI states and login-prompt dialogs, and the `dart:io` → `kIsWeb` cross-platform fix that unblocked the Flutter web build.
+
+### Significant Issues (Top 3 per category)
+
+**Code-Related:**
+- **#300 — [Mobile] Profile Page Redesign & Inline Edit:** Redesigned the profile view (avatar, bio, `routesPlanned` stat) and added an inline edit mode with display-name and bio fields and a gallery-backed avatar picker, backed by the new profile and avatar endpoints (PR #453).
+- **#367 — Integrated Accessibility Controls for Profile and Navigation:** Added `Semantics` wrappers on the profile avatar, name, email, bio, and form fields so the redesigned profile surface works correctly with TalkBack/VoiceOver.
+- **#373 — [Frontend/Mobile] Tutorial Replay:** Contributed to the tutorial replay feature so users can re-watch the onboarding tour after first launch.
+
+**Non-Code-Related:**
+- **#667 — Sequence Diagrams Update:** Updated and finalized the individual sequence diagrams on the wiki so they reflect the shipped mobile flows at the end of the Final Milestone.
+
+### Pull Requests
+- **PR #453: [Mobile] Profile Page** — Redesigned profile view (avatar, bio, `routesPlanned` stat) and inline edit mode with display-name + bio fields and a gallery-backed avatar picker; hooked the new `PUT /api/users/{id}/profile` and `POST/DELETE /api/users/{id}/profile/avatar` endpoints; added `Semantics` wrappers across the screen for TalkBack/VoiceOver compatibility. *Closes #300, contributes to #367.*
+- **PR #665: test: mobile test scenarios & coverage** — Raised mobile unit-test coverage from ~35% to ~67% across 17 test files (~4.6k added lines), covering the API service layer, app entrypoint, screens, widgets, and theme tokens. Conflict resolution: resolved an `api_service_test.dart` conflict during the merge from main, and repaired tests broken by upstream PR #664 (FeedPage `totalElements` required field and a notifications-sheet refresh-tap finder collision).
+
+### AI Transparency & Documentation
+
+**Prompt Logs:** I did not maintain a structured, contemporaneous log of my AI prompts during this milestone — most of my prompting happened conversationally inside Claude / Claude Code chats while writing code.
+
+**AI Tool Usage Summary:**
+- **Claude (chat / Claude Project):** used for upstream planning and reasoning *before* writing code, and for design / debugging discussions when I was stuck. Concretely, I used it to:
+  - plan the structure of the redesigned profile screen (which fields to surface, how to model the two states — read view and inline edit mode) before opening PR #453;
+  - draft and refine the wording of the GitHub issues and PR descriptions I authored this milestone;
+  - debug Flutter framework errors, dart analyzer warnings, and git merge conflicts (most notably the `api_service_test.dart` conflict against main and the post-PR-#664 FeedPage `totalElements` breakage);
+  - sanity-check the scope of the mobile test-coverage effort (which screens/widgets to prioritise to cross the 35% → 67% jump) before starting PR #665;
+  - sanity-check the sequence-diagram updates on the wiki by walking through the current mobile flows.
+
+- **Claude Code (CLI / IDE):** used for the hands-on implementation work — turning the plans above into code, tests, and documentation directly in the repo. Concretely, I used it to:
+  - write the profile-redesign and inline-edit code in `profile_screen.dart` and the corresponding additions to `api_service.dart` (the `PUT /api/users/{id}/profile` and `POST/DELETE /api/users/{id}/profile/avatar` hooks);
+  - write the bulk of the mobile unit-test suite expansion in PR #665 (~4.6k added lines across 17 test files covering the API service layer, the app entrypoint, the screens, the widgets, and the theme tokens);
+  - repair tests broken by upstream merges (FeedPage `totalElements` required field, the notifications-sheet refresh-tap finder collision) and resolve the `api_service_test.dart` merge conflict;
+  - render the updated sequence diagrams on the project wiki for issue #667.
+
+No other AI tools (Gemini, ChatGPT, Copilot, Cursor, etc.) were used in my Final Milestone work — Claude and Claude Code were the only AI tools I used throughout the project.
+
+### Individual Testing Efforts
+
+- **Mobile profile screen tests (PR #665, commit `bdb4ac7`):** Tests for the redesigned profile view, inline edit mode flows, and the user-profile screen.
+- **Mobile API service tests (PR #665, commit `bdb4ac7`):** Significantly expanded `api_service_test.dart`, covering the user/profile, report, and routing-related endpoints.
+- **Mobile screen test suite (PR #665, commit `bdb4ac7`):** Added tests for `home_screen`, `report_detail_screen`, `edit_report_screen`, `make_report_screen`, `create_fix_request_screen`, `avatar_crop_screen`, `location_picker_screen`, and `report_location_picker_screen`.
+- **Mobile widget test suite (PR #665, commit `bdb4ac7`):** Added tests for `reports_screen`, `routing_preferences_screen`, `objects_section`, and `onboarding_tutorial_screen`.
+- **Theme & app-entrypoint tests (PR #665, commit `bdb4ac7`):** Tests for `app_colors` theme tokens and the `main_test` app-bootstrap flow.
+- **Post-merge test repairs (commit `e7c31de`):** Repaired tests broken by upstream PR #664 — added the required `totalElements: 0` to FeedPage constructors in `main_test.dart` (6 sites) and `user_search_screen_test.dart` (2 sites), and narrowed the notifications-sheet refresh tap finder to `widgetWithIcon(IconButton, Icons.refresh)` to avoid colliding with the reports-screen retry buttons rendered behind the sheet.
+- **Merge conflict resolution (commit `9a2a890`):** Resolved an `api_service_test.dart` conflict when merging main into the test branch.
+
+### Pull Request Reviews
+
+Reviewed the following Final Milestone PRs, pulling and running them locally before approving:
+- **PR #577 — [Mobile] Surface Gamification UI End-to-End:** mobile leaderboard and badge surfaces.
+- **PR #452 — [Mobile] Added Fixed Request and Status:** mobile fixed-report flow.
+- **PR #418 — [Mobile] Added Dark Theme Mode:** mobile dark-theme support.
+
+
+
+
 ### Alaaddin Eren Namlı (Backend & DevOps)
 
 1. **Responsibilities:**
