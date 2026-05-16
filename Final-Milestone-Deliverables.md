@@ -31,7 +31,7 @@
 ## 2. Project Documentation
 
 - **Final SRS:** [Requirements](https://github.com/bounswe/bounswe2026group1/wiki/Requirements)
-- **Final Design:** [Use Case Diagram (Final)](https://github.com/bounswe/bounswe2026group1/wiki/Use-Case-Diagram-(Final)) [Class Diagram (Final)](https://github.com/bounswe/bounswe2026group1/wiki/Class-Diagram-(Final)) [Sequence Diagram (Final)](https://github.com/bounswe/bounswe2026group1/wiki/Sequence-Diagram-(Final))
+- **Final Design:** [Use Case Diagram](https://github.com/bounswe/bounswe2026group1/wiki/Use-Case-Diagram-(Final)) [Class Diagram](https://github.com/bounswe/bounswe2026group1/wiki/Class-Diagram-(Final)) [Sequence Diagram](https://github.com/bounswe/bounswe2026group1/wiki/Sequence-Diagram-(Final))
 - **Deployed Web App:** www.mapcess.live
 - **Mobile Release:** [Link to GitHub Release with .apk]
 
