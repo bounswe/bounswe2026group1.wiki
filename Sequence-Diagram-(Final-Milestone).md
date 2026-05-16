@@ -22,5 +22,5 @@
 # **User Registration**
 <img width="1117" height="1187" alt="image" src="https://github.com/user-attachments/assets/43305332-9d2e-41cb-b2ec-7d7ce1744e2c" />
 
-MVP versşons is [here](https://github.com/bounswe/bounswe2026group1/wiki/Sequence-Diagram).
-Old versions is [here](https://github.com/bounswe/bounswe2026group1/wiki/Sequence-Diagram).
+MVP version is [here](https://github.com/bounswe/bounswe2026group1/wiki/Sequence-Diagram-(Final)).
+Old version is [here](https://github.com/bounswe/bounswe2026group1/wiki/Sequence-Diagram).
