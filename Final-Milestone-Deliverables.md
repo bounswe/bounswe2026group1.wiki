@@ -951,7 +951,7 @@ New hooks added since MVP and covered by dedicated test files:
 | Component | Unit Tests | Integration Tests | Total Test Files | Key Areas Added Since MVP |
 |-----------|-----------|-------------------|-----------------|--------------------------|
 | **Backend** | 67 files (controllers, services, models, DTOs, utils) | 8 files (full Spring context + real PostGIS via Testcontainers) | **75** | Gamification, leaderboard, fix requests, notifications, admin panel, SSE, routing preferences & profiles, obstacle spatial filtering |
-| **Web App** | 68 files (hooks + services + app) | — (service calls mocked via `vi.fn()`) | **28** | Admin hooks, gamification, notifications, notification SSE, routing preferences, user search, user profile, per-user reports |
+| **Web App** | 68 files (hooks + services + app) | — (service calls mocked via `vi.fn()`) | **68** | Admin hooks, gamification, notifications, notification SSE, routing preferences, user search, user profile, per-user reports |
 | **Mobile** | 39 files (screens, widgets, models, services, utils) | — (HTTP layer mocked via `mocktail`) | **39** | 14 screen tests, 7 widget tests, 6 model tests, fix requests, leaderboard, routing preferences, badge display |
 
 All three suites pass with zero test failures in the release candidate build.
