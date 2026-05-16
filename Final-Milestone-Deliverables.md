@@ -103,7 +103,7 @@
 
 | Team Member | Contributions (Summary) | Major PRs/Issues |
 |-------------|-------------------------|------------------|
-| [Name]      | [Summary]               | [Link [#1 (closed)]], [Link [#2 (closed)]] |
+| Alaaddin Eren Namlı | Implemented the gamification & leaderboard module across backend, web, and mobile (points ledger, badges, live SSE points broadcast); built custom routing profiles and the web routing-preferences profile section; extended the report feed with advanced filtering and sorting; improved user search; and significantly raised backend unit test coverage. | PRs: [#530](https://github.com/bounswe/bounswe2026group1/pull/530), [#593](https://github.com/bounswe/bounswe2026group1/pull/593), [#472](https://github.com/bounswe/bounswe2026group1/pull/472) — Issues: [#264](https://github.com/bounswe/bounswe2026group1/issues/264), [#591](https://github.com/bounswe/bounswe2026group1/issues/591), [#366](https://github.com/bounswe/bounswe2026group1/issues/366) |
 | [Name]      | [Summary]               | [Link [#1 (closed)]], [Link [#2 (closed)]] |
 
 ### 4.2 Status of Requirements
