@@ -405,20 +405,8 @@ curl -X 'POST' \
   -H 'accept: */*' \
   -H 'Content-Type: application/json' \
   -d '{
-  "start": {
-    "type": "Point",
-    "coordinates": [
-      29.04746532440186,
-      41.08788273100824
-    ]
-  },
-  "end": {
-    "type": "Point",
-    "coordinates": [
-      29.048012495040897,
-      41.08578093006705
-    ]
-  },
+  "start": { "type": "Point", "coordinates": [29.041800498962406, 41.086718975634625] },
+  "end":   { "type": "Point", "coordinates": [29.04320061206818, 41.086476624762] },
   "mode": "WALKING"
 }'
 ```
@@ -427,64 +415,22 @@ curl -X 'POST' \
 [
   {
     "routeLabel": "Fastest Route",
-    "distanceMeters": 242.9,
-    "durationSeconds": 174.9,
+    "distanceMeters": 151.2,
+    "durationSeconds": 108.9,
     "mode": "WALKING",
-    "geometry": "i~wyF}ihpDZGx@GhACrB[p@Q^I`A]?B",
+    "geometry": "_wwyFkfgpD^BE_BMiDd@K",
     "geoJsonGeometry": {
       "type": "LineString",
       "coordinates": [
-        [
-          29.04751,
-          41.08789
-        ],
-        [
-          29.04755,
-          41.08775
-        ],
-        [
-          29.04759,
-          41.08746
-        ],
-        [
-          29.04761,
-          41.08709
-        ],
-        [
-          29.04775,
-          41.08651
-        ],
-        [
-          29.04784,
-          41.08626
-        ],
-        [
-          29.04789,
-          41.0861
-        ],
-        [
-          29.04804,
-          41.08577
-        ],
-        [
-          29.04802,
-          41.08577
-        ]
+        [29.04182, 41.08672], [29.0418, 41.08656], [29.04228, 41.08659],
+        [29.04313, 41.08666], [29.04319, 41.08647]
       ]
     },
     "steps": [
-      {
-        "instruction": "Head south on 5. Sokak",
-        "maneuverType": ""
-      },
-      {
-        "instruction": "Turn right onto Hisarüstü Nispetiye Caddesi",
-        "maneuverType": ""
-      },
-      {
-        "instruction": "Arrive at Hisarüstü Nispetiye Caddesi, on the right",
-        "maneuverType": ""
-      }
+      { "instruction": "Head south on Özden Sokağı", "maneuverType": "" },
+      { "instruction": "Turn left onto Ferhat Sokağı", "maneuverType": "" },
+      { "instruction": "Turn right onto Bebek Yolu Sokağı", "maneuverType": "" },
+      { "instruction": "Arrive at Bebek Yolu Sokağı, straight ahead", "maneuverType": "" }
     ],
     "hasObstacles": true,
     "nodeCoordinates": null,
@@ -492,104 +438,23 @@ curl -X 'POST' \
   },
   {
     "routeLabel": "Accessible Route",
-    "distanceMeters": 391.6,
-    "durationSeconds": 281.9,
+    "distanceMeters": 234.5,
+    "durationSeconds": 168.9,
     "mode": "WALKING",
-    "geometry": "i~wyF}ihpDG@qAK?YPi@r@{@`CeAzATf@HVP`@n@JDND\\T`A]?B",
+    "geometry": "_wwyFkfgpDi@Eu@MEaCMgAp@OLC~@Sd@K",
     "geoJsonGeometry": {
       "type": "LineString",
       "coordinates": [
-        [
-          29.04751,
-          41.08789
-        ],
-        [
-          29.0475,
-          41.08793
-        ],
-        [
-          29.04756,
-          41.08834
-        ],
-        [
-          29.04769,
-          41.08834
-        ],
-        [
-          29.0479,
-          41.08825
-        ],
-        [
-          29.0482,
-          41.08799
-        ],
-        [
-          29.04855,
-          41.08734
-        ],
-        [
-          29.04844,
-          41.08688
-        ],
-        [
-          29.04839,
-          41.08668
-        ],
-        [
-          29.0483,
-          41.08656
-        ],
-        [
-          29.04806,
-          41.08639
-        ],
-        [
-          29.04803,
-          41.08633
-        ],
-        [
-          29.048,
-          41.08625
-        ],
-        [
-          29.04789,
-          41.0861
-        ],
-        [
-          29.04804,
-          41.08577
-        ],
-        [
-          29.04802,
-          41.08577
-        ]
+        [29.04182, 41.08672], [29.04185, 41.08693], [29.04192, 41.0872],
+        [29.04257, 41.08723], [29.04293, 41.0873], [29.04301, 41.08705],
+        [29.04303, 41.08698], [29.04313, 41.08666], [29.04319, 41.08647]
       ]
     },
     "steps": [
-      {
-        "instruction": "Head north on 5. Sokak",
-        "maneuverType": ""
-      },
-      {
-        "instruction": "Turn right onto Gül Sokağı",
-        "maneuverType": ""
-      },
-      {
-        "instruction": "Turn slight right onto 4. Sokağı",
-        "maneuverType": ""
-      },
-      {
-        "instruction": "Turn left onto 5. Sokak",
-        "maneuverType": ""
-      },
-      {
-        "instruction": "Turn right onto Hisarüstü Nispetiye Caddesi",
-        "maneuverType": ""
-      },
-      {
-        "instruction": "Arrive at Hisarüstü Nispetiye Caddesi, on the right",
-        "maneuverType": ""
-      }
+      { "instruction": "Head north on Özden Sokağı", "maneuverType": "" },
+      { "instruction": "Turn right onto Mineli Sokağı", "maneuverType": "" },
+      { "instruction": "Turn right onto Bebek Yolu Sokağı", "maneuverType": "" },
+      { "instruction": "Arrive at Bebek Yolu Sokağı, straight ahead", "maneuverType": "" }
     ],
     "hasObstacles": false,
     "nodeCoordinates": null,
@@ -597,110 +462,30 @@ curl -X 'POST' \
   },
   {
     "routeLabel": "Wheelchair Route",
-    "distanceMeters": 391.6,
-    "durationSeconds": 282.7,
+    "distanceMeters": 234.5,
+    "durationSeconds": 223.9,
     "mode": "WHEELCHAIR",
-    "geometry": "i~wyF}ihpDG@qAK?YPi@r@{@`CeAzATf@HVP`@n@JDND\\T`A]?B",
+    "geometry": "_wwyFkfgpDi@Eu@MEaCMgAp@OLC~@Sd@K",
     "geoJsonGeometry": {
       "type": "LineString",
       "coordinates": [
-        [
-          29.04751,
-          41.08789
-        ],
-        [
-          29.0475,
-          41.08793
-        ],
-        [
-          29.04756,
-          41.08834
-        ],
-        [
-          29.04769,
-          41.08834
-        ],
-        [
-          29.0479,
-          41.08825
-        ],
-        [
-          29.0482,
-          41.08799
-        ],
-        [
-          29.04855,
-          41.08734
-        ],
-        [
-          29.04844,
-          41.08688
-        ],
-        [
-          29.04839,
-          41.08668
-        ],
-        [
-          29.0483,
-          41.08656
-        ],
-        [
-          29.04806,
-          41.08639
-        ],
-        [
-          29.04803,
-          41.08633
-        ],
-        [
-          29.048,
-          41.08625
-        ],
-        [
-          29.04789,
-          41.0861
-        ],
-        [
-          29.04804,
-          41.08577
-        ],
-        [
-          29.04802,
-          41.08577
-        ]
+        [29.04182, 41.08672], [29.04185, 41.08693], [29.04192, 41.0872],
+        [29.04257, 41.08723], [29.04293, 41.0873], [29.04301, 41.08705],
+        [29.04303, 41.08698], [29.04313, 41.08666], [29.04319, 41.08647]
       ]
     },
     "steps": [
-      {
-        "instruction": "Head north on 5. Sokak",
-        "maneuverType": ""
-      },
-      {
-        "instruction": "Turn right onto Gül Sokağı",
-        "maneuverType": ""
-      },
-      {
-        "instruction": "Turn slight right onto 4. Sokağı",
-        "maneuverType": ""
-      },
-      {
-        "instruction": "Turn left onto 5. Sokak",
-        "maneuverType": ""
-      },
-      {
-        "instruction": "Turn right onto Hisarüstü Nispetiye Caddesi",
-        "maneuverType": ""
-      },
-      {
-        "instruction": "Arrive at Hisarüstü Nispetiye Caddesi, on the right",
-        "maneuverType": ""
-      }
+      { "instruction": "Head north on Özden Sokağı", "maneuverType": "" },
+      { "instruction": "Turn right onto Mineli Sokağı", "maneuverType": "" },
+      { "instruction": "Turn right onto Bebek Yolu Sokağı", "maneuverType": "" },
+      { "instruction": "Arrive at Bebek Yolu Sokağı, straight ahead", "maneuverType": "" }
     ],
     "hasObstacles": false,
     "nodeCoordinates": null,
     "preferred": false
   }
 ]
+
 ```
 
 
