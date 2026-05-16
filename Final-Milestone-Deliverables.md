@@ -998,6 +998,67 @@ The test suite demonstrates release readiness across all three application tiers
 
    - Of the 172 pull requests opened this milestone, I authored 31 (~18.0%) and reviewed 27 (~15.7%), pulling and testing the reviewed PRs locally to make sure the app worked correctly before merge.
 
+
+### Mert Özüstün (Mobile)
+
+1. **Responsibilities:** Primary mobile developer. Responsible for the majority of Flutter mobile application development, coordinating with other mobile contributors on feature delivery, and ensuring cross-team API alignment between the mobile client and the backend.
+
+2. **Main Contributions:**
+   - Led the full mobile feature set for the final milestone: new report model and taxonomy, profile/user pages, notifications, dark mode, routing via selected pins, multiple media upload, user search, accessibility preferences, advanced feed and map filters, fix requests with media, GeoJSON adoption, and missing measurements contribution flow.
+   - Owned the complete mobile-side API integration lifecycle from model updates through to screen-level UX polish and bug fixes shipped in the final days of the milestone.
+   - Contributed a backend endpoint ([PR #614](https://github.com/bounswe/bounswe2026group1/pull/614)) to support the missing measurements feature alongside its mobile implementation.
+
+3. **Significant Issues (Top 3 per category):**
+
+   - **Code-Related:**
+     - [Issue #611](https://github.com/bounswe/bounswe2026group1/issues/611): [Backend][Mobile] Allow Users to Add Missing Measurements — Designed and implemented the full stack for user-contributed dimension data (backend endpoint + mobile UI), enabling crowdsourced measurement collection directly from the map.
+     - [Issue #571](https://github.com/bounswe/bounswe2026group1/issues/571): [Mobile] Implement Multiple Media File Upload for Mobile — Replaced single-image upload with a multi-file picker and upload pipeline; extended to fix requests in a follow-up PR (#632).
+     - [Issue #440](https://github.com/bounswe/bounswe2026group1/issues/440): [Mobile] Notification Center Screen & Read State Management — Built the notification center screen with real-time read/unread state tracking, integrated with the backend SSE-based notification system.
+
+   - **Non-Code-Related:**
+     - [Issue #371](https://github.com/bounswe/bounswe2026group1/issues/371): [Mobile] Multi-Step Reporting Flow for Granular Categories — Defined and coordinated the UX flow for the expanded report taxonomy across mobile, ensuring the new `ObjectType`/`IssueType` hierarchy was correctly reflected in the multi-step report creation UI.
+     - [Issue #367](https://github.com/bounswe/bounswe2026group1/issues/367): [Mobile] Integrated Accessibility Controls for Profile and Navigation — Led the accessibility design decisions for the profile and navigation sections, including `Semantics` widget placement.
+     - [Issue #373](https://github.com/bounswe/bounswe2026group1/issues/373): [Frontend/Mobile] General Onboarding and Accessibility Standards Tutorial — Coordinated the mobile side of the cross-team onboarding tutorial initiative, reviewing the final Flutter implementation (PR #607).
+
+4. **Pull Requests:**
+   - [PR #666](https://github.com/bounswe/bounswe2026group1/pull/666): [Mobile] Fixed Bottom Nav Bar
+   - [PR #662](https://github.com/bounswe/bounswe2026group1/pull/662): [Mobile] Fixed Keyboard Issues
+   - [PR #659](https://github.com/bounswe/bounswe2026group1/pull/659): [Mobile] Fixed Nearby Issue on Feed
+   - [PR #644](https://github.com/bounswe/bounswe2026group1/pull/644): [Backend] Removed Search by Email
+   - [PR #643](https://github.com/bounswe/bounswe2026group1/pull/643): [Mobile] Advanced Feed Filter
+   - [PR #632](https://github.com/bounswe/bounswe2026group1/pull/632): [Mobile] Multiple Media Support for Fixed Requests
+   - [PR #618](https://github.com/bounswe/bounswe2026group1/pull/618): [Mobile] Extended Map Filters
+   - [PR #614](https://github.com/bounswe/bounswe2026group1/pull/614): [Backend][Mobile] Allow Users to Add Missing Measurements
+   - [PR #580](https://github.com/bounswe/bounswe2026group1/pull/580): [Mobile] Updated Routing Services
+   - [PR #579](https://github.com/bounswe/bounswe2026group1/pull/579): [Mobile] Fullscreen Map When Clicking GPS Icon
+   - [PR #572](https://github.com/bounswe/bounswe2026group1/pull/572): [Mobile] Multiple Media Support
+   - [PR #552](https://github.com/bounswe/bounswe2026group1/pull/552): [Mobile] Added User Search
+   - [PR #529](https://github.com/bounswe/bounswe2026group1/pull/529): [Mobile] Mobile Preferences Section
+   - [PR #482](https://github.com/bounswe/bounswe2026group1/pull/482): [Mobile] New Profile Page and Viewing Other Users' Profile Page
+   - [PR #469](https://github.com/bounswe/bounswe2026group1/pull/469): [Mobile] New Report Categories and Issues Implementation
+   - [PR #452](https://github.com/bounswe/bounswe2026group1/pull/452): [Mobile] Added Fixed Request and Status
+   - [PR #442](https://github.com/bounswe/bounswe2026group1/pull/442): [Mobile] Added Notification and "Delete Report" Features
+   - [PR #428](https://github.com/bounswe/bounswe2026group1/pull/428): [Mobile] New Report Model and Edit Report Feature
+   - [PR #418](https://github.com/bounswe/bounswe2026group1/pull/418): [Mobile] Added Dark Theme Mode
+   - [PR #344](https://github.com/bounswe/bounswe2026group1/pull/344): [Web] Added Mock Feed Page
+   - Reviewed: [PR #607](https://github.com/bounswe/bounswe2026group1/pull/607), [PR #605](https://github.com/bounswe/bounswe2026group1/pull/605), [PR #616](https://github.com/bounswe/bounswe2026group1/pull/616), [PR #649](https://github.com/bounswe/bounswe2026group1/pull/649), [PR #664](https://github.com/bounswe/bounswe2026group1/pull/664), [PR #543](https://github.com/bounswe/bounswe2026group1/pull/543)
+
+5. **AI Transparency & Documentation:**
+   1. **Tool summary:**
+      1. **Claude Code (Anthropic CLI):** Used throughout the semester for generating Flutter widget boilerplate, drafting API integration logic, debugging Dart code, and reviewing code structure.
+   2. **Example prompts and usage:**
+      - **Prompt:** *"reports logic has been changed now. post report is now `{...}`, get reports `[...]`. look at the reports endpoints and change it according to them."* 
+        **Usage:** Used to migrate the mobile report model to the new `objects`/`issues`/`measurements` taxonomy ([PR #428](https://github.com/bounswe/bounswe2026group1/pull/428)). The full API schema was pasted directly into the prompt so Claude could update DTOs, service calls, and UI rendering in one pass.
+      - **Prompt:** *"when i select missing for an object, the missing is selected for every objects. it shouldnt be like that. please check MapFilters.jsx and make compatible with that"*
+        **Usage:** After identifying a per-object issue selection bug on mobile, I pointed Claude directly at the existing web implementation (`MapFilters.jsx`) as the reference rather than describing the fix from scratch. Claude analysed the web logic and applied the same per-category scoping to the Flutter filter state ([PR #643](https://github.com/bounswe/bounswe2026group1/pull/643)). This approach giving Claude a working reference to align against produced a correct fix on the first attempt and kept the mobile and web behaviour consistent.
+   3. Logs: [Mert Ozustun - AI Logs](https://github.com/bounswe/bounswe2026group1/wiki/Mert-Ozustun-%E2%80%90-AI-Logs)
+
+6. **Individual Testing Efforts:**
+   - All 62 mobile widget and unit tests passing — see [mobile test suite](https://github.com/bounswe/bounswe2026group1/tree/main/mobile/test)
+   - [PR #665](https://github.com/bounswe/bounswe2026group1/pull/665): test/mobile-test — repaired tests broken by main merge
+
+7. **Additional Information:** As Mobile Team Member, coordinated API contract discussions with the backend team across the milestone to ensure mobile-side models stayed in sync with evolving DTOs (e.g., GeoJSON geometry changes, expanded report taxonomy, new measurement endpoints).
+
 ---
 
 ## 6. Final Software Release & Setup
