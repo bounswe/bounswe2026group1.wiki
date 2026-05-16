@@ -4,7 +4,7 @@
 
 ## 1. Meeting Notes
 
-# Weekly Meetings
+#### Weekly Meetings
 * [Weekly Meeting 1 (17.02.2026)](https://github.com/bounswe/bounswe2026group1/wiki/Weekly-Meeting-1)
 * [Weekly Meeting 2 (26.02.2026)](https://github.com/bounswe/bounswe2026group1/wiki/Weekly-Meeting-2)
 * [Weekly Meeting 3 (08.03.2026)](https://github.com/bounswe/bounswe2026group1/wiki/Weekly-Meeting-3)
@@ -17,7 +17,7 @@
 * [Weekly Meeting 9 (22.04.2026)](https://github.com/bounswe/bounswe2026group1/wiki/Weekly-Meeting-9)
 * [Weekly Meeting 10 (08.05.2026)](https://github.com/bounswe/bounswe2026group1/wiki/Weekly-Meeting-10)
 
-# Sub-Group Meetings
+#### Sub-Group Meetings
 * [Frontend Meeting 1 (22.03.2026)](https://github.com/bounswe/bounswe2026group1/wiki/Frontend-Meeting-1)
 * [Backend Meeting 1 (22.03.2026)](https://github.com/bounswe/bounswe2026group1/wiki/Backend-Meeting-Report-1)
 * [Frontend Meeting 2 (28.03.2026)](https://github.com/bounswe/bounswe2026group1/wiki/Frontend-Meeting-2)
