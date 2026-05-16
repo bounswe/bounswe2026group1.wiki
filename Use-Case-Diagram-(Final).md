@@ -1,4 +1,2 @@
 
-
-
-![lLhDRYCt3BuRy3i8FMnt3zbi3xqKsw1kuaq399iWJdOllYWpiYrah74rOwT6Mw0FqIViavIYD3FwuIHkuZGd3ycFaYYA8gdyLDLSr-jbCHmKObQpkcHQpXSrowKMMIrBDHmC1z-o7v_rPv1iT7npUJrvYHAUrQLctvokHLMpsqheRnYlsDnyjinhCPTLBRJ8EucYdCz5RZvRiL6-b0gPt](https://github.com/user-attachments/assets/eb8cee47-be16-4fb8-bfc2-e506a2813275)
+<img width="1904" height="3432" alt="Mapcess-Use-Case-Diagram" src="https://github.com/user-attachments/assets/d66bcf01-5030-438d-8e7c-2a6bcb3f756f" />
