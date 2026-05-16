@@ -1,4 +1,4 @@
- ### 4.4 User Interface / User Experience
+ ## 4.4 User Interface / User Experience
 
   ### Artifacts
 
@@ -68,3 +68,112 @@
   - [Find People (User Search Screen)](https://github.com/user-attachments/assets/c4c91d72-4225-4de7-b4f1-d9c518e43fdf) — New screen for searching other users by username, viewing their profiles, and following them. ([`mobile/lib/screens/user_search_screen.dart`](https://github.com/bounswe/bounswe2026group1/blob/main/mobile/lib/screens/user_search_screen.dart))
 
   - [Map Filters (Home Screen)](https://github.com/user-attachments/assets/9e889226-8eac-435e-a92a-f721265b27a1) — Extended map filter panel on the home screen with nested category and issue toggles, allowing users to show only relevant accessibility report types on the map. ([`mobile/lib/screens/home_screen.dart`](https://github.com/bounswe/bounswe2026group1/blob/main/mobile/lib/screens/home_screen.dart))
+
+---
+
+## 4.5 Utilized Standards
+
+### Compliance Summary
+
+- **GeoJSON (RFC 7946)** — IETF standard for geospatial coordinate encoding, adopted across backend, web, and mobile.
+- **Schema.org + JSON-LD 1.1** — W3C Recommendation (July 2020) for semantic structured data, embedded in backend annotation responses and React report pages.
+- **OpenAPI 3.0** — OpenAPI Initiative specification for REST API documentation, enforced via springdoc-openapi throughout the Spring Boot backend.
+- **W3C Web Annotation Data Model** — W3C Recommendation (February 2017) for structured comment semantics, implemented in the backend comment endpoints.
+- **W3C WCAG 2.1** — W3C Recommendation (June 2018) for UI accessibility, addressed through the onboarding tutorial system on both web and mobile.
+
+---
+
+### Deep Dive
+
+---
+
+**Standard: GeoJSON (RFC 7946)**
+
+- **Evidence:**
+  - Issue [#599](https://github.com/bounswe/bounswe2026group1/issues/599), PR [#603](https://github.com/bounswe/bounswe2026group1/pull/603) — Backend adoption
+  - Issue [#600](https://github.com/bounswe/bounswe2026group1/issues/600), PR [#604](https://github.com/bounswe/bounswe2026group1/pull/604) — Web adoption
+  - Issue [#601](https://github.com/bounswe/bounswe2026group1/issues/601), PR [#605](https://github.com/bounswe/bounswe2026group1/pull/605) — Mobile adoption
+  - Earlier groundwork: PR [#246](https://github.com/bounswe/bounswe2026group1/pull/246) — ORS routing client GeoJSON integration
+
+- **Code coverage:**
+  - [`backend/src/main/java/com/bounswe2026group1/backend/dto/geo/GeoJsonPoint.java`](https://github.com/bounswe/bounswe2026group1/blob/main/backend/src/main/java/com/bounswe2026group1/backend/dto/geo/GeoJsonPoint.java) — RFC 7946 §3.1.2 `Point` geometry; enforces `[longitude, latitude]` coordinate order and WGS84 range validation.
+  - [`backend/src/main/java/com/bounswe2026group1/backend/dto/geo/GeoJsonLineString.java`](https://github.com/bounswe/bounswe2026group1/blob/main/backend/src/main/java/com/bounswe2026group1/backend/dto/geo/GeoJsonLineString.java) — RFC 7946 §3.1.4 `LineString` geometry used in route responses, replacing the previous custom polyline encoding.
+  - Both DTOs are consumed in `ReportResponse`, `RouteResponse`, `CreateReportRequest`, and `UpdateReportRequest`.
+  - [`mobile/lib/utils/geojson.dart`](https://github.com/bounswe/bounswe2026group1/blob/main/mobile/lib/utils/geojson.dart) + [`mobile/test/utils/geojson_test.dart`](https://github.com/bounswe/bounswe2026group1/blob/main/mobile/test/utils/geojson_test.dart) — Flutter parser and tests for GeoJSON geometries from the API.
+
+- **Reasoning:** The platform's core entities (`Report`, `Route`) carry geographic coordinates. Before this change, coordinates were stored as flat numeric fields that were incompatible with GIS tooling and required hand-written encode/decode logic on both clients. OpenRouteService already speaks GeoJSON natively; adopting RFC 7946 end-to-end eliminated the custom re-encoding, made all geometry fields directly consumable by mapping libraries (Leaflet, flutter_map), and ensures interoperability with any standards-compliant GIS client.
+
+---
+
+**Standard: Schema.org + JSON-LD 1.1 (W3C Recommendation, July 2020)**
+
+- **Evidence:**
+  - PR [#538](https://github.com/bounswe/bounswe2026group1/pull/538) — "[Web] Embed Schema.org JSON-LD on Report Pages" (merged May 11, 2026)
+  - PR [#540](https://github.com/bounswe/bounswe2026group1/pull/540) — "[Backend] Serve Comments as W3C Web Annotations" (includes `Creator` typed as `schema:Person`)
+
+- **Code coverage:**
+  - [`frontend/src/utils/schemaOrg.js`](https://github.com/bounswe/bounswe2026group1/blob/main/frontend/src/utils/schemaOrg.js) — builds a `schema:Place` JSON-LD object for each report, mapping `ObjectType`/`IssueType` enums to `schema:accessibilityHazard` and `schema:accessibilityFeature` properties, with `schema:GeoCoordinates` for location.
+  - [`frontend/src/components/ReportPanel.jsx`](https://github.com/bounswe/bounswe2026group1/blob/main/frontend/src/components/ReportPanel.jsx) — embeds the serialised JSON-LD as `<script type="application/ld+json" data-testid="report-jsonld">` in the rendered report panel.
+  - [`frontend/src/utils/schemaOrg.test.js`](https://github.com/bounswe/bounswe2026group1/blob/main/frontend/src/utils/schemaOrg.test.js) — unit tests verify `@context: https://schema.org`, `@type: Place`, correct geo fields, and full taxonomy coverage.
+  - [`backend/src/main/java/com/bounswe2026group1/backend/dto/CommentAnnotationResponse.java`](https://github.com/bounswe/bounswe2026group1/blob/main/backend/src/main/java/com/bounswe2026group1/backend/dto/CommentAnnotationResponse.java) — `Creator` sub-record uses `"type": "Person"` per schema.org convention inside the `application/ld+json` annotation responses.
+
+- **Reasoning:** Reports describe real-world accessibility conditions at physical places. Without semantic annotation, API responses are opaque JSON requiring consumers to learn application-specific field names. Embedding JSON-LD makes each report page machine-readable by search engines and assistive technologies without any app-specific knowledge. Using `schema:accessibilityHazard` and `schema:accessibilityFeature` directly expresses the domain meaning of the data in a vocabulary understood by the broader web ecosystem.
+
+---
+
+**Standard: OpenAPI 3.0 (OpenAPI Initiative)**
+
+- **Evidence:**
+  - PR [#124](https://github.com/bounswe/bounswe2026group1/pull/124) — Initial Swagger/OpenAPI setup
+  - Issue [#432](https://github.com/bounswe/bounswe2026group1/issues/432), PR [#438](https://github.com/bounswe/bounswe2026group1/pull/438) — Comprehensive annotation pass
+  - Issue [#535](https://github.com/bounswe/bounswe2026group1/issues/535), PR [#539](https://github.com/bounswe/bounswe2026group1/pull/539) — Remaining routing controllers annotated
+  - PR [#193](https://github.com/bounswe/bounswe2026group1/pull/193), PR [#209](https://github.com/bounswe/bounswe2026group1/pull/209) — HTTPS and reverse-proxy fixes for Swagger UI
+
+- **Code coverage:**
+  - [`backend/pom.xml`](https://github.com/bounswe/bounswe2026group1/blob/main/backend/pom.xml) — declares `springdoc-openapi-starter-webmvc-ui` v3.0.2.
+  - [`backend/src/main/java/com/bounswe2026group1/backend/config/OpenApiConfig.java`](https://github.com/bounswe/bounswe2026group1/blob/main/backend/src/main/java/com/bounswe2026group1/backend/config/OpenApiConfig.java) — global API metadata, server URLs, and security scheme definitions.
+  - 60+ backend Java files carry `@Operation`, `@ApiResponse`, and `@Schema` annotations across all controllers and DTOs.
+  - [`backend/src/test/java/com/bounswe2026group1/backend/config/OpenApiSpecIntegrationTest.java`](https://github.com/bounswe/bounswe2026group1/blob/main/backend/src/test/java/com/bounswe2026group1/backend/config/OpenApiSpecIntegrationTest.java) — integration test that boots the full application context and asserts the generated `/api-docs` document: OpenAPI version starts with `3.`, correct `info.title`/`info.version`, server URLs present (`https://api.mapcess.live`, `http://localhost:8080`), `bearerAuth` security scheme exists, no `mapcessKey` scheme leaks, no global `security` block, no `/error` path.
+  - Live Swagger UI available at `https://api.mapcess.live/swagger-ui/index.html`.
+
+- **Reasoning:** OpenAPI 3.0 documentation enables the mobile team to generate typed API clients from a single source of truth rather than transcribing endpoint signatures by hand. The integration test ensures the spec stays well-formed across every build, catching regressions such as leaked security schemes or missing server declarations before they reach production.
+
+---
+
+**Standard: W3C Web Annotation Data Model (W3C Recommendation, February 2017)**
+
+- **Evidence:**
+  - Issue [#537](https://github.com/bounswe/bounswe2026group1/issues/537), PR [#540](https://github.com/bounswe/bounswe2026group1/pull/540) — "[Backend] Serve Comments as W3C Web Annotations"
+
+- **Code coverage:**
+  - [`backend/src/main/java/com/bounswe2026group1/backend/dto/CommentAnnotationResponse.java`](https://github.com/bounswe/bounswe2026group1/blob/main/backend/src/main/java/com/bounswe2026group1/backend/dto/CommentAnnotationResponse.java) — Java `record` implementing the full Annotation structure:
+    - `"@context": "http://www.w3.org/ns/anno.jsonld"`
+    - `id` → IRI of the comment (`/api/comments/{id}`)
+    - `type` → `"Annotation"`
+    - `creator` → `Creator(id, type="Person", name)` — identity derived from JWT, never from the request body
+    - `body` → `Body(type="TextualBody", value, format="text/plain")`
+    - `target` → IRI of the parent report (`/api/reports/{reportId}`)
+  - [`backend/src/main/java/com/bounswe2026group1/backend/controller/CommentController.java`](https://github.com/bounswe/bounswe2026group1/blob/main/backend/src/main/java/com/bounswe2026group1/backend/controller/CommentController.java) — two dedicated endpoints with `produces = "application/ld+json"`:
+    - `GET /api/comments/{id}/annotation`
+    - `GET /api/comments/report/{reportId}/annotations`
+  - [`backend/src/test/java/com/bounswe2026group1/backend/controller/CommentControllerTest.java`](https://github.com/bounswe/bounswe2026group1/blob/main/backend/src/test/java/com/bounswe2026group1/backend/controller/CommentControllerTest.java) — tests covering annotation response shape.
+
+- **Reasoning:** Comments are semantically annotations on reports — a `body` (what is said) linked to a `target` (which report it concerns). The previous `CommentController` exposed internal entity references and accepted user identity in the request body, creating both a design gap and a security concern. Adopting the W3C model gives each comment a globally dereferenceable IRI, makes the relationship between comment and report explicit in a machine-readable form, and moves user identity resolution into JWT validation where it belongs.
+
+---
+
+**Standard: W3C WCAG 2.1 Level AA (W3C Recommendation, June 2018)**
+
+- **Evidence:**
+  - Issue [#592](https://github.com/bounswe/bounswe2026group1/issues/592), PR [#597](https://github.com/bounswe/bounswe2026group1/pull/597) — "[Web] Rebuild Onboarding Tutorial With Accessibility Standard Diagrams"
+  - Issue [#606](https://github.com/bounswe/bounswe2026group1/issues/606), PR [#607](https://github.com/bounswe/bounswe2026group1/pull/607) — "[Mobile] Add First-Visit Onboarding Tutorial With Accessibility Standard Diagrams"
+  - Issue [#372](https://github.com/bounswe/bounswe2026group1/issues/372) — "[Web/Backend/Mobile] Interactive Tutorial & Accessibility Education System"
+
+- **Code coverage:**
+  - [`frontend/src/components/ReportPanel.jsx`](https://github.com/bounswe/bounswe2026group1/blob/main/frontend/src/components/ReportPanel.jsx) — Ten-slide onboarding tutorial modal (widened to 960px, image-left/text-right layout) with diagrams sourced from Özlem Belir's *Mimari Erişilebilirlik Kılavuzu*. Each slide maps WCAG-relevant physical barriers (ramps, doors, elevators, tactile surfaces) to the platform's `IssueType` enum values.
+  - [`frontend/src/components/ReportPanel.test.jsx`](https://github.com/bounswe/bounswe2026group1/blob/main/frontend/src/components/ReportPanel.test.jsx) — web test suite (457/457 passed) covering slide rendering, navigation, skip/next CTAs, and attribution citation.
+  - [`mobile/lib/screens/onboarding_tutorial_screen.dart`](https://github.com/bounswe/bounswe2026group1/blob/main/mobile/lib/screens/onboarding_tutorial_screen.dart) — Flutter first-visit tutorial using `SharedPreferences` flag (`mapcess_onboarding_v1`); `Semantics` widgets applied for screen reader support.
+  - [`mobile/lib/screens/profile_screen.dart`](https://github.com/bounswe/bounswe2026group1/blob/main/mobile/lib/screens/profile_screen.dart) — additional `Semantics` widget coverage on the profile screen.
+  - [`mobile/test/widgets/onboarding_tutorial_screen_test.dart`](https://github.com/bounswe/bounswe2026group1/blob/main/mobile/test/widgets/onboarding_tutorial_screen_test.dart) — widget tests (62/62 passed).
+
+- **Reasoning:** An accessibility-focused platform must itself be accessible. WCAG 2.1 AA is the internationally recognised baseline for web and mobile UIs. The onboarding tutorial both educates users on physical accessibility standards (making crowdsourced data more consistent and correctly classified) and demonstrates the platform's own commitment to accessibility by surfacing real architectural standards diagrams with proper attribution.
